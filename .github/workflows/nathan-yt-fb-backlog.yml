@@ -1,0 +1,99 @@
+name: Nathan YouTube backlog to Facebook
+
+# 19:00 UTC every day. That is 11:00am Pacific Standard Time.
+# During Pacific Daylight Time the same cron is 12:00pm PT.
+# The script posts only when CADENCE in nathan_lib.py says this day is due.
+# Manual runs default to dry run. The schedule posts for real.
+on:
+  schedule:
+    - cron: "0 19 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run. List the next backlog video and do not post."
+        type: boolean
+        default: true
+  pull_request:
+    paths:
+      - "automations/nathan-florence/**"
+      - ".github/workflows/nathan-yt-fb-backlog.yml"
+      - "README.md"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nathan-yt-fb-backlog
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run unit tests
+        working-directory: automations/nathan-florence
+        run: python -m unittest test_nathan_florence.py -v
+
+  post:
+    needs: test
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: write
+    env:
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+      METRICOOL_USER_TOKEN: ${{ secrets.METRICOOL_USER_TOKEN }}
+      NATHAN_METRICOOL_BLOG_ID: ${{ vars.NATHAN_METRICOOL_BLOG_ID }}
+      NATHAN_FB_PAGE_ID: ${{ secrets.NATHAN_FB_PAGE_ID }}
+      NATHAN_FB_PAGE_ACCESS_TOKEN: ${{ secrets.NATHAN_FB_PAGE_ACCESS_TOKEN }}
+      YOUTUBE_COOKIES: ${{ secrets.YOUTUBE_COOKIES }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install ffmpeg and yt-dlp
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install --upgrade yt-dlp
+          ffmpeg -version | head -n 1
+          yt-dlp --version
+          node --version
+
+      - name: Post the next backlog video
+        run: python automations/nathan-florence/lane3_yt_fb_backlog.py
+
+      - name: Commit posted state
+        if: always() && env.DRY_RUN != 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- \
+            automations/nathan-florence/lane3_posted.json \
+            automations/nathan-florence/post_log.csv \
+            automations/nathan-florence/yt_catalog.json
+          if git diff --cached --quiet; then
+            echo "state unchanged"
+            exit 0
+          fi
+          git commit -m "Update Nathan YouTube backlog to Facebook state"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

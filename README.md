@@ -13,3 +13,4 @@ Do not put passwords or tokens in this repo. Do not chase Lost, Smit, or Paulo f
 ## Other trees in this repo
 
 - [`ekkoarchive/`](ekkoarchive/) — standalone YouTube channel archiver
+- [`automations/nathan-florence/`](automations/nathan-florence/) — Nathan Florence YouTube to Facebook (GitHub Actions). Lane 2, Instagram to TikTok, is a plan only until Instagram can be read.
