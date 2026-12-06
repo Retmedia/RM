@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live Polish Translator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, legible, a tool used mid-conversation; nothing competes with the words.
+   IDEA: live subtitles on a cinema strip: English large, Polish small underneath.
+   PICTURE: the running transcript itself, newest line biggest at the bottom.
+   COLOUR and TYPE: Polish flag red as the single accent on white / near-black; Atkinson Hyperlegible.
+   LAYOUT: thin top bar with status, transcript fills the screen, big round mic pinned bottom. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121214);--ink:light-dark(#141416,#f3f3f5);--mute:light-dark(#6b6b75,#9a9aa5);--line:light-dark(#e6e6ea,#2a2a30);--red:#dc143c;--card:light-dark(#f6f6f8,#1b1b1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px max(4vw,16px);border-bottom:1px solid var(--line)}
+h1{font-size:18px;margin:0;font-weight:700;display:flex;align-items:center;gap:8px}
+.flag{width:22px;height:14px;border-radius:2px;background:linear-gradient(#fff 50%,var(--red) 50%);box-shadow:0 0 0 1px var(--line)}
+#status{font-size:14px;color:var(--mute);margin-inline-start:auto}
+#status.live{color:var(--red);font-weight:700}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+button,select{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+main{flex:1;overflow-y:auto;padding:20px max(4vw,16px) 160px}
+#log{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+.row{border-inline-start:3px solid var(--line);padding:2px 0 2px 14px}
+.row:last-child{border-color:var(--red)}
+.en{font-size:clamp(20px,3.2vw,28px);line-height:1.3;font-weight:700}
+.row:not(:last-child) .en{font-size:clamp(17px,2.2vw,20px);font-weight:400}
+.pl{font-size:14px;color:var(--mute);margin-top:4px}
+.t{font-size:13px;color:var(--mute);margin-inline-end:8px;white-space:nowrap}
+.pending .en{color:var(--mute);font-weight:400}
+#partial{max-width:900px;margin:14px auto 0;color:var(--mute);font-style:italic;min-height:1.5em}
+.empty{max-width:560px;margin:10vh auto 0;text-align:center;color:var(--mute)}
+.empty b{display:block;color:var(--ink);font-size:24px;margin-bottom:8px}
+footer{position:fixed;inset:auto 0 0 0;padding:16px max(4vw,16px) 22px;background:linear-gradient(transparent,var(--bg) 35%);display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap}
+#mic{width:76px;height:76px;border-radius:50%;border:0;background:var(--red);color:#fff;display:grid;place-items:center;box-shadow:0 6px 20px rgba(220,20,60,.35);padding:0}
+#mic svg{width:32px;height:32px}
+#mic.on{animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(220,20,60,.12),0 6px 20px rgba(220,20,60,.35)}}
+@media (prefers-reduced-motion:reduce){#mic.on{animation:none}}
+form{display:flex;gap:8px;flex:1 1 320px;max-width:560px}
+input{flex:1;font:inherit;font-size:16px;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+#note{max-width:900px;margin:0 auto 14px;font-size:14px;color:var(--mute);display:none}
+#note.show{display:block}
+@media(max-width:600px){header{gap:8px}#status{width:100%;margin:0}}
+</style>
+</head>
+<body>
+<header>
+  <h1><span class="flag" aria-hidden="true"></span>Polish → English, live</h1>
+  <div class="tools">
+    <select id="src" aria-label="Spoken language">
+      <option value="pl">Listening for Polish</option>
+      <option value="en">Listening for English (→ Polish)</option>
+    </select>
+    <button id="copy" type="button">Copy</button>
+    <button id="clear" type="button">Clear</button>
+  </div>
+  <div id="status" role="status">Starting…</div>
+</header>
+<main id="scroll">
+  <p id="note"></p>
+  <div id="log"></div>
+  <div id="partial" aria-live="polite"></div>
+</main>
+<footer>
+  <button id="mic" type="button" aria-label="Start listening" title="Start / stop listening">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+  </button>
+  <form id="typed"><input id="txt" placeholder="Or type / paste Polish here" autocomplete="off"><button type="submit">Translate</button></form>
+</footer>
+<script>
+{
+const $ = id => document.getElementById(id);
+const log = $('log'), partial = $('partial'), statusEl = $('status'), mic = $('mic'), note = $('note');
+const lines = []; // {src, out, time, el}
+let dict = null, sample = null, listening = false;
+
+const dirs = {
+  pl: {from:'Polish', to:'English', lang:'pl'},
+  en: {from:'English', to:'Polish', lang:'en'}
+};
+const dir = () => dirs[$('src').value];
+
+function setStatus(t, live){ statusEl.textContent = t; statusEl.classList.toggle('live', !!live); }
+function showNote(t){ note.textContent = t; note.classList.add('show'); }
+function stamp(){ const d = new Date(); return d.toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'}); }
+function nearBottom(){ const m = $('scroll'); return m.scrollHeight - m.scrollTop - m.clientHeight < 200; }
+function toBottom(){ const m = $('scroll'); m.scrollTop = m.scrollHeight; }
+
+function renderEmpty(){
+  if (lines.length) return;
+  log.innerHTML = '<div class="empty"><b>Tap the red mic and let them talk.</b>Each Polish sentence appears here in English a second or two after it is spoken. Keep the phone or laptop between you and the speaker.</div>';
+}
+
+function addLine(src){
+  if (!lines.length) log.innerHTML = '';
+  const stick = nearBottom();
+  const el = document.createElement('div');
+  el.className = 'row pending';
+  el.innerHTML = '<div class="en"></div><div class="pl"><span class="t"></span><span class="s"></span></div>';
+  el.querySelector('.t').textContent = stamp();
+  el.querySelector('.s').textContent = src;
+  el.querySelector('.en').textContent = 'Translating…';
+  log.appendChild(el);
+  const line = {src, out:'', time:stamp(), el};
+  lines.push(line);
+  if (stick) toBottom();
+  translate(line);
+}
+
+async function translate(line){
+  const d = dir();
+  if (!sample){ line.el.querySelector('.en').textContent = '(translation unavailable here)'; return; }
+  const i = lines.indexOf(line);
+  const ctx = lines.slice(Math.max(0, i - 4), i).map(l => l.src).join('\n');
+  const prompt =
+`You are a live interpreter. Translate the NEW ${d.from} speech into natural, spoken ${d.to}.
+It comes from speech recognition, so it may lack punctuation or contain small recognition errors: infer the most likely meaning.
+Earlier lines are context only, do not translate them.
+Reply with the ${d.to} translation only. No quotes, no notes, no alternatives.
+
+EARLIER (context):
+${ctx || '(none)'}
+
+NEW:
+${line.src}`;
+  const en = line.el.querySelector('.en');
+  try {
+    const r = await sample(prompt, {modelTier:'quick', cache:false, onText: ({text}) => { if (text && text !== 'Thinking...') en.textContent = text; }});
+    line.out = (r.text || '').trim();
+    en.textContent = line.out || '…';
+    line.el.classList.remove('pending');
+    if (nearBottom()) toBottom();
+  } catch (e) {
+    line.el.classList.remove('pending');
+    if (e && e.code === 'not_granted'){ en.textContent = '(translation permission declined)'; sample = null; showNote('Translation was not allowed. Use the page menu, Permissions, to allow it.'); }
+    else if (e && e.code === 'rate_limited'){ en.textContent = '(busy, tap to retry)'; en.style.cursor='pointer'; en.onclick = () => { en.onclick=null; line.el.classList.add('pending'); en.textContent='Translating…'; translate(line); }; }
+    else en.textContent = '(could not translate: ' + ((e && e.message) || 'error') + ')';
+  }
+}
+
+function drawMic(){
+  mic.classList.toggle('on', listening);
+  mic.setAttribute('aria-label', listening ? 'Stop listening' : 'Start listening');
+}
+
+mic.addEventListener('click', () => {
+  if (!dict){ showNote('Live listening needs Chrome or Edge on a computer or Android, or the Claude desktop app main window. On iPhone/Safari it is not available: type or paste below instead.'); return; }
+  if (listening){ dict.stop().catch(()=>{}); return; }
+  dict.start({language: dir().lang}).catch(e => {
+    const m = {
+      not_granted:'Microphone or dictation was declined. Allow it in the page menu under Permissions, or in your browser settings.',
+      dismissed:'Tap the mic again and choose Allow.',
+      unavailable:'Dictation in this language is not available for this account or view.',
+      rate_limited:'Dictation is busy (maybe open in another tab). Try again in a moment.',
+      upstream_error:'Microphone or speech service failed. Try again.'
+    }[e && e.code];
+    if (m) showNote(m);
+  });
+});
+
+$('src').addEventListener('change', () => {
+  $('txt').placeholder = 'Or type / paste ' + dir().from + ' here';
+  if (listening && dict){ dict.stop().catch(()=>{}); setStatus('Language changed. Tap the mic to listen again.'); }
+});
+
+$('typed').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = $('txt').value.trim();
+  if (!v) return;
+  $('txt').value = '';
+  addLine(v);
+});
+
+$('clear').addEventListener('click', () => { lines.length = 0; log.innerHTML = ''; partial.textContent = ''; renderEmpty(); });
+
+$('copy').addEventListener('click', async () => {
+  const t = lines.map(l => `[${l.time}] ${l.out || '…'}\n        (${l.src})`).join('\n');
+  try { await navigator.clipboard.writeText(t || ''); $('copy').textContent = 'Copied'; }
+  catch { $('copy').textContent = 'Copy blocked'; }
+  setTimeout(() => $('copy').textContent = 'Copy', 1500);
+});
+
+renderEmpty();
+
+(async () => {
+  const c = window.claude;
+  if (!c || !c.use){ setStatus('Open this page on claude.ai to use it.'); return; }
+  [dict, sample] = await Promise.all([c.use('dictation'), c.use('sample')]);
+  if (!sample) showNote('Translation is not available in this view.');
+  if (!dict){
+    setStatus('Typing only in this browser');
+    showNote('Live listening needs Chrome or Edge (computer or Android) or the Claude desktop app. On iPhone/Safari, type or paste below.');
+    return;
+  }
+  setStatus('Ready. Tap the mic.');
+  dict.onPartial(({text}) => { partial.textContent = text; if (text && nearBottom()) toBottom(); });
+  dict.onFinal(({text}) => { const t = text.trim(); partial.textContent = ''; if (t) addLine(t); });
+  dict.onState(({state, reason}) => {
+    listening = state !== 'idle';
+    drawMic();
+    if (state === 'listening') setStatus('● Listening', true);
+    else if (state === 'starting') setStatus('Starting microphone…');
+    else if (state === 'finishing') setStatus('Finishing…');
+    else {
+      setStatus({hidden:'Paused (page hidden). Tap the mic.', time_limit:'Stopped after 60 min. Tap to continue.', viewer_stopped:'Stopped.', stopped:'Stopped.'}[reason] || 'Ready. Tap the mic.');
+    }
+  });
+})();
+}
+</script>
+</body>
+</html>
