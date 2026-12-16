@@ -6,11 +6,15 @@ As of 2026-09-17 several HQ jobs were still RECIPE ONLY (not Created in Mine), i
 
 ## Required
 
-| Recipe | File | Mine status (2026-09-17) |
+| Recipe | File | Status |
 | --- | --- | --- |
-| Trybe Daily Invites (15/day, midnight ET refresh) | [`trybe-daily-15.md`](trybe-daily-15.md) | **RECIPE ONLY** — Create in Mine. 2026-09-16 login failed; needs a signed-in desk. |
+| Blair YT to FB 1:1 daily (CMO Graph) | [`blair-yt-to-fb-daily.md`](blair-yt-to-fb-daily.md) | **LIVE on this Grok Build cloud agent** via `subscribe_timer` `cmo-blair-yt-to-fb-daily` (daily 9:00 AM PT / 17:00 UTC in PST). |
+| Creek Break merged Graph wave (CMO Graph) | [`blair-creek-break-graph-wave.md`](blair-creek-break-graph-wave.md) | **Timer live, first clean run BLOCKED** until plan/logs/clips land on this VM. Timer `cmo-blair-creek-break-wave` Mon+Thu 9:00 AM PT. |
+| Trybe Daily Invites (15/day, midnight ET refresh) | [`trybe-daily-15.md`](trybe-daily-15.md) | **CANCELLED on CMO Graph inventory** (not this desk). Recipe left in repo only. |
 
-Other HQ lanes mentioned in the snapshot (Lucas YT→FB, Blair YT long, fill_loop babysit, Xander long, Dylan lanes) still need recipes and Mine Create if they are not already in Mine. Do not invent new Grok routines for them.
+**fill_loop (Blair/Lucas TikTok to Facebook Graph archive):** Not a Cursor Automation in this repo or on this agent. Snapshot still listed it as needing Mine Create. Leave it alone. Do not invent it here.
+
+Other HQ lanes from the snapshot (Lucas YT→FB, Dylan lanes, Xander) are out of CMO Graph scope for this pack. Do not invent new Grok routines for them.
 
 ## Rules
 
