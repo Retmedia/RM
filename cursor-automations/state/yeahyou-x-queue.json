@@ -110,7 +110,9 @@
     }
   ],
   "posted": [],
-  "mode": "catchup_every_2h",
+  "mode": "paused_awaiting_tweet_write",
   "format": "youtube_title + youtu.be link + youtube thumbnail image",
-  "last_new_check": null
+  "last_new_check": null,
+  "last_error": "2026-12-18T10:00Z create_posts 403 missing OAuth2 scope tweet.write; catch-up timer unsubscribed until reconnect",
+  "remaining": 15
 }
