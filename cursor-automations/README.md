@@ -11,6 +11,7 @@ Recipes in this folder are specs. Live means a `subscribe_timer` on this cloud a
 | Lucas TikTok → FB (+ new YT long check in same run) | [`lucas-tt-to-fb-daily.md`](lucas-tt-to-fb-daily.md) + [`lucas-yt-long-to-fb.md`](lucas-yt-long-to-fb.md) | `cmo-lucas-tt-to-fb-daily` | Daily 6:00 AM PT (YT long folded here; agent max 5 timers) |
 | Blair 15 TikTok + 15 YT Shorts → FB | [`blair-shorts-to-fb-daily.md`](blair-shorts-to-fb-daily.md) | `cmo-blair-shorts-to-fb-daily` | Daily 7:00 AM PT |
 | Blair FB Stories 10/day | [`blair-fb-stories-daily.md`](blair-fb-stories-daily.md) | `cmo-blair-fb-stories-daily` | Daily 9:30 PM PT (from that day's FB long+short posts) |
+| Yeah You longforms → Garrett X (title + thumb) | [`yeahyou-x-to-garrett.md`](yeahyou-x-to-garrett.md) | `cmo-yeahyou-x-catchup` | Every 2h until queue empty, then every 3 days for new uploads. **Temporarily paused Creek Break** for the 5-timer cap. State: [`state/yeahyou-x-queue.json`](state/yeahyou-x-queue.json). Needs X `tweet.write` scope. |
 
 ## Cancelled (do not restore)
 

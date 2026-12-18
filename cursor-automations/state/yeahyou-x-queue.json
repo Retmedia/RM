@@ -1,0 +1,116 @@
+{
+  "account": "garrett_abdulla",
+  "x_user_id": "4741548890",
+  "sources": [
+    {
+      "handle": "@YeahYouPodcasts",
+      "channel_id": "UCvTssytG0ldW4hZZf3jxKeg",
+      "label": "main"
+    },
+    {
+      "handle": "@YeahYouPodcastClip",
+      "channel_id": "UCIuRME-4eyD_QDTK_oVylhg",
+      "label": "clips"
+    }
+  ],
+  "skip_already_on_x": [
+    "PWvXZwqX2RU",
+    "IOnGC8KkEXI"
+  ],
+  "queue": [
+    {
+      "id": "da2MStG-pnU",
+      "title": "California's Beaches are GONE! Rising Sea Levels Get WORSE",
+      "duration": 763,
+      "src": "clips"
+    },
+    {
+      "id": "GYqjTE5gJrI",
+      "title": "Why TOP Athletes Are QUITTING Competitions for YouTube (John John Florence)",
+      "duration": 797,
+      "src": "clips"
+    },
+    {
+      "id": "kyrqnhKVR_k",
+      "title": "Waves VS Million Dollar Homes in California!",
+      "duration": 545,
+      "src": "clips"
+    },
+    {
+      "id": "7hE-NEnvhiY",
+      "title": "Austin Keen SKIMBOARDED Kelly Slater's Wave Pool After They Said NO",
+      "duration": 527,
+      "src": "clips"
+    },
+    {
+      "id": "R9eFSCbp0qo",
+      "title": "How Much YouTube Paid Him for Getting HOSPITALIZED",
+      "duration": 547,
+      "src": "clips"
+    },
+    {
+      "id": "IG4AwoTN-3c",
+      "title": "The Sand Is GONE So Waves Hit Houses Now! Kelvin Waves Taking Over California",
+      "duration": 538,
+      "src": "clips"
+    },
+    {
+      "id": "mV7MOAH_XB8",
+      "title": "Why So Many Men Are Escaping Reality (GTA 6)",
+      "duration": 625,
+      "src": "clips"
+    },
+    {
+      "id": "_0xMs7eM0hc",
+      "title": "Why Ex-Pro Surfers Go to a DARK Place (Shane Dorian)",
+      "duration": 657,
+      "src": "clips"
+    },
+    {
+      "id": "5GdaeH-MjM0",
+      "title": "Even Kelly Slater Will DECLINE! Shane Dorian on Surfing Past 50",
+      "duration": 484,
+      "src": "clips"
+    },
+    {
+      "id": "4aQKLsFTIOc",
+      "title": "He Roasted Marshmallows Over Lava and Got Kicked Out of Hawaii",
+      "duration": 322,
+      "src": "clips"
+    },
+    {
+      "id": "1ouYl8tVx2c",
+      "title": "What 54-Year-Old Shane Dorian Eats (And Why You're OVEREATING)",
+      "duration": 509,
+      "src": "clips"
+    },
+    {
+      "id": "znIPUQLgWr4",
+      "title": "The #1 Rule for Raising Kids in a Phone-Obsessed World",
+      "duration": 495,
+      "src": "clips"
+    },
+    {
+      "id": "9JL4BYDLkBQ",
+      "title": "Parker Seidel: Cancelled in Hawaii & Hospitalized Over a Sunscreen Video | Yeah You Podcast",
+      "duration": 5482,
+      "src": "main"
+    },
+    {
+      "id": "K1cxo1_w_Mw",
+      "title": "Austin Keen on Kim Kardashian & the $100k Deal He Lost | Yeah You Podcast",
+      "duration": 5389,
+      "src": "main"
+    },
+    {
+      "id": "ayZ702JXBDY",
+      "title": "#1 FPV Pilot Hired by Marines as the Enemy & Nearly Lost a Finger - Paddy Mack | Yeah You Podcast",
+      "duration": 5595,
+      "src": "main"
+    }
+  ],
+  "posted": [],
+  "mode": "catchup_every_2h",
+  "format": "youtube_title + youtu.be link + youtube thumbnail image",
+  "last_new_check": null
+}
