@@ -1,29 +1,41 @@
-# Cursor Automations (Mine)
+# Cursor Automations (CMO Graph on this Grok Build agent)
 
-Recipes in this folder are **not live** until they are **Created in Cursor Mine**. Markdown here is the spec. Mine Create is the deploy.
+Recipes in this folder are specs. Live means a `subscribe_timer` on this cloud agent.
 
-As of 2026-09-17 several HQ jobs were still RECIPE ONLY (not Created in Mine), including Trybe Daily Invites.
+## Live on this agent
 
-## Required
+| Recipe | File | Timer | Schedule (America/Los_Angeles) |
+| --- | --- | --- | --- |
+| Blair YT long → FB 1:1 | [`blair-yt-to-fb-daily.md`](blair-yt-to-fb-daily.md) | `cmo-blair-yt-to-fb-daily` | Daily 9:00 AM PT |
+| Creek Break merged Graph wave | [`blair-creek-break-graph-wave.md`](blair-creek-break-graph-wave.md) | `cmo-blair-creek-break-wave` | Mon + Thu 9:00 AM PT (blocked until plan/clips on VM) |
+| Lucas TikTok → FB (+ new YT long check in same run) | [`lucas-tt-to-fb-daily.md`](lucas-tt-to-fb-daily.md) + [`lucas-yt-long-to-fb.md`](lucas-yt-long-to-fb.md) | `cmo-lucas-tt-to-fb-daily` | Daily 6:00 AM PT (YT long folded here; agent max 5 timers) |
+| Blair 15 TikTok + 15 YT Shorts → FB | [`blair-shorts-to-fb-daily.md`](blair-shorts-to-fb-daily.md) | `cmo-blair-shorts-to-fb-daily` | Daily 7:00 AM PT |
+| Blair FB Stories 10/day | [`blair-fb-stories-daily.md`](blair-fb-stories-daily.md) | `cmo-blair-fb-stories-daily` | Daily 9:30 PM PT (from that day's FB long+short posts) |
 
-| Recipe | File | Status |
-| --- | --- | --- |
-| Blair YT to FB 1:1 daily (CMO Graph) | [`blair-yt-to-fb-daily.md`](blair-yt-to-fb-daily.md) | **LIVE on this Grok Build cloud agent** via `subscribe_timer` `cmo-blair-yt-to-fb-daily` (daily 9:00 AM PT / 17:00 UTC in PST). |
-| Creek Break merged Graph wave (CMO Graph) | [`blair-creek-break-graph-wave.md`](blair-creek-break-graph-wave.md) | **Timer live, first clean run BLOCKED** until plan/logs/clips land on this VM. Timer `cmo-blair-creek-break-wave` Mon+Thu 9:00 AM PT. |
-| Trybe Daily Invites (15/day, midnight ET refresh) | [`trybe-daily-15.md`](trybe-daily-15.md) | **CANCELLED on CMO Graph inventory** (not this desk). Recipe left in repo only. |
+## Cancelled (do not restore)
 
-**fill_loop (Blair/Lucas TikTok to Facebook Graph archive):** Not a Cursor Automation in this repo or on this agent. Snapshot still listed it as needing Mine Create. Leave it alone. Do not invent it here.
+- Blair Snapchat / Spotlight
+- Dylan YT → FB
+- Xander (all)
+- Trybe / Foreign Waters invites
+- Blair monthly RM-drive TikTok Studio load
 
-Other HQ lanes from the snapshot (Lucas YT→FB, Dylan lanes, Xander) are out of CMO Graph scope for this pack. Do not invent new Grok routines for them.
+## Out of scope on this desk
+
+- **Nathan Florence:** Facebook Page `325282754559050` is Graph-managed and actively posting (TikTok + YouTube titles match live Reels). No recipe/timer on this CMO Graph agent. Not in Accounts DB. Do not invent a Nathan job here unless Garrett adds one.
+- CFO / CEO desks
+- Metricool live queues (separate from Graph archive)
 
 ## Rules
 
-- Prefer Cursor Mine timers. Grok may direct; Grok must not grow new server routines.
 - Failures email Garrett (info@).
+- Work as info@retmediaagency.com. Facebook Graph via Composio.
 - No passwords, tokens, or session files in this repo.
-- HQ timezone for calendars is America/Los_Angeles. Trybe credits refresh midnight ET.
+- HQ timezone: America/Los_Angeles.
+- No em dashes, hashtags, or view counts in Facebook captions.
 
 ## Source
 
 [`../context/ops-snapshot-2026-09-17.md`](../context/ops-snapshot-2026-09-17.md)  
-[`../context/commercial-locks.md`](../context/commercial-locks.md)
+[`../context/commercial-locks.md`](../context/commercial-locks.md)  
+Notion: Client posting automations

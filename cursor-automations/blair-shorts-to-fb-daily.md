@@ -1,0 +1,38 @@
+# Blair 15 TikTok + 15 YT Shorts → Facebook daily (CMO Graph)
+
+**Status:** Cursor cloud timer on this Grok Build agent.  
+**Desk:** CMO only.  
+**Schedule:** Daily 7:00 AM America/Los_Angeles.  
+**Failure:** Email Garrett at info@.  
+**Identity:** Work as info@retmediaagency.com. Facebook Graph via Composio.
+
+## Goal
+
+Each day, land up to **15 TikTok** clips and **15 YouTube Shorts** from Blair onto Facebook Page `128821937198419` (Blair Conklin) as Reels. Skip anything already on the Page. Prefer `@solaglocal` clips when present in either source feed (title/caption match only — never invent that handle).
+
+## Sources
+
+- TikTok: `@blairconklin`
+- YouTube Shorts: `@SkidKids` Shorts tab / recent Shorts uploads
+- Prefer solaglocal when the title or caption already contains that handle; otherwise post normal Blair clips
+- Never SnapTik. Prefer yt-dlp; no watermark
+
+## Destination
+
+- Facebook Page id `128821937198419` via Graph / Composio
+
+## Runbook
+
+1. List recent TikTok posts from `@blairconklin` and recent Shorts from `@SkidKids` (newest-first inventory, then take oldest-not-yet-posted up to 15 each).
+2. Check Blair Facebook reels + scheduled posts. Already posted = same caption/title or clearly the same video. Never post twice.
+3. Build today's queue: up to 15 TikTok + up to 15 Shorts. Prefer solaglocal-tagged items first within each bucket, then fill remaining slots.
+4. Download each with yt-dlp. Encode 1080x1080 H.264/AAC scale-to-fill center-crop.
+5. Upload as Facebook Reels. Caption = exact source title/caption with hashtags and view counts stripped. No em dashes.
+6. Space posts across the day when the Graph schedule API allows; otherwise publish sequentially and note schedule gaps.
+7. Append a one-line Notion run note with counts posted / skipped / failed.
+
+## Non-goals
+
+- Do not pull Creek Break long-form waves here (separate recipe).
+- Do not post to Lucas or Nathan Pages.
+- Do not store tokens or cookies in this repo.

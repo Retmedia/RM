@@ -52,6 +52,6 @@ Queue is effectively empty beyond that single Dec 17 slot. Do not refill until t
 
 ## Non-goals
 
-- Do not turn on Blair Snapchat, Blair Facebook Stories, Dylan YT long, Lucas, Xander, Trybe, or fill_loop.
+- Do not turn on Blair Snapchat, Dylan YT long, Xander, or Trybe (cancelled). Stories and Lucas jobs are separate recipes on this agent.
 - Do not store passwords or tokens in this repo.
 - Do not add new Grok server routines.

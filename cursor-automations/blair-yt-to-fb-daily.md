@@ -36,6 +36,6 @@ Every morning, take Blair's new YouTube long-form uploads from the last 7 days a
 
 ## Non-goals
 
-- Do not turn on Blair Snapchat, Blair Facebook Stories, Dylan YT long, Lucas jobs, Xander, Trybe, or fill_loop.
+- Do not turn on Blair Snapchat, Dylan YT long, Xander, or Trybe (cancelled). Stories and Lucas jobs are separate recipes on this agent.
 - Do not store passwords, tokens, or cookies in this repo.
 - Do not add new Grok server routines.
