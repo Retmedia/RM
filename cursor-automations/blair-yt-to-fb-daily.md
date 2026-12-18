@@ -24,7 +24,7 @@ Every morning, take Blair's new YouTube long-form uploads from the last 7 days a
    - Download with yt-dlp.
    - Encode 1080x1080 H.264/AAC scaled to fill then center-cropped (no black bars, no blur pillars). Check a frame for bars.
    - Upload as a Facebook Reel using the YouTube maxres thumbnail.
-   - Caption = exact YouTube title. No hashtags. No view counts. No em dashes.
+   - Set Graph `title` and `description` both to the exact YouTube title. No hashtags. No view counts. No em dashes. Skip if title empty.
    - If more than one is missing, post the first now and space the rest 2 hours apart.
 4. Verify published or scheduled and capture the reel link. Append a one-line result to Notion Client posting automations under CMO Graph automations.
 

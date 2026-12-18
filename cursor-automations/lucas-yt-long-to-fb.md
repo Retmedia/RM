@@ -22,7 +22,7 @@ When Lucas publishes a **new long YouTube video**, post that video to his Facebo
 2. Filter to new longs not already on Lucas Facebook (match title / video id in caption when present).
 3. If none, exit clean with Notion note "no new long".
 4. Download with yt-dlp (best mp4). Keep native aspect for long-form Page video (do not force 1:1).
-5. Upload as Facebook video/reel per Graph capability for long form. Caption = YouTube title + description first paragraph, hashtags/view counts stripped. No em dashes.
+5. Upload as Facebook video/reel per Graph capability for long form. Set Graph `title` to the YouTube title and `description` to title + first paragraph (hashtags/view counts stripped). No em dashes. Never publish with empty title or Meta’s `TikTok video #<id>` placeholder.
 6. Verify published, capture link, Notion one-liner.
 
 ## Notes (2026-12-18)

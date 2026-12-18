@@ -34,6 +34,7 @@ Recipes in this folder are specs. Live means a `subscribe_timer` on this cloud a
 - No passwords, tokens, or session files in this repo.
 - HQ timezone: America/Los_Angeles.
 - No em dashes, hashtags, or view counts in Facebook captions.
+- **Titles are mandatory on every Facebook Reel/video.** Always set Graph `title` **and** `description` to the cleaned source caption (same string). Never publish with an empty title, and never leave Meta’s auto title `TikTok video #<id>` in place. If the source caption is empty after strip, **skip the post** — do not invent a title and do not ship the ID placeholder.
 
 ## Source
 

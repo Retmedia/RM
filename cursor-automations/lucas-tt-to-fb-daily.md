@@ -21,7 +21,7 @@
 1. List recent TikTok posts (oldest-first among not-yet-posted candidates for today's queue; default one clip per morning unless the Mac queue already scheduled more).
 2. Check Lucas Facebook reels + scheduled posts. Already posted = same caption/title or clearly the same video. Never post twice.
 3. Download with yt-dlp. Encode 1080x1080 H.264/AAC scale-to-fill center-crop (no black bars, no blur pillars).
-4. Upload as Facebook Reel. Caption = exact TikTok caption text with hashtags and view counts stripped. No em dashes.
+4. Upload as Facebook Reel. Set **both** Graph `title` and `description` to the exact TikTok caption with hashtags and view counts stripped. No em dashes. If caption is empty after strip, **skip** — never ship Meta’s `TikTok video #<id>` placeholder.
 5. Verify published or scheduled, capture reel link, append one line to Notion Client posting automations.
 6. Then run the Lucas new-long check from [`lucas-yt-long-to-fb.md`](lucas-yt-long-to-fb.md) (same Page). If no new long, note that and exit.
 

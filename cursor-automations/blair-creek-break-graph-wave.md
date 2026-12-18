@@ -21,7 +21,7 @@ Three green-tagged Batch 1 clips stay out:
 
 ## Caption rules
 
-Facebook titles and descriptions never carry hashtags or view counts. Never use em dashes anywhere.
+Facebook titles and descriptions never carry hashtags or view counts. Never use em dashes anywhere. Always set Graph `title` and `description` on publish; never ship empty title or Meta’s `TikTok video #<id>` placeholder.
 
 ## Page source of truth (always readable)
 
