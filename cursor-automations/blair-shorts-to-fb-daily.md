@@ -26,8 +26,8 @@ Each day, land up to **15 TikTok** clips and **15 YouTube Shorts** from Blair on
 1. List recent TikTok posts from `@blairconklin` and recent Shorts from `@SkidKids` (newest-first inventory, then take oldest-not-yet-posted up to 15 each).
 2. Check Blair Facebook reels + scheduled posts. Already posted = same caption/title or clearly the same video. Never post twice.
 3. Build today's queue: up to 15 TikTok + up to 15 Shorts. Prefer solaglocal-tagged items first within each bucket, then fill remaining slots.
-4. Download each with yt-dlp. Encode 1080x1080 H.264/AAC scale-to-fill center-crop.
-5. Upload as Facebook Reels. Caption = exact source title/caption with hashtags and view counts stripped. No em dashes.
+4. Resolve a Facebook-fetchable MP4 URL (prefer AnyAPI TikTok source `anonymous-armadillo` CDN `v19.tiktokcdn-*`; for Shorts use TikHub playable itag 18). Aweme play redirects often 422 on Graph — skip them. yt-dlp when cookies allow; never watermark.
+5. Upload as Facebook Reels via `FACEBOOK_PUBLISH_PAGE_REEL` (`file_url` + `video_state=PUBLISHED`). Caption = exact source title/caption with hashtags and view counts stripped. No em dashes.
 6. Space posts across the day when the Graph schedule API allows; otherwise publish sequentially and note schedule gaps.
 7. Append a one-line Notion run note with counts posted / skipped / failed.
 

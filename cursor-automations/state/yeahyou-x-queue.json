@@ -111,8 +111,14 @@
   ],
   "posted": [],
   "mode": "paused_awaiting_tweet_write",
-  "format": "youtube_title + youtu.be link + youtube thumbnail image",
+  "format": "exact YouTube title + https://youtu.be/{id} + YouTube thumbnail (maxresdefault.jpg / hqdefault.jpg)",
   "last_new_check": null,
-  "last_error": "2026-12-18T10:00Z create_posts 403 missing OAuth2 scope tweet.write; catch-up timer unsubscribed until reconnect",
-  "remaining": 15
+  "last_error": "2026-12-18T15:03Z media_upload OK (tweet_image); create_posts 403 missing tweet.write \u2014 reconnect X plugin with tweet.write to resume catch-up",
+  "remaining": 15,
+  "next_post": {
+    "id": "da2MStG-pnU",
+    "text": "California's Beaches are GONE! Rising Sea Levels Get WORSE https://youtu.be/da2MStG-pnU",
+    "media": "youtube thumbnail"
+  },
+  "updated_at": "2026-12-18T15:08Z"
 }
