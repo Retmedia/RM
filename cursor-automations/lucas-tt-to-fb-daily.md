@@ -13,7 +13,7 @@
 
 ## Source and destination
 
-- **Pull from:** TikTok `@lucasfink` (confirm handle if listing fails). Never SnapTik. Prefer yt-dlp; no watermark.
+- **Pull from:** TikTok `@lucasfinkrj` (verified; `@lucasfink` is a dead/wrong account). Never SnapTik. Prefer yt-dlp; AnyAPI profile-videos as listing fallback.
 - **Post to:** Facebook Page id `946028488753049` (Lucas Fink) via Graph / Composio.
 
 ## Runbook
@@ -25,10 +25,10 @@
 5. Verify published or scheduled, capture reel link, append one line to Notion Client posting automations.
 6. Then run the Lucas new-long check from [`lucas-yt-long-to-fb.md`](lucas-yt-long-to-fb.md) (same Page). If no new long, note that and exit.
 
-## Blockers known at setup (2026-12-18)
+## Confirmed handles (2026-12-18)
 
-- yt-dlp listing for `@lucasfink` returned no usable video titles from this VM (possible private/embed/handle issue). Confirm the live TikTok handle before first clean post.
-- TikHub Composio instant account cannot fetch user posts; do not rely on it until a full TikTok connection exists.
+- TikTok: `@lucasfinkrj` (1.1M+, verified). YouTube from that bio: channel `UCtEW8Gt7SXPg9mEHm5G-Pzw` (not `@LucasFink` / `UCXQ_…` which has no Videos tab).
+- Prefer CDN `file_url` from AnyAPI when Composio cannot stage a local 1080×1080 encode; still strip hashtags/view counts from caption.
 
 ## Non-goals
 

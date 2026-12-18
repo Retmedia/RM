@@ -12,7 +12,7 @@ When Lucas publishes a **new long YouTube video**, post that video to his Facebo
 
 ## Source and destination
 
-- **Pull from:** YouTube channel `@LucasFink` / channel id `UCXQ_nUdfsQ7l66cOf_R6xcg` (confirm uploads playlist if API returns empty).
+- **Pull from:** YouTube channel id `UCtEW8Gt7SXPg9mEHm5G-Pzw` (from `@lucasfinkrj` bio). Do **not** use `@LucasFink` / `UCXQ_nUdfsQ7l66cOf_R6xcg` (empty Videos tab).
 - **Long only:** duration ≥ 3 minutes (or clearly not a Short). Skip Shorts and clips under that floor.
 - **Post to:** Facebook Page id `946028488753049` (Lucas Fink) via Graph / Composio.
 
@@ -25,9 +25,9 @@ When Lucas publishes a **new long YouTube video**, post that video to his Facebo
 5. Upload as Facebook video/reel per Graph capability for long form. Caption = YouTube title + description first paragraph, hashtags/view counts stripped. No em dashes.
 6. Verify published, capture link, Notion one-liner.
 
-## Blockers known at setup (2026-12-18)
+## Notes (2026-12-18)
 
-- `@LucasFink` channel exists but had no Videos/Shorts tabs and uploads playlist `UU…` returned 404 from this VM. Confirm the live long-form channel before first clean post.
+- Correct channel confirmed via TikTok bio → `UCtEW8Gt7SXPg9mEHm5G-Pzw`. yt-dlp flat `/videos` works; per-video download may hit YouTube bot wall without cookies.
 
 ## Non-goals
 
