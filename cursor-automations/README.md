@@ -12,6 +12,7 @@ Recipes in this folder are specs. Live means a `subscribe_timer` on this cloud a
 | Blair 15 TikTok + 15 YT Shorts → FB | [`blair-shorts-to-fb-daily.md`](blair-shorts-to-fb-daily.md) | `cmo-blair-shorts-to-fb-daily` | Daily 7:00 AM PT |
 | Blair FB Stories 10/day | [`blair-fb-stories-daily.md`](blair-fb-stories-daily.md) | `cmo-blair-fb-stories-daily` | Daily 9:30 PM PT (from that day's FB long+short posts) |
 | Yeah You longforms → Garrett X (title + thumb) | [`yeahyou-x-to-garrett.md`](yeahyou-x-to-garrett.md) | `cmo-yeahyou-x-catchup` | Every 2h until queue empty, then every 3 days for new uploads. **Temporarily paused Creek Break** for the 5-timer cap. State: [`state/yeahyou-x-queue.json`](state/yeahyou-x-queue.json). Needs X `tweet.write` scope. |
+| Blair YouTube → Spotify Skid Kids (title + thumb) | [`blair-spotify-video-daily.md`](blair-spotify-video-daily.md) | not live yet | Daily 5:00 AM PT, one video. Catch-up last 60 newest-first, then one new upload/day. Skip `Uqsm2KjlPMk`. State: [`state/blair-spotify-queue.json`](state/blair-spotify-queue.json). **Blocked** until Spotify for Creators is signed in on this agent. |
 
 ## Cancelled (do not restore)
 
@@ -35,6 +36,7 @@ Recipes in this folder are specs. Live means a `subscribe_timer` on this cloud a
 - HQ timezone: America/Los_Angeles.
 - No em dashes, hashtags, or view counts in Facebook captions.
 - **Titles are mandatory on every Facebook Reel/video.** Always set Graph `title` **and** `description` to the cleaned source caption (same string). Never publish with an empty title, and never leave Meta’s auto title `TikTok video #<id>` in place. If the source caption is empty after strip, **skip the post** — do not invent a title and do not ship the ID placeholder.
+- **Spotify episodes use the same YouTube title and the same YouTube thumbnail.** Do not rewrite either one.
 
 ## Source
 

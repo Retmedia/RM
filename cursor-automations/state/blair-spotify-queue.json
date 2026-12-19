@@ -1,0 +1,381 @@
+{
+  "show_id": "2OUH82gcqH6EHOjnHpvPlU",
+  "show_name": "Skid Kids",
+  "dashboard": "https://creators.spotify.com/pod/show/2OUH82gcqH6EHOjnHpvPlU/episodes",
+  "source": "YouTube @SkidKids uploads newest first",
+  "format": "exact YouTube title and the same YouTube thumbnail",
+  "cadence": "one per day at 5:00 AM America/Los_Angeles",
+  "catchup_target": 60,
+  "catchup_posted": 0,
+  "blocked": "Spotify for Creators login on this agent hit a reCAPTCHA image check; Safari session is not on this VM",
+  "skip": [
+    {
+      "youtube_id": "Uqsm2KjlPMk",
+      "title": "30ft Waves Break Down a Pier in California",
+      "reason": "already on Spotify; user said do not post"
+    }
+  ],
+  "posted": [],
+  "queue": [
+    {
+      "youtube_id": "I8BmrCSptFk",
+      "title": "Homes taking it on the cliffs",
+      "thumbnail": "https://i.ytimg.com/vi/I8BmrCSptFk/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "3gTEwxnG9tA",
+      "title": "The tower got ripped out",
+      "thumbnail": "https://i.ytimg.com/vi/3gTEwxnG9tA/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "riIJWjwKv8I",
+      "title": "The pier did not hold",
+      "thumbnail": "https://i.ytimg.com/vi/riIJWjwKv8I/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "Wv-tx8xNUOM",
+      "title": "How doesn’t he fall in the water?!",
+      "thumbnail": "https://i.ytimg.com/vi/Wv-tx8xNUOM/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "OC7vTnn7gIk",
+      "title": "Waves blasting the train tracks across 3 visits",
+      "thumbnail": "https://i.ytimg.com/vi/OC7vTnn7gIk/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "Emopy6D_z2A",
+      "title": "California's Ocean is Steaming Hot in December!",
+      "thumbnail": "https://i.ytimg.com/vi/Emopy6D_z2A/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "_Uf5p8XCi8I",
+      "title": "The most crystal clear wave of my life!",
+      "thumbnail": "https://i.ytimg.com/vi/_Uf5p8XCi8I/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "i56fcZmaQ38",
+      "title": "Creek waterfall cutting through the beach",
+      "thumbnail": "https://i.ytimg.com/vi/i56fcZmaQ38/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "y1tlplMz6no",
+      "title": "Waves coming up the street in Pacifica",
+      "thumbnail": "https://i.ytimg.com/vi/y1tlplMz6no/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "7s5Msb7-RlA",
+      "title": "Watched the pier go down in Pacifica",
+      "thumbnail": "https://i.ytimg.com/vi/7s5Msb7-RlA/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "cZd63kmRqjo",
+      "title": "Sand berm barely holding back the bay",
+      "thumbnail": "https://i.ytimg.com/vi/cZd63kmRqjo/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "EgSfjclVfcQ",
+      "title": "Balboa Island streets are flooding fast",
+      "thumbnail": "https://i.ytimg.com/vi/EgSfjclVfcQ/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "SfmwyN0RkEA",
+      "title": "Farewell to the Montage ramp in Laguna",
+      "thumbnail": "https://i.ytimg.com/vi/SfmwyN0RkEA/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "d85txghJaBk",
+      "title": "Oh my gosh the cliff is crumbling",
+      "thumbnail": "https://i.ytimg.com/vi/d85txghJaBk/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "TAZsSR0Giu8",
+      "title": "We just found treasure in the rocks",
+      "thumbnail": "https://i.ytimg.com/vi/TAZsSR0Giu8/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "c-Rw7VVAPa4",
+      "title": "This is how Japanese people catch waves! 🇯🇵",
+      "thumbnail": "https://i.ytimg.com/vi/c-Rw7VVAPa4/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "br1pdqsmBsc",
+      "title": "Most perfect barrel this foamy has ever seen!",
+      "thumbnail": "https://i.ytimg.com/vi/br1pdqsmBsc/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "raKItV6fXSs",
+      "title": "NEWPORT BEACH FLOODED!!!",
+      "thumbnail": "https://i.ytimg.com/vi/raKItV6fXSs/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "4anWQ96CM-M",
+      "title": "How to cross the beach without getting wet!",
+      "thumbnail": "https://i.ytimg.com/vi/4anWQ96CM-M/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "iT1oc4nW4xc",
+      "title": "How to steal waves from boogie boarders",
+      "thumbnail": "https://i.ytimg.com/vi/iT1oc4nW4xc/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "000Dnye1Y9Y",
+      "title": "The coolest girlfriend in town!",
+      "thumbnail": "https://i.ytimg.com/vi/000Dnye1Y9Y/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "9tW6kjj_4L8",
+      "title": "That's one way to do it!!",
+      "thumbnail": "https://i.ytimg.com/vi/9tW6kjj_4L8/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "h9l-xlSCPm8",
+      "title": "What are they doing with these little boards?!",
+      "thumbnail": "https://i.ytimg.com/vi/h9l-xlSCPm8/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "CTT96FQuFjI",
+      "title": "A Shovel Made This Wave",
+      "thumbnail": "https://i.ytimg.com/vi/CTT96FQuFjI/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "Djeu-Zc2T7o",
+      "title": "BIGGEST air ever?",
+      "thumbnail": "https://i.ytimg.com/vi/Djeu-Zc2T7o/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "p_AJoCYi9-g",
+      "title": "These Fingerboards Fly… off the shelves!",
+      "thumbnail": "https://i.ytimg.com/vi/p_AJoCYi9-g/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "ZX2jlniHz6g",
+      "title": "El Niño makes Surfers Happy",
+      "thumbnail": "https://i.ytimg.com/vi/ZX2jlniHz6g/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "0HAsKJj1DZU",
+      "title": "This wave made me fly!",
+      "thumbnail": "https://i.ytimg.com/vi/0HAsKJj1DZU/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "9yYm_LoSzGo",
+      "title": "Don’t stand there! 😱",
+      "thumbnail": "https://i.ytimg.com/vi/9yYm_LoSzGo/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "Is6Hh8NnLC0",
+      "title": "The trickle!",
+      "thumbnail": "https://i.ytimg.com/vi/Is6Hh8NnLC0/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "Si2rM5-sPIs",
+      "title": "When you join three sports in one",
+      "thumbnail": "https://i.ytimg.com/vi/Si2rM5-sPIs/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "bpCLn-VSKIM",
+      "title": "Is that board MAGICAL?! 🌈",
+      "thumbnail": "https://i.ytimg.com/vi/bpCLn-VSKIM/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "0hedJQ8xcDA",
+      "title": "High Tide VS Low Tide: Where Did The Sand Go in Laguna Beach?",
+      "thumbnail": "https://i.ytimg.com/vi/0hedJQ8xcDA/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "wQp8u9215rg",
+      "title": "The most SKETCHY way to catch a wave!",
+      "thumbnail": "https://i.ytimg.com/vi/wQp8u9215rg/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "uzpCTPGwOMM",
+      "title": "How to make a full grown man happy",
+      "thumbnail": "https://i.ytimg.com/vi/uzpCTPGwOMM/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "z4Xao_LLnwM",
+      "title": "The most crazy wave in the world!",
+      "thumbnail": "https://i.ytimg.com/vi/z4Xao_LLnwM/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "NbMy1JVTFOA",
+      "title": "70mph Winds make Perfect Waves for Surfing in Laguna Beach",
+      "thumbnail": "https://i.ytimg.com/vi/NbMy1JVTFOA/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "O54WvzLqChU",
+      "title": "Do this when it rains!",
+      "thumbnail": "https://i.ytimg.com/vi/O54WvzLqChU/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "LUxPZK-K1bA",
+      "title": "California Experiences 70mph Winds and 9inches of Rain",
+      "thumbnail": "https://i.ytimg.com/vi/LUxPZK-K1bA/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "_j6cYwcvn_E",
+      "title": "Best POV of my life!",
+      "thumbnail": "https://i.ytimg.com/vi/_j6cYwcvn_E/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "eVbV7BXJxTY",
+      "title": "The duo is taking over the River Wave!",
+      "thumbnail": "https://i.ytimg.com/vi/eVbV7BXJxTY/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "uKNM8-vt4yE",
+      "title": "Is California sinking?!",
+      "thumbnail": "https://i.ytimg.com/vi/uKNM8-vt4yE/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "a4uvOhw7oU4",
+      "title": "When King Tides Fill The Aliso Creek",
+      "thumbnail": "https://i.ytimg.com/vi/a4uvOhw7oU4/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "VgviqC_DvPQ",
+      "title": "Waves VS Homes in Laguna Beach",
+      "thumbnail": "https://i.ytimg.com/vi/VgviqC_DvPQ/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "94yJLPTmM6w",
+      "title": "Best Standing Wave I’ve seen",
+      "thumbnail": "https://i.ytimg.com/vi/94yJLPTmM6w/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "sMRg2epj3Ys",
+      "title": "Waves VS Train: Peak High Tide at The San Clemente Train Tracks",
+      "thumbnail": "https://i.ytimg.com/vi/sMRg2epj3Ys/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "oXNNhsXWKHw",
+      "title": "Testing a new way of surfing",
+      "thumbnail": "https://i.ytimg.com/vi/oXNNhsXWKHw/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "VXpfHNcDB04",
+      "title": "King Tides take out Laguna Beach Lifeguard Tower",
+      "thumbnail": "https://i.ytimg.com/vi/VXpfHNcDB04/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "A5nIuentxgw",
+      "title": "The coast changed in 30 minutes",
+      "thumbnail": "https://i.ytimg.com/vi/A5nIuentxgw/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "6WFFDeWBH0M",
+      "title": "Watched all their chairs fall off the cliff 😳",
+      "thumbnail": "https://i.ytimg.com/vi/6WFFDeWBH0M/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "aQZTv3C-pTw",
+      "title": "The pier is coming apart 🌊",
+      "thumbnail": "https://i.ytimg.com/vi/aQZTv3C-pTw/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "XXboeOloNcU",
+      "title": "A huge set threw a log through a window 😱",
+      "thumbnail": "https://i.ytimg.com/vi/XXboeOloNcU/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "0rvWoTwxYkc",
+      "title": "The ocean turned the golf course into a river",
+      "thumbnail": "https://i.ytimg.com/vi/0rvWoTwxYkc/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "zUVBBh4JVaE",
+      "title": "Look how far up the street the water came 😱",
+      "thumbnail": "https://i.ytimg.com/vi/zUVBBh4JVaE/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "Gb6koA2R8ms",
+      "title": "The wave hit the top of the pier",
+      "thumbnail": "https://i.ytimg.com/vi/Gb6koA2R8ms/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "HnCGqbwGPYc",
+      "title": "Watch out for that log 😳",
+      "thumbnail": "https://i.ytimg.com/vi/HnCGqbwGPYc/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "uXVmMDEOEOI",
+      "title": "Is California surviving the El Niño?",
+      "thumbnail": "https://i.ytimg.com/vi/uXVmMDEOEOI/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "s2x-_EUNfps",
+      "title": "Surfing a wave from a building!",
+      "thumbnail": "https://i.ytimg.com/vi/s2x-_EUNfps/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "XlDChj1NqdQ",
+      "title": "Pacifica Pier Collapse. Massive Waves and King Tides in California",
+      "thumbnail": "https://i.ytimg.com/vi/XlDChj1NqdQ/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "iIUjwPVb7rs",
+      "title": "King Tides + Kelvin Wave ARE BACK in California",
+      "thumbnail": "https://i.ytimg.com/vi/iIUjwPVb7rs/maxresdefault.jpg",
+      "title_rule": "exact YouTube title"
+    }
+  ]
+}
