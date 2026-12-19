@@ -4,10 +4,10 @@
   "dashboard": "https://creators.spotify.com/pod/show/2OUH82gcqH6EHOjnHpvPlU/episodes",
   "source": "YouTube @SkidKids uploads newest first",
   "format": "exact YouTube title and the same YouTube thumbnail",
-  "cadence": "one per day at 5:00 AM America/Los_Angeles",
+  "cadence": "daily check posts new YouTube uploads immediately; backlog walks newest to oldest, one backlog video per day",
   "catchup_target": 60,
-  "catchup_posted": 0,
-  "blocked": "Spotify for Creators login on this agent hit a reCAPTCHA image check; Safari session is not on this VM",
+  "catchup_posted": 1,
+  "blocked": null,
   "skip": [
     {
       "youtube_id": "Uqsm2KjlPMk",
@@ -15,14 +15,18 @@
       "reason": "already on Spotify; user said do not post"
     }
   ],
-  "posted": [],
-  "queue": [
+  "posted": [
     {
       "youtube_id": "I8BmrCSptFk",
       "title": "Homes taking it on the cliffs",
       "thumbnail": "https://i.ytimg.com/vi/I8BmrCSptFk/maxresdefault.jpg",
-      "title_rule": "exact YouTube title"
-    },
+      "title_rule": "exact YouTube title",
+      "spotify_status": "Published",
+      "spotify_date": "2026-12-19",
+      "length": "05:33"
+    }
+  ],
+  "queue": [
     {
       "youtube_id": "3gTEwxnG9tA",
       "title": "The tower got ripped out",
@@ -377,5 +381,14 @@
       "thumbnail": "https://i.ytimg.com/vi/iIUjwPVb7rs/maxresdefault.jpg",
       "title_rule": "exact YouTube title"
     }
-  ]
+  ],
+  "signed_in_as": "Ret Media info@retmediaagency.com",
+  "direction": "newest to oldest",
+  "last_youtube_check": "I8BmrCSptFk",
+  "next_backlog": {
+    "youtube_id": "3gTEwxnG9tA",
+    "title": "The tower got ripped out",
+    "thumbnail": "https://i.ytimg.com/vi/3gTEwxnG9tA/maxresdefault.jpg",
+    "title_rule": "exact YouTube title"
+  }
 }

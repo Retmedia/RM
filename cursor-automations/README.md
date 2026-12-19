@@ -6,13 +6,13 @@ Recipes in this folder are specs. Live means a `subscribe_timer` on this cloud a
 
 | Recipe | File | Timer | Schedule (America/Los_Angeles) |
 | --- | --- | --- | --- |
-| Blair YT long → FB 1:1 | [`blair-yt-to-fb-daily.md`](blair-yt-to-fb-daily.md) | `cmo-blair-yt-to-fb-daily` | Daily 9:00 AM PT |
+| Blair YT long → FB 1:1 (+ Skid Kids Spotify daily check) | [`blair-yt-to-fb-daily.md`](blair-yt-to-fb-daily.md) + [`blair-spotify-video-daily.md`](blair-spotify-video-daily.md) | `cmo-blair-yt-to-fb-daily` | Daily 9:00 AM PT (Spotify folded here; agent max 5 timers) |
 | Creek Break merged Graph wave | [`blair-creek-break-graph-wave.md`](blair-creek-break-graph-wave.md) | `cmo-blair-creek-break-wave` | Mon + Thu 9:00 AM PT (blocked until plan/clips on VM) |
 | Lucas TikTok → FB (+ new YT long check in same run) | [`lucas-tt-to-fb-daily.md`](lucas-tt-to-fb-daily.md) + [`lucas-yt-long-to-fb.md`](lucas-yt-long-to-fb.md) | `cmo-lucas-tt-to-fb-daily` | Daily 6:00 AM PT (YT long folded here; agent max 5 timers) |
 | Blair 15 TikTok + 15 YT Shorts → FB | [`blair-shorts-to-fb-daily.md`](blair-shorts-to-fb-daily.md) | `cmo-blair-shorts-to-fb-daily` | Daily 7:00 AM PT |
 | Blair FB Stories 10/day | [`blair-fb-stories-daily.md`](blair-fb-stories-daily.md) | `cmo-blair-fb-stories-daily` | Daily 9:30 PM PT (from that day's FB long+short posts) |
 | Yeah You longforms → Garrett X (title + thumb) | [`yeahyou-x-to-garrett.md`](yeahyou-x-to-garrett.md) | `cmo-yeahyou-x-catchup` | Every 2h until queue empty, then every 3 days for new uploads. **Temporarily paused Creek Break** for the 5-timer cap. State: [`state/yeahyou-x-queue.json`](state/yeahyou-x-queue.json). Needs X `tweet.write` scope. |
-| Blair YouTube → Spotify Skid Kids (title + thumb) | [`blair-spotify-video-daily.md`](blair-spotify-video-daily.md) | not live yet | Daily 5:00 AM PT, one video. Catch-up last 60 newest-first, then one new upload/day. Skip `Uqsm2KjlPMk`. State: [`state/blair-spotify-queue.json`](state/blair-spotify-queue.json). **Blocked** until Spotify for Creators is signed in on this agent. |
+| Blair YouTube → Spotify Skid Kids (title + thumb) | [`blair-spotify-video-daily.md`](blair-spotify-video-daily.md) | folded into `cmo-blair-yt-to-fb-daily` | Daily 9:00 AM PT check. New YouTube uploads post immediately. Backlog walks the last 60 from newest to oldest, one backlog video per day. Skip `Uqsm2KjlPMk`. First posted: `Homes taking it on the cliffs`. State: [`state/blair-spotify-queue.json`](state/blair-spotify-queue.json). |
 
 ## Cancelled (do not restore)
 
