@@ -1,0 +1,534 @@
+{
+  "show_id": "2OUH82gcqH6EHOjnHpvPlU",
+  "show_name": "Skid Kids",
+  "dashboard": "https://creators.spotify.com/pod/show/2OUH82gcqH6EHOjnHpvPlU/episodes",
+  "source": "public YouTube @SkidKids long-form only, starting at California's Ocean is Steaming Hot in December and walking older",
+  "format": "exact YouTube title and the same YouTube thumbnail",
+  "long_form_rule": "public and duration 8 minutes or longer; skip Shorts and private clips",
+  "youtube_rule": "read only; never upload, publish, or change Blair YouTube",
+  "cadence": "daily check posts new public long-form immediately; backlog walks older, one backlog video per day",
+  "catchup_target": 60,
+  "catchup_posted": 1,
+  "skip": [
+    {
+      "youtube_id": "Uqsm2KjlPMk",
+      "title": "30ft Waves Break Down a Pier in California",
+      "reason": "already on Spotify; user said do not post"
+    }
+  ],
+  "not_backlog": [
+    {
+      "youtube_id": "I8BmrCSptFk",
+      "title": "Homes taking it on the cliffs",
+      "reason": "private short clip posted before the long-form rule; leave it unless Garrett asks to delete"
+    }
+  ],
+  "posted": [
+    {
+      "youtube_id": "Emopy6D_z2A",
+      "title": "California's Ocean is Steaming Hot in December!",
+      "spotify_episode_id": "2z9oTuXyla4tHowyDmfhcM",
+      "spotify_status": "Published",
+      "published_at": "2026-12-19",
+      "length": "18:31",
+      "format": "Video",
+      "title_rule": "exact YouTube title",
+      "thumbnail_rule": "same YouTube thumbnail"
+    }
+  ],
+  "queue": [
+    {
+      "youtube_id": "Emopy6D_z2A",
+      "title": "California's Ocean is Steaming Hot in December!",
+      "thumbnail": "https://i.ytimg.com/vi/Emopy6D_z2A/maxresdefault.jpg",
+      "publishedAt": "2026-12-17T18:00:29Z",
+      "duration": "PT18M32S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "CTT96FQuFjI",
+      "title": "A Shovel Made This Wave",
+      "thumbnail": "https://i.ytimg.com/vi/CTT96FQuFjI/maxresdefault.jpg",
+      "publishedAt": "2026-12-11T06:24:42Z",
+      "duration": "PT17M12S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "0hedJQ8xcDA",
+      "title": "High Tide VS Low Tide: Where Did The Sand Go in Laguna Beach?",
+      "thumbnail": "https://i.ytimg.com/vi/0hedJQ8xcDA/maxresdefault.jpg",
+      "publishedAt": "2026-12-07T06:11:34Z",
+      "duration": "PT32M21S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "NbMy1JVTFOA",
+      "title": "70mph Winds make Perfect Waves for Surfing in Laguna Beach",
+      "thumbnail": "https://i.ytimg.com/vi/NbMy1JVTFOA/maxresdefault.jpg",
+      "publishedAt": "2026-12-04T04:25:29Z",
+      "duration": "PT23M20S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "LUxPZK-K1bA",
+      "title": "California Experiences 70mph Winds and 9inches of Rain",
+      "thumbnail": "https://i.ytimg.com/vi/LUxPZK-K1bA/maxresdefault.jpg",
+      "publishedAt": "2026-12-03T04:04:35Z",
+      "duration": "PT22M49S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "a4uvOhw7oU4",
+      "title": "When King Tides Fill The Aliso Creek ",
+      "thumbnail": "https://i.ytimg.com/vi/a4uvOhw7oU4/maxresdefault.jpg",
+      "publishedAt": "2026-11-30T05:43:46Z",
+      "duration": "PT20M42S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "VgviqC_DvPQ",
+      "title": "Waves VS Homes in Laguna Beach",
+      "thumbnail": "https://i.ytimg.com/vi/VgviqC_DvPQ/maxresdefault.jpg",
+      "publishedAt": "2026-11-30T04:53:54Z",
+      "duration": "PT15M48S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "sMRg2epj3Ys",
+      "title": "Waves VS Train: Peak High Tide at The San Clemente Train Tracks",
+      "thumbnail": "https://i.ytimg.com/vi/sMRg2epj3Ys/maxresdefault.jpg",
+      "publishedAt": "2026-11-29T05:53:03Z",
+      "duration": "PT15M24S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "VXpfHNcDB04",
+      "title": "King Tides take out Laguna Beach Lifeguard Tower",
+      "thumbnail": "https://i.ytimg.com/vi/VXpfHNcDB04/maxresdefault.jpg",
+      "publishedAt": "2026-11-28T06:55:19Z",
+      "duration": "PT24M43S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "Uqsm2KjlPMk",
+      "title": "30ft Waves Break Down a Pier in California",
+      "thumbnail": "https://i.ytimg.com/vi/Uqsm2KjlPMk/maxresdefault.jpg",
+      "publishedAt": "2026-11-26T16:06:45Z",
+      "duration": "PT27M47S",
+      "title_rule": "exact YouTube title",
+      "skip": true,
+      "skip_reason": "already on Spotify; user said do not post"
+    },
+    {
+      "youtube_id": "iIUjwPVb7rs",
+      "title": "King Tides + Kelvin Wave ARE BACK in California",
+      "thumbnail": "https://i.ytimg.com/vi/iIUjwPVb7rs/maxresdefault.jpg",
+      "publishedAt": "2026-11-25T15:01:07Z",
+      "duration": "PT27M18S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "_MoW7YGcNeQ",
+      "title": "King Tides are Flooding PCH. Will it be Worse Tomorrow?",
+      "thumbnail": "https://i.ytimg.com/vi/_MoW7YGcNeQ/maxresdefault.jpg",
+      "publishedAt": "2026-11-24T14:16:27Z",
+      "duration": "PT28M20S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "9h2Zz3DyLVk",
+      "title": "Killer Whales Hunting in Laguna Beach Today!",
+      "thumbnail": "https://i.ytimg.com/vi/9h2Zz3DyLVk/maxresdefault.jpg",
+      "publishedAt": "2026-11-23T02:06:36Z",
+      "duration": "PT31M2S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "FXhGEnM6_N4",
+      "title": "Skimboarding Perfect Jello Waves (RAW POV)",
+      "thumbnail": "https://i.ytimg.com/vi/FXhGEnM6_N4/maxresdefault.jpg",
+      "publishedAt": "2026-11-18T04:54:47Z",
+      "duration": "PT24M17S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "W5tdxgI1k2A",
+      "title": "California Prepares for King Tides and Record Breaking Sea Levels",
+      "thumbnail": "https://i.ytimg.com/vi/W5tdxgI1k2A/maxresdefault.jpg",
+      "publishedAt": "2026-11-17T16:30:13Z",
+      "duration": "PT19M12S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "4qKJ3kAy7q8",
+      "title": "Will These Sand Berms Hold?! King Tides and El Niño winter are coming",
+      "thumbnail": "https://i.ytimg.com/vi/4qKJ3kAy7q8/maxresdefault.jpg",
+      "publishedAt": "2026-11-16T14:42:24Z",
+      "duration": "PT18M51S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "lMv_zaKJIPg",
+      "title": "Large Waves Broke Down a Sand Berm and Sea Cliff",
+      "thumbnail": "https://i.ytimg.com/vi/lMv_zaKJIPg/maxresdefault.jpg",
+      "publishedAt": "2026-11-15T06:53:44Z",
+      "duration": "PT22M22S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "e2rNOLTI560",
+      "title": "Large Waves Slam The Montage property in Laguna Beach",
+      "thumbnail": "https://i.ytimg.com/vi/e2rNOLTI560/maxresdefault.jpg",
+      "publishedAt": "2026-11-14T05:25:43Z",
+      "duration": "PT25M37S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "tOfJzMIKnNE",
+      "title": "New Beach being built at Crystal Cove",
+      "thumbnail": "https://i.ytimg.com/vi/tOfJzMIKnNE/maxresdefault.jpg",
+      "publishedAt": "2026-11-09T14:28:11Z",
+      "duration": "PT15M31S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "ERtEvu1g4Cs",
+      "title": "Spring Tides and Kelvin Wave in November: What to Expect",
+      "thumbnail": "https://i.ytimg.com/vi/ERtEvu1g4Cs/maxresdefault.jpg",
+      "publishedAt": "2026-11-05T05:31:16Z",
+      "duration": "PT18M38S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "LElV4cLBSlc",
+      "title": "California Train Tracks in Deep Water",
+      "thumbnail": "https://i.ytimg.com/vi/LElV4cLBSlc/maxresdefault.jpg",
+      "publishedAt": "2026-11-03T22:56:03Z",
+      "duration": "PT17M",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "0nc9m2-iQWw",
+      "title": "Will Pacific Coast HWY Survive the Winter?",
+      "thumbnail": "https://i.ytimg.com/vi/0nc9m2-iQWw/maxresdefault.jpg",
+      "publishedAt": "2026-11-02T04:36:30Z",
+      "duration": "PT19M54S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "R5KLwDDDzzE",
+      "title": "Kelvin Wave VS Hotel",
+      "thumbnail": "https://i.ytimg.com/vi/R5KLwDDDzzE/maxresdefault.jpg",
+      "publishedAt": "2026-10-31T15:43:47Z",
+      "duration": "PT27M15S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "WGjqCNG587s",
+      "title": "New Water Level Record in Huntington Beach",
+      "thumbnail": "https://i.ytimg.com/vi/WGjqCNG587s/maxresdefault.jpg",
+      "publishedAt": "2026-10-29T04:46:46Z",
+      "duration": "PT25M54S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "O4ASF9oYOho",
+      "title": "Record Breaking High Tides: California has a Problem ",
+      "thumbnail": "https://i.ytimg.com/vi/O4ASF9oYOho/maxresdefault.jpg",
+      "publishedAt": "2026-10-28T05:59:29Z",
+      "duration": "PT21M30S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "LiDwiwmJebk",
+      "title": "ALL TIME HIGH Sea Levels recorded in Newport Beach: Kelvin Wave and King Tides flood Homes",
+      "thumbnail": "https://i.ytimg.com/vi/LiDwiwmJebk/maxresdefault.jpg",
+      "publishedAt": "2026-10-27T03:50:51Z",
+      "duration": "PT28M1S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "g0mn88zpdp8",
+      "title": "King Tides + Kelvin Wave hits Laguna Beach",
+      "thumbnail": "https://i.ytimg.com/vi/g0mn88zpdp8/maxresdefault.jpg",
+      "publishedAt": "2026-10-26T14:04:07Z",
+      "duration": "PT26M36S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "oRL41S5Dvg8",
+      "title": "Record High Sea Levels on The California Coast",
+      "thumbnail": "https://i.ytimg.com/vi/oRL41S5Dvg8/maxresdefault.jpg",
+      "publishedAt": "2026-10-25T01:07:18Z",
+      "duration": "PT24M18S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "nI-7Fcqfuio",
+      "title": "King Tides in Laguna Beach, It Could Be Bad.",
+      "thumbnail": "https://i.ytimg.com/vi/nI-7Fcqfuio/maxresdefault.jpg",
+      "publishedAt": "2026-10-23T15:35:37Z",
+      "duration": "PT22M43S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "yP2PgNouvPQ",
+      "title": "$4,000,000 Bandaid for Pacific Coast HWY",
+      "thumbnail": "https://i.ytimg.com/vi/yP2PgNouvPQ/maxresdefault.jpg",
+      "publishedAt": "2026-10-22T04:08:08Z",
+      "duration": "PT19M42S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "leXVn13E1nQ",
+      "title": "High Tide at the Train Tracks! Waves are Big in California Today",
+      "thumbnail": "https://i.ytimg.com/vi/leXVn13E1nQ/maxresdefault.jpg",
+      "publishedAt": "2026-10-21T04:23:43Z",
+      "duration": "PT19M50S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "Ie-XJoEFrWI",
+      "title": "Kelvin Wave Continues: California Coast on High Alert",
+      "thumbnail": "https://i.ytimg.com/vi/Ie-XJoEFrWI/maxresdefault.jpg",
+      "publishedAt": "2026-10-20T16:14:36Z",
+      "duration": "PT11M36S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "2GKRLkBlYJ8",
+      "title": "Backwash Waves Break Against Restaurant in Laguna Beach",
+      "thumbnail": "https://i.ytimg.com/vi/2GKRLkBlYJ8/maxresdefault.jpg",
+      "publishedAt": "2026-10-19T05:59:38Z",
+      "duration": "PT14M38S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "WCdc_PiH-TE",
+      "title": "Will this Save the Sea Cliff from Collapse?",
+      "thumbnail": "https://i.ytimg.com/vi/WCdc_PiH-TE/maxresdefault.jpg",
+      "publishedAt": "2026-10-18T04:58:44Z",
+      "duration": "PT11M26S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "woPn6mPo7EU",
+      "title": "Private Community in California Catches Fire.",
+      "thumbnail": "https://i.ytimg.com/vi/woPn6mPo7EU/maxresdefault.jpg",
+      "publishedAt": "2026-10-17T04:47:40Z",
+      "duration": "PT12M27S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "Tyc_7Hpy-aM",
+      "title": "The Kelvin Wave has hit Laguna Beach.",
+      "thumbnail": "https://i.ytimg.com/vi/Tyc_7Hpy-aM/maxresdefault.jpg",
+      "publishedAt": "2026-10-16T14:43:57Z",
+      "duration": "PT16M49S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "kcMf9Av5gmQ",
+      "title": "Cliffside Crack is Getting Closer to Pacific Coast HWY",
+      "thumbnail": "https://i.ytimg.com/vi/kcMf9Av5gmQ/maxresdefault.jpg",
+      "publishedAt": "2026-10-15T03:48:29Z",
+      "duration": "PT19M57S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "3WJQ_OwvDbc",
+      "title": "Sea Cliff below Pacific Coast HWY fell in to the water This Morning",
+      "thumbnail": "https://i.ytimg.com/vi/3WJQ_OwvDbc/maxresdefault.jpg",
+      "publishedAt": "2026-10-14T04:32:25Z",
+      "duration": "PT19M52S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "ea9sImhqc1c",
+      "title": "Pacific Coast Hwy Could Collapse and This is Why",
+      "thumbnail": "https://i.ytimg.com/vi/ea9sImhqc1c/maxresdefault.jpg",
+      "publishedAt": "2026-10-13T00:14:40Z",
+      "duration": "PT20M31S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "r9H7qsPvL0I",
+      "title": "Estuary in San Jose Del Cabo Connected to The Ocean: Start to Finish",
+      "thumbnail": "https://i.ytimg.com/vi/r9H7qsPvL0I/maxresdefault.jpg",
+      "publishedAt": "2026-10-06T21:00:44Z",
+      "duration": "PT20M44S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "7q4CDoJKPNk",
+      "title": "Skimboarding Out to Waves at The Wedge",
+      "thumbnail": "https://i.ytimg.com/vi/7q4CDoJKPNk/maxresdefault.jpg",
+      "publishedAt": "2026-10-01T21:42:38Z",
+      "duration": "PT9M49S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "vA74ccEfhMY",
+      "title": "Bodyboarding Shallow but Perfect Reef break",
+      "thumbnail": "https://i.ytimg.com/vi/vA74ccEfhMY/maxresdefault.jpg",
+      "publishedAt": "2026-09-24T23:39:44Z",
+      "duration": "PT14M21S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "G-P9lwpKM-A",
+      "title": "You Can Still Find Empty Waves in the Mentawais",
+      "thumbnail": "https://i.ytimg.com/vi/G-P9lwpKM-A/maxresdefault.jpg",
+      "publishedAt": "2026-09-19T22:15:47Z",
+      "duration": "PT15M17S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "LhV_0qddXbc",
+      "title": "The Surf Trip of a Lifetime: Scoring Empty Waves in Indonesia",
+      "thumbnail": "https://i.ytimg.com/vi/LhV_0qddXbc/maxresdefault.jpg",
+      "publishedAt": "2026-09-13T14:49:43Z",
+      "duration": "PT21M31S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "oL3ugSC5lnY",
+      "title": "Laguna Beach has a Problem! Million Dollar Homes struck by Waves after Beaches were Erased",
+      "thumbnail": "https://i.ytimg.com/vi/oL3ugSC5lnY/maxresdefault.jpg",
+      "publishedAt": "2026-09-09T13:37:09Z",
+      "duration": "PT18M21S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "2rt3djI4C8w",
+      "title": "How Rapids Split a Beach in Half",
+      "thumbnail": "https://i.ytimg.com/vi/2rt3djI4C8w/maxresdefault.jpg",
+      "publishedAt": "2026-08-04T22:07:34Z",
+      "duration": "PT25M21S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "ngDfP48pyBo",
+      "title": "Sand Bar Session of a Lifetime!",
+      "thumbnail": "https://i.ytimg.com/vi/ngDfP48pyBo/maxresdefault.jpg",
+      "publishedAt": "2026-07-27T00:20:58Z",
+      "duration": "PT20M49S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "WVgWYS7JU2c",
+      "title": "Attempting to Skimboard Hurricane Swell in Cabo San Lucas",
+      "thumbnail": "https://i.ytimg.com/vi/WVgWYS7JU2c/maxresdefault.jpg",
+      "publishedAt": "2026-07-15T23:53:43Z",
+      "duration": "PT15M2S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "TPQjl3JDLrE",
+      "title": "Surfing Weird Square Waves in Alaska",
+      "thumbnail": "https://i.ytimg.com/vi/TPQjl3JDLrE/maxresdefault.jpg",
+      "publishedAt": "2026-07-12T14:41:25Z",
+      "duration": "PT31M33S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "TYdabQoUj2g",
+      "title": "8yr Old Skimboarding like a PRO! The Future is bright",
+      "thumbnail": "https://i.ytimg.com/vi/TYdabQoUj2g/maxresdefault.jpg",
+      "publishedAt": "2026-06-29T22:19:49Z",
+      "duration": "PT11M53S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "1bGda29GHik",
+      "title": "600ft Tall Calving Glacier Causes Surfable Tsunami Wave",
+      "thumbnail": "https://i.ytimg.com/vi/1bGda29GHik/maxresdefault.jpg",
+      "publishedAt": "2026-06-16T14:52:51Z",
+      "duration": "PT18M4S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "Pb9sFrceJXM",
+      "title": "RED Flag Surf Conditions in Laguna Beach: Lifeguards Rescue 100+ people in ONE DAY",
+      "thumbnail": "https://i.ytimg.com/vi/Pb9sFrceJXM/maxresdefault.jpg",
+      "publishedAt": "2026-06-11T19:38:48Z",
+      "duration": "PT26M44S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "Cd3XnvVbEZw",
+      "title": "Surf Report: Water Temp (3°C/37°F) Waves (Good to Epic) Crowd (1 Bear)",
+      "thumbnail": "https://i.ytimg.com/vi/Cd3XnvVbEZw/maxresdefault.jpg",
+      "publishedAt": "2026-05-28T23:40:48Z",
+      "duration": "PT20M15S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "32KsGsPJTXo",
+      "title": "Attempting to Surf a Tidal Wave in Alaska",
+      "thumbnail": "https://i.ytimg.com/vi/32KsGsPJTXo/maxresdefault.jpg",
+      "publishedAt": "2026-05-17T23:44:45Z",
+      "duration": "PT19M31S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "GNjboRhoQXM",
+      "title": "Weirdest Wave I've Ever Surfed",
+      "thumbnail": "https://i.ytimg.com/vi/GNjboRhoQXM/maxresdefault.jpg",
+      "publishedAt": "2026-05-13T00:34:33Z",
+      "duration": "PT15M36S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "DatUzs_rbSQ",
+      "title": "Before, During, and After River Connects to Ocean",
+      "thumbnail": "https://i.ytimg.com/vi/DatUzs_rbSQ/maxresdefault.jpg",
+      "publishedAt": "2026-05-04T19:25:57Z",
+      "duration": "PT10M37S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "eL0tC6bhGJw",
+      "title": "Miracle March: Dream Day for Surfing in Laguna Beach",
+      "thumbnail": "https://i.ytimg.com/vi/eL0tC6bhGJw/maxresdefault.jpg",
+      "publishedAt": "2026-03-28T18:51:23Z",
+      "duration": "PT21M35S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "uA_nUbND-vI",
+      "title": "Stay Dry and Win $1000: Skimboarding Contest in Big Waves",
+      "thumbnail": "https://i.ytimg.com/vi/uA_nUbND-vI/maxresdefault.jpg",
+      "publishedAt": "2026-03-14T22:27:58Z",
+      "duration": "PT24M57S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "qdFPyMSKfow",
+      "title": "Skimboarding with 5X World Champion Lucas Fink",
+      "thumbnail": "https://i.ytimg.com/vi/qdFPyMSKfow/maxresdefault.jpg",
+      "publishedAt": "2026-03-10T15:01:35Z",
+      "duration": "PT23M12S",
+      "title_rule": "exact YouTube title"
+    },
+    {
+      "youtube_id": "KrHrIAjSlog",
+      "title": "POV Skimboarding The Dreamland: Perfect mini Wedge in Crystal Clear water",
+      "thumbnail": "https://i.ytimg.com/vi/KrHrIAjSlog/maxresdefault.jpg",
+      "publishedAt": "2025-12-24T21:03:42Z",
+      "duration": "PT14M30S",
+      "title_rule": "exact YouTube title"
+    }
+  ],
+  "signed_in_as": "Ret Media info@retmediaagency.com",
+  "direction": "newest to oldest, starting at Emopy6D_z2A",
+  "last_youtube_check": "Wv-tx8xNUOM",
+  "last_youtube_check_note": "newest public upload seen 2026-12-19; it is a Short and is not posted to Spotify",
+  "next_backlog": {
+    "youtube_id": "CTT96FQuFjI",
+    "title": "A Shovel Made This Wave",
+    "thumbnail": "https://i.ytimg.com/vi/CTT96FQuFjI/maxresdefault.jpg",
+    "title_rule": "exact YouTube title"
+  },
+  "last_posted": "Emopy6D_z2A"
+}
