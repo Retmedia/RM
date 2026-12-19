@@ -39,3 +39,4 @@ Every morning, take Blair's new YouTube long-form uploads from the last 7 days a
 - Do not turn on Blair Snapchat, Dylan YT long, Xander, or Trybe (cancelled). Stories and Lucas jobs are separate recipes on this agent.
 - Do not store passwords, tokens, or cookies in this repo.
 - Do not add new Grok server routines.
+- The same 9:00 AM PT timer also runs [`blair-spotify-video-daily.md`](blair-spotify-video-daily.md). That Spotify step only reads public YouTube long-form and posts to Spotify. Do not upload or change anything on Blair's YouTube channel.
