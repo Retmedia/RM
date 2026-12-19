@@ -1,6 +1,6 @@
 # Skid Kids YouTube long-form → Spotify video episodes (CMO)
 
-**Status:** Signed in on this agent as Ret Media (`info@retmediaagency.com`). The earlier Spotify episode `Homes taking it on the cliffs` was a private short clip and is not part of this backlog. Next post is the public long-form `California's Ocean is Steaming Hot in December!`.  
+**Status:** Signed in on this agent as Ret Media (`info@retmediaagency.com`). Posted `California's Ocean is Steaming Hot in December!` on 2026-12-19 as a video episode, exact YouTube title, same YouTube thumbnail, length 18:31. Next backlog post is `A Shovel Made This Wave` (`CTT96FQuFjI`). The earlier Spotify episode `Homes taking it on the cliffs` was a private short clip and is not part of this backlog.  
 **Desk:** CMO only.  
 **Schedule:** Daily 9:00 AM America/Los_Angeles, folded into the Blair YT timer because this agent can hold only 5 timers. New public long-form uploads post to Spotify on that check. The backlog posts the next older public long-form on that same daily run, one backlog video per day.  
 **Failure:** Email Garrett at info@.  
@@ -38,10 +38,10 @@
 1. Confirm Spotify for Creators is signed in as `info@retmediaagency.com` on Skid Kids. If the dashboard is a login page, stop and do not guess a password. A fresh email code can be read from the info@ inbox.
 2. List existing Spotify episode titles. Skip any YouTube title already on the show.
 3. Daily check first: list the newest public YouTube uploads. Any public long-form newer than the last check that is not on Spotify and is not the skip video gets posted on this run, newest first. Shorts and private videos are ignored.
-4. Then post the next unposted backlog item, walking from `California's Ocean is Steaming Hot in December!` toward the oldest of the 60. One backlog video per daily run. Skip `Uqsm2KjlPMk`.
-5. Download that YouTube video and its thumbnail. Use a landscape file at least 1280x720. Do not post a 640x360 Facebook copy.
-6. Upload as a Spotify video episode. Title = exact YouTube title. Thumbnail = YouTube thumbnail (`maxresdefault` / `hqdefault`).
-7. Verify the episode is on the show. Append a Notion one-liner.
+4. Then post the next unposted backlog item from `next_backlog`, walking older through the 60. One backlog video per daily run. Skip anything already on the show. Skip `Uqsm2KjlPMk`.
+5. Download that public YouTube video and its thumbnail. Use a landscape file at least 1280x720. Do not post a 640x360 Facebook copy. Do not sign into Blair's YouTube and do not store YouTube cookies. If this cloud machine's yt-dlp is blocked by YouTube's bot check, download the same public video with yt-dlp on the approved Mac worker, keep the transfer private, and copy the file onto the machine that uploads to Spotify. Confirm the file is landscape at least 1280x720 and the duration matches the YouTube video before upload. If that download path is unavailable, stop and email Garrett. Do not post a lower-resolution copy.
+6. Upload as a Spotify video episode. Title = exact YouTube title. Thumbnail = YouTube thumbnail (`maxresdefault` / `hqdefault`). Description = the YouTube description. Select Publish date Now before clicking Publish.
+7. Verify the episode is on the show with that title and a video length that matches. Append a Notion one-liner. Move `next_backlog` to the following unposted item.
 
 ## Non-goals
 

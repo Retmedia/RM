@@ -8,8 +8,7 @@
   "youtube_rule": "read only; never upload, publish, or change Blair YouTube",
   "cadence": "daily check posts new public long-form immediately; backlog walks older, one backlog video per day",
   "catchup_target": 60,
-  "catchup_posted": 0,
-  "blocked": "waiting for a landscape YouTube file at least 1280x720; do not post the 640x360 Facebook copy",
+  "catchup_posted": 1,
   "skip": [
     {
       "youtube_id": "Uqsm2KjlPMk",
@@ -24,7 +23,19 @@
       "reason": "private short clip posted before the long-form rule; leave it unless Garrett asks to delete"
     }
   ],
-  "posted": [],
+  "posted": [
+    {
+      "youtube_id": "Emopy6D_z2A",
+      "title": "California's Ocean is Steaming Hot in December!",
+      "spotify_episode_id": "2z9oTuXyla4tHowyDmfhcM",
+      "spotify_status": "Published",
+      "published_at": "2026-12-19",
+      "length": "18:31",
+      "format": "Video",
+      "title_rule": "exact YouTube title",
+      "thumbnail_rule": "same YouTube thumbnail"
+    }
+  ],
   "queue": [
     {
       "youtube_id": "Emopy6D_z2A",
@@ -514,9 +525,10 @@
   "last_youtube_check": "Wv-tx8xNUOM",
   "last_youtube_check_note": "newest public upload seen 2026-12-19; it is a Short and is not posted to Spotify",
   "next_backlog": {
-    "youtube_id": "Emopy6D_z2A",
-    "title": "California's Ocean is Steaming Hot in December!",
-    "thumbnail": "https://i.ytimg.com/vi/Emopy6D_z2A/maxresdefault.jpg",
+    "youtube_id": "CTT96FQuFjI",
+    "title": "A Shovel Made This Wave",
+    "thumbnail": "https://i.ytimg.com/vi/CTT96FQuFjI/maxresdefault.jpg",
     "title_rule": "exact YouTube title"
-  }
+  },
+  "last_posted": "Emopy6D_z2A"
 }
