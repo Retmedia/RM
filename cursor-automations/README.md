@@ -17,7 +17,7 @@ Recipes in this folder are specs. Live means a `subscribe_timer` on this cloud a
 - Dylan YT → FB
 - Xander (all)
 - Trybe / Foreign Waters invites
-- Blair monthly RM-drive TikTok Studio load
+- Blair monthly RM-drive TikTok Studio load. Cancelled again 2026-12-19. Do not upload or schedule videos onto Blair TikTok.
 - Blair Facebook Graph automations still cancelled: 15 TikTok + 15 Shorts → FB, FB Stories 10/day, and Creek Break Graph wave. Blair YT long → FB was restored 2026-12-19 as a daily new-long check only.
 
 ## Out of scope on this desk
