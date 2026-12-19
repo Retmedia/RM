@@ -18,7 +18,7 @@ Every morning, take Blair's new YouTube long-form uploads from the last 7 days a
 
 ## Runbook
 
-1. List long-form uploads from the last 7 days on `@SkidKids` (skip Shorts). Prefer YouTube Data API via Composio; if quota is exhausted, use yt-dlp listing. Downloads must use yt-dlp only (never SnapTik, no watermark). If yt-dlp hits a YouTube bot/sign-in wall, stop and report that cookies are required on this VM. Do not guess titles or dates.
+1. List long-form uploads from the last 7 days on `@SkidKids` (skip Shorts). Prefer YouTube Data API via Composio; if quota is exhausted, use yt-dlp listing. Downloads must use yt-dlp only (never SnapTik, no watermark). Never sign into YouTube and never store cookies. If this cloud machine's yt-dlp is blocked by YouTube's bot check, download the same public long-form on the approved Mac worker, keep the transfer private through the Ret Media Drive transfer folder, and copy the file onto the machine that uploads to Facebook. Require a landscape file at least 1280x720 whose duration matches the YouTube video. Do not use a Facebook source copy, a 640x360 file, or a square crop as the download. If that download path is unavailable, stop and email Garrett. Do not guess titles or dates.
 2. Check Blair's Facebook Page via Graph for reels and scheduled posts. Already posted = same title or clearly the same video, published or scheduled. Match by footage when titles differ. Never post twice.
 3. For each missing video, oldest first:
    - Download with yt-dlp.
