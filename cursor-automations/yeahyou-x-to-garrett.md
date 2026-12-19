@@ -39,7 +39,7 @@ Before posting, page `@garrett_abdulla` posts and skip any video whose title alr
 Timer name: `cmo-yeahyou-x-catchup`  
 Cron while PST: `0 */2 * * *` (every 2 hours UTC; fires ~12x/day).
 
-Each fire: post **one** oldest-missing video, then stop. Update `cursor-automations/state/yeahyou-x-queue.json`. When queue is empty, **unsubscribe this catch-up timer**, restore Creek Break timer if it was paused for the 5-timer cap, and leave only the every-3-days checker (folded into daily gate below if no free timer slot).
+Each fire: post **one** oldest-missing video, then stop. Update `cursor-automations/state/yeahyou-x-queue.json`. When queue is empty, **unsubscribe this catch-up timer** and leave only the every-3-days checker. Do not restore the Creek Break timer. Creek Break was cancelled on 2026-12-19.
 
 ### Ongoing (every 3 days)
 

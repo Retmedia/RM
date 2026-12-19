@@ -2,7 +2,7 @@
 
 **Status:** Signed in on this agent as Ret Media (`info@retmediaagency.com`). Posted `California's Ocean is Steaming Hot in December!` on 2026-12-19 as a video episode, exact YouTube title, same YouTube thumbnail, length 18:31. Next backlog post is `A Shovel Made This Wave` (`CTT96FQuFjI`). The earlier Spotify episode `Homes taking it on the cliffs` was a private short clip and is not part of this backlog.  
 **Desk:** CMO only.  
-**Schedule:** Daily 9:00 AM America/Los_Angeles, folded into the Blair YT timer because this agent can hold only 5 timers. New public long-form uploads post to Spotify on that check. The backlog posts the next older public long-form on that same daily run, one backlog video per day.  
+**Schedule:** Daily 9:00 AM America/Los_Angeles on timer `cmo-blair-spotify-daily`. This job does not post to Blair Facebook. New public long-form uploads post to Spotify on that check. The backlog posts the next older public long-form on that same daily run, one backlog video per day.  
 **Failure:** Email Garrett at info@.  
 **Identity:** Spotify account Ret Media, `info@retmediaagency.com`, already a member of Skid Kids. Do not use the Yeah You Podcast account. Dashboard: https://creators.spotify.com/pod/show/2OUH82gcqH6EHOjnHpvPlU/episodes  
 **Show:** Skid Kids, id `2OUH82gcqH6EHOjnHpvPlU`  

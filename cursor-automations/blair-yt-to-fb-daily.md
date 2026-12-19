@@ -1,6 +1,6 @@
 # Blair YT to FB 1:1 daily (CMO Graph)
 
-**Status:** Cursor cloud timer on this Grok Build agent (see Notion Client posting automations).  
+**Status:** Cancelled 2026-12-19 by Garrett. Do not post Blair YouTube longs to Facebook. Timer `cmo-blair-yt-to-fb-daily` is unsubscribed. Spotify posting is a separate timer and is not part of this Facebook job.  
 **Desk:** CMO only. Do not touch CFO / CEO / other desks.  
 **Standing go:** Garrett 2026-11-01.  
 **Schedule:** Daily 9:00 AM America/Los_Angeles.  

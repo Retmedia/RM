@@ -1,6 +1,6 @@
 # Creek Break merged Graph wave (CMO Graph)
 
-**Status:** Cursor cloud timer subscribed on this Grok Build agent. First clean cloud run is BLOCKED until plan/logs/clips are available on this VM (see Unblock).  
+**Status:** Cancelled 2026-12-19 by Garrett. Do not run. Timer `cmo-blair-creek-break-wave` is unsubscribed. Do not restore this timer.  
 **Desk:** CMO only. Do not touch CFO / CEO / other desks.  
 **Locked cadence (Garrett 2026-10-30):** one Creek Break post every 2 days at 10:00 AM PT, Nov 1 2026 through Apr 30 2027, no double days, from a merged plan of 91 clips (Batch 1 + Batch 2).  
 **Cloud timer schedule:** Mon and Thu 9:00 AM America/Los_Angeles (window fill / reschedule run). Do not invent a different publish cadence.  

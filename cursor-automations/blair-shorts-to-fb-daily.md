@@ -1,6 +1,6 @@
 # Blair 15 TikTok + 15 YT Shorts → Facebook daily (CMO Graph)
 
-**Status:** Cursor cloud timer on this Grok Build agent.  
+**Status:** Cancelled 2026-12-19 by Garrett. Do not run. Timer `cmo-blair-shorts-to-fb-daily` is unsubscribed.  
 **Desk:** CMO only.  
 **Schedule:** Daily 7:00 AM America/Los_Angeles.  
 **Failure:** Email Garrett at info@.  

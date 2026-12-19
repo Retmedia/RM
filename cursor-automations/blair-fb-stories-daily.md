@@ -1,6 +1,6 @@
 # Blair Facebook Stories 10/day (CMO Graph)
 
-**Status:** Cursor cloud timer on this Grok Build agent.  
+**Status:** Cancelled 2026-12-19 by Garrett. Do not run. Timer `cmo-blair-fb-stories-daily` is unsubscribed.  
 **Desk:** CMO only.  
 **Schedule:** Daily 9:30 PM America/Los_Angeles (after that day's long + short FB posts have landed).  
 **Failure:** Email Garrett at info@.  
