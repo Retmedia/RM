@@ -1,6 +1,6 @@
 # Blair YT to FB 1:1 daily (CMO Graph)
 
-**Status:** Cancelled 2026-12-19 by Garrett. Do not post Blair YouTube longs to Facebook. Timer `cmo-blair-yt-to-fb-daily` is unsubscribed. Spotify posting is a separate timer and is not part of this Facebook job.  
+**Status:** Live again 2026-12-19. Daily check for new public YouTube long-form, then post any missing long to Blair Facebook. Timer `cmo-blair-yt-to-fb-daily`. Spotify stays on its own timer and is not part of this Facebook job.  
 **Desk:** CMO only. Do not touch CFO / CEO / other desks.  
 **Standing go:** Garrett 2026-11-01.  
 **Schedule:** Daily 9:00 AM America/Los_Angeles.  
@@ -36,7 +36,7 @@ Every morning, take Blair's new YouTube long-form uploads from the last 7 days a
 
 ## Non-goals
 
-- Do not turn on Blair Snapchat, Dylan YT long, Xander, or Trybe (cancelled). Stories and Lucas jobs are separate recipes on this agent.
+- Do not turn on Blair Snapchat, Dylan YT long, Xander, or Trybe (cancelled). Blair TikTok, Shorts, Stories, and Creek Break stay cancelled.
 - Do not store passwords, tokens, or cookies in this repo.
 - Do not add new Grok server routines.
-- The same 9:00 AM PT timer also runs [`blair-spotify-video-daily.md`](blair-spotify-video-daily.md). That Spotify step only reads public YouTube long-form and posts to Spotify. Do not upload or change anything on Blair's YouTube channel.
+- Spotify runs on [`blair-spotify-video-daily.md`](blair-spotify-video-daily.md) and its own timer. Do not upload or change anything on Blair's YouTube channel.

@@ -6,6 +6,7 @@ Recipes in this folder are specs. Live means a `subscribe_timer` on this cloud a
 
 | Recipe | File | Timer | Schedule (America/Los_Angeles) |
 | --- | --- | --- | --- |
+| Blair YT long → FB 1:1 | [`blair-yt-to-fb-daily.md`](blair-yt-to-fb-daily.md) | `cmo-blair-yt-to-fb-daily` | Daily 9:00 AM PT. New public long-form only. Skip Shorts. |
 | Lucas TikTok → FB (+ new YT long check in same run) | [`lucas-tt-to-fb-daily.md`](lucas-tt-to-fb-daily.md) + [`lucas-yt-long-to-fb.md`](lucas-yt-long-to-fb.md) | `cmo-lucas-tt-to-fb-daily` | Daily 6:00 AM PT (YT long folded here; agent max 5 timers) |
 | Yeah You longforms → Garrett X (title + thumb) | [`yeahyou-x-to-garrett.md`](yeahyou-x-to-garrett.md) | `cmo-yeahyou-x-catchup` | Every 2h until queue empty, then every 3 days for new uploads. State: [`state/yeahyou-x-queue.json`](state/yeahyou-x-queue.json). Needs X `tweet.write` scope. Do not restore Creek Break. |
 | Skid Kids long-form → Spotify (title + thumb) | [`blair-spotify-video-daily.md`](blair-spotify-video-daily.md) | `cmo-blair-spotify-daily` | Daily 9:00 AM PT. Does not post to Blair Facebook. New public long-form posts immediately. `California's Ocean is Steaming Hot in December!` is posted. Next backlog is `A Shovel Made This Wave`, then older public long-form, one backlog video per day. Skip Shorts, private clips, and `Uqsm2KjlPMk`. Do not post to Blair's YouTube. If cloud yt-dlp is blocked, download on the approved Mac worker and move the file privately through the Ret Media Drive transfer folder. State: [`state/blair-spotify-queue.json`](state/blair-spotify-queue.json). |
@@ -17,7 +18,7 @@ Recipes in this folder are specs. Live means a `subscribe_timer` on this cloud a
 - Xander (all)
 - Trybe / Foreign Waters invites
 - Blair monthly RM-drive TikTok Studio load
-- Blair Facebook Graph automations, cancelled 2026-12-19: YT long → FB, 15 TikTok + 15 Shorts → FB, FB Stories 10/day, and Creek Break Graph wave. Do not post to Blair Facebook Page `128821937198419` from these recipes.
+- Blair Facebook Graph automations still cancelled: 15 TikTok + 15 Shorts → FB, FB Stories 10/day, and Creek Break Graph wave. Blair YT long → FB was restored 2026-12-19 as a daily new-long check only.
 
 ## Out of scope on this desk
 
