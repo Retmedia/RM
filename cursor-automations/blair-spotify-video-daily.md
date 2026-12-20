@@ -1,6 +1,6 @@
 # Skid Kids YouTube long-form → Spotify video episodes (CMO)
 
-**Status:** Signed in on this agent as Ret Media (`info@retmediaagency.com`). Posted `California's Ocean is Steaming Hot in December!` on 2026-12-19 as a video episode, exact YouTube title, same YouTube thumbnail, length 18:31. That live episode keeps the old title unless Garrett asks to change it. Next backlog post is `A Shovel Made This Wave` (`CTT96FQuFjI`), Spotify title `A Shovel Made This Wave (December 10, 2026)`. The earlier Spotify episode `Homes taking it on the cliffs` was a private short clip and is not part of this backlog.  
+**Status:** Signed in on this agent as Ret Media (`info@retmediaagency.com`). Posted `California's Ocean is Steaming Hot in December!` on 2026-12-19 as a video episode, exact YouTube title, same YouTube thumbnail, length 18:31. That live episode keeps the old title unless Garrett asks to change it. Next backlog post is `A Shovel Made This Wave` (`CTT96FQuFjI`), Spotify title `A Shovel Made This Wave (12.10.26)`. The earlier Spotify episode `Homes taking it on the cliffs` was a private short clip and is not part of this backlog.  
 **Desk:** CMO only.  
 **Schedule:** Daily 9:00 AM America/Los_Angeles on timer `cmo-blair-spotify-daily`. This job does not post to Blair Facebook. New public long-form uploads post to Spotify on that check. The backlog posts the next older public long-form on that same daily run, one backlog video per day.  
 **Failure:** Email Garrett at info@.  
@@ -22,15 +22,15 @@ Use this for every Spotify post from 2026-12-20 onward.
 
 1. Start with the YouTube title.
 2. Remove `today`, `right now`, and `this morning`, including different capitalization. Rework the leftover words so the title still reads as a normal sentence. Do not leave a dangling word, a double space, or a title that still claims the video is current.
-3. Append the YouTube publish date at the end, in America/Los_Angeles, as ` (Month D, YYYY)`. Use the Pacific calendar date of `publishedAt`, not the UTC date.
+3. Append the YouTube publish date at the end, in America/Los_Angeles, as ` (M.D.YY)`. Use the Pacific calendar date of `publishedAt`, not the UTC date. Do not pad the month or day with a leading zero.
 4. Keep the YouTube thumbnail unchanged.
 5. Do not change a title on Blair's YouTube channel.
 
 Examples:
-- `A Shovel Made This Wave` posted on YouTube 2026-12-10 PT becomes `A Shovel Made This Wave (December 10, 2026)`.
-- `Killer Whales Hunting in Laguna Beach Today!` posted 2026-11-22 PT becomes `Killer Whales Hunting in Laguna Beach! (November 22, 2026)`.
-- `High Tide at the Train Tracks! Waves are Big in California Today` posted 2026-10-20 PT becomes `High Tide at the Train Tracks! Waves are Big in California (October 20, 2026)`.
-- `Sea Cliff below Pacific Coast HWY fell in to the water This Morning` posted 2026-10-13 PT becomes `Sea Cliff below Pacific Coast HWY fell in to the water (October 13, 2026)`.
+- `A Shovel Made This Wave` posted on YouTube 2026-12-10 PT becomes `A Shovel Made This Wave (12.10.26)`.
+- `Killer Whales Hunting in Laguna Beach Today!` posted 2026-11-22 PT becomes `Killer Whales Hunting in Laguna Beach! (11.22.26)`.
+- `High Tide at the Train Tracks! Waves are Big in California Today` posted 2026-10-20 PT becomes `High Tide at the Train Tracks! Waves are Big in California (10.20.26)`.
+- `Sea Cliff below Pacific Coast HWY fell in to the water This Morning` posted 2026-10-13 PT becomes `Sea Cliff below Pacific Coast HWY fell in to the water (10.13.26)`.
 
 ## What counts as long-form
 

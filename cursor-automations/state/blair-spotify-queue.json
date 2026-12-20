@@ -3,7 +3,7 @@
   "show_name": "Skid Kids",
   "dashboard": "https://creators.spotify.com/pod/show/2OUH82gcqH6EHOjnHpvPlU/episodes",
   "source": "public YouTube @SkidKids long-form only, starting at California's Ocean is Steaming Hot in December and walking older",
-  "format": "Spotify title starts from the YouTube title, removes today, right now, and this morning, reworks the leftover words, and ends with the Pacific YouTube post date. Thumbnail stays the YouTube thumbnail",
+  "format": "Spotify title starts from the YouTube title, removes today, right now, and this morning, reworks the leftover words, and ends with the Pacific YouTube post date as (M.D.YY). Thumbnail stays the YouTube thumbnail",
   "long_form_rule": "public and duration 8 minutes or longer; skip Shorts and private clips",
   "youtube_rule": "read only; never upload, publish, or change Blair YouTube",
   "cadence": "daily check posts new public long-form immediately; backlog walks older, one backlog video per day",
@@ -530,7 +530,7 @@
     "thumbnail": "https://i.ytimg.com/vi/CTT96FQuFjI/maxresdefault.jpg",
     "title_rule": "youtube title is the source; Spotify title follows the dated title rule",
     "youtube_published_pt": "2026-12-10",
-    "spotify_title": "A Shovel Made This Wave (December 10, 2026)"
+    "spotify_title": "A Shovel Made This Wave (12.10.26)"
   },
   "last_posted": "Emopy6D_z2A",
   "title_rule": "From 2026-12-20, Spotify title = reworked YouTube title plus Pacific publish date. Do not change the YouTube title."
