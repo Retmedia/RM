@@ -9,7 +9,7 @@ Recipes in this folder are specs. Live means a `subscribe_timer` on this cloud a
 | Blair YT long → FB 1:1 | [`blair-yt-to-fb-daily.md`](blair-yt-to-fb-daily.md) | `cmo-blair-yt-to-fb-daily` | Daily 9:00 AM PT. New public long-form only. Skip Shorts. |
 | Lucas TikTok → FB (+ new YT long check in same run) | [`lucas-tt-to-fb-daily.md`](lucas-tt-to-fb-daily.md) + [`lucas-yt-long-to-fb.md`](lucas-yt-long-to-fb.md) | `cmo-lucas-tt-to-fb-daily` | Daily 6:00 AM PT (YT long folded here; agent max 5 timers) |
 | Yeah You longforms → Garrett X (title + thumb) | [`yeahyou-x-to-garrett.md`](yeahyou-x-to-garrett.md) | `cmo-yeahyou-x-catchup` | Every 2h until queue empty, then every 3 days for new uploads. State: [`state/yeahyou-x-queue.json`](state/yeahyou-x-queue.json). Needs X `tweet.write` scope. Do not restore Creek Break. |
-| Skid Kids long-form → Spotify (title + thumb) | [`blair-spotify-video-daily.md`](blair-spotify-video-daily.md) | `cmo-blair-spotify-daily` | Daily 9:00 AM PT. Does not post to Blair Facebook. New public long-form posts immediately. `California's Ocean is Steaming Hot in December!` is posted. Next backlog is `A Shovel Made This Wave`, then older public long-form, one backlog video per day. Skip Shorts, private clips, and `Uqsm2KjlPMk`. Do not post to Blair's YouTube. If cloud yt-dlp is blocked, download on the approved Mac worker and move the file privately through the Ret Media Drive transfer folder. State: [`state/blair-spotify-queue.json`](state/blair-spotify-queue.json). |
+| Skid Kids long-form → Spotify (dated title + thumb) | [`blair-spotify-video-daily.md`](blair-spotify-video-daily.md) | `cmo-blair-spotify-daily` | Daily 9:00 AM PT. Does not post to Blair Facebook. New public long-form posts immediately. `California's Ocean is Steaming Hot in December!` is posted. Next backlog is `A Shovel Made This Wave (December 10, 2026)`, then older public long-form, one backlog video per day. Spotify titles drop today, right now, and this morning, then end with the Pacific YouTube post date. Thumbnail stays the YouTube thumbnail. Skip Shorts, private clips, and `Uqsm2KjlPMk`. Do not post to Blair's YouTube. If cloud yt-dlp is blocked, download on the approved Mac worker and move the file privately through the Ret Media Drive transfer folder. State: [`state/blair-spotify-queue.json`](state/blair-spotify-queue.json). |
 
 ## Cancelled (do not restore)
 
@@ -34,7 +34,7 @@ Recipes in this folder are specs. Live means a `subscribe_timer` on this cloud a
 - HQ timezone: America/Los_Angeles.
 - No em dashes, hashtags, or view counts in Facebook captions.
 - **Titles are mandatory on every Facebook Reel/video.** Always set Graph `title` **and** `description` to the cleaned source caption (same string). Never publish with an empty title, and never leave Meta’s auto title `TikTok video #<id>` in place. If the source caption is empty after strip, **skip the post** — do not invent a title and do not ship the ID placeholder.
-- **Spotify episodes use the same YouTube title and the same YouTube thumbnail.** Do not rewrite either one.
+- **Spotify episodes keep the same YouTube thumbnail.** New Spotify titles start from the YouTube title, remove today, right now, and this morning, rework the leftover words, and end with the Pacific date the video was posted on YouTube. Do not change the YouTube title.
 - **Skid Kids Spotify posts only public YouTube long-form.** Do not post Shorts or private clips. Do not upload or change anything on Blair's YouTube channel.
 
 ## Source
