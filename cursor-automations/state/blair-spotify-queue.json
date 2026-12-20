@@ -8,7 +8,7 @@
   "youtube_rule": "read only; never upload, publish, or change Blair YouTube",
   "cadence": "daily check posts new public long-form immediately; backlog walks older, one backlog video per day",
   "catchup_target": 60,
-  "catchup_posted": 1,
+  "catchup_posted": 2,
   "skip": [
     {
       "youtube_id": "Uqsm2KjlPMk",
@@ -33,6 +33,17 @@
       "length": "18:31",
       "format": "Video",
       "title_rule": "posted 2026-12-19 with the exact YouTube title; leave that live title unless Garrett asks to change it",
+      "thumbnail_rule": "same YouTube thumbnail"
+    },
+    {
+      "youtube_id": "CTT96FQuFjI",
+      "title": "A Shovel Made This Wave",
+      "spotify_title": "A Shovel Made This Wave (12.10.26)",
+      "spotify_status": "Published",
+      "published_at": "2026-12-20",
+      "length": "17:11",
+      "format": "Video",
+      "youtube_published_pt": "2026-12-10",
       "thumbnail_rule": "same YouTube thumbnail"
     }
   ],
@@ -522,16 +533,16 @@
   ],
   "signed_in_as": "Ret Media info@retmediaagency.com",
   "direction": "newest to oldest, starting at Emopy6D_z2A",
-  "last_youtube_check": "kDjoNhmHrJU",
-  "last_youtube_check_note": "2026-12-19 9:00 AM PT check: newest public upload is a 45s Short and is not posted to Spotify. Backlog stayed on A Shovel Made This Wave because California's Ocean is Steaming Hot in December! already posted on 2026-12-19.",
+  "last_youtube_check": "gFLCo6bSsBQ",
+  "last_youtube_check_note": "2026-12-20 9:00 AM PT check: newest public upload gFLCo6bSsBQ California VS El Niño is a 16s Short. No new public long-form. Posted backlog A Shovel Made This Wave (12.10.26).",
   "next_backlog": {
-    "youtube_id": "CTT96FQuFjI",
-    "title": "A Shovel Made This Wave",
-    "thumbnail": "https://i.ytimg.com/vi/CTT96FQuFjI/maxresdefault.jpg",
+    "youtube_id": "0hedJQ8xcDA",
+    "title": "High Tide VS Low Tide: Where Did The Sand Go in Laguna Beach?",
+    "thumbnail": "https://i.ytimg.com/vi/0hedJQ8xcDA/maxresdefault.jpg",
     "title_rule": "youtube title is the source; Spotify title follows the dated title rule",
-    "youtube_published_pt": "2026-12-10",
-    "spotify_title": "A Shovel Made This Wave (12.10.26)"
+    "youtube_published_pt": "2026-12-06",
+    "spotify_title": "High Tide VS Low Tide: Where Did The Sand Go in Laguna Beach? (12.6.26)"
   },
-  "last_posted": "Emopy6D_z2A",
+  "last_posted": "CTT96FQuFjI",
   "title_rule": "From 2026-12-20, Spotify title = reworked YouTube title plus Pacific publish date. Do not change the YouTube title."
 }
