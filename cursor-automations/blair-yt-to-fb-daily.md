@@ -1,6 +1,6 @@
 # Blair YT to FB 1:1 daily (CMO Graph)
 
-**Status:** Live again 2026-12-19. Daily check for new public YouTube long-form, then post any missing long to Blair Facebook. Timer `cmo-blair-yt-to-fb-daily`. Spotify stays on its own timer and is not part of this Facebook job.  
+**Status:** Live again 2026-12-19. Daily check for new public YouTube long-form, then post any missing long to Blair Facebook. Timer `cmo-blair-yt-to-fb-daily`. Spotify stays on its own timer and is not part of this Facebook job. Cloud only as of 2026-12-23. Do not open or control Garrett's Mac screen.  
 **Desk:** CMO only. Do not touch CFO / CEO / other desks.  
 **Standing go:** Garrett 2026-11-01.  
 **Schedule:** Daily 9:00 AM America/Los_Angeles.  
@@ -18,7 +18,7 @@ Every morning, take Blair's new YouTube long-form uploads from the last 7 days a
 
 ## Runbook
 
-1. List long-form uploads from the last 7 days on `@SkidKids` (skip Shorts). Prefer YouTube Data API via Composio; if quota is exhausted, use yt-dlp listing. Downloads must use yt-dlp only (never SnapTik, no watermark). Never sign into YouTube and never store cookies. If this cloud machine's yt-dlp is blocked by YouTube's bot check, download the same public long-form on the approved Mac worker, keep the transfer private through the Ret Media Drive transfer folder, and copy the file onto the machine that uploads to Facebook. Require a landscape file at least 1280x720 whose duration matches the YouTube video. Do not use a Facebook source copy, a 640x360 file, or a square crop as the download. If that download path is unavailable, stop and email Garrett. Do not guess titles or dates.
+1. List long-form uploads from the last 7 days on `@SkidKids` (skip Shorts). Prefer YouTube Data API via Composio; if quota is exhausted, use yt-dlp listing. Do this job on the cloud machine only. Do not open or control Garrett's Mac screen. Downloads must use yt-dlp only (never SnapTik, no watermark). Never sign into YouTube and never store cookies. If this cloud machine's yt-dlp is blocked by YouTube's bot check, use the same cloud stream path that posted the Dec 18 ocean reel: list public streams with TikHub, take a landscape stream at least 1280x720, and keep the original audio. Confirm the stream actually downloads on this cloud machine before posting. Do not hand Facebook a 640x360 progressive file. Require a landscape file at least 1280x720 whose duration matches the YouTube video. Do not use a Facebook source copy, a 640x360 file, or a square crop as the download. If the cloud download path cannot produce that file, stop and email Garrett. Do not fall back to the Mac. Do not guess titles or dates.
 2. Check Blair's Facebook Page via Graph for reels and scheduled posts. Already posted = same title or clearly the same video, published or scheduled. Match by footage when titles differ. Never post twice.
 3. For each missing video, oldest first:
    - Download with yt-dlp.
