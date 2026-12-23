@@ -60,6 +60,7 @@ Set Graph `title` and `description` both to the exact YouTube title. No hashtags
   18. `YNbtk0OTngo` TAKING ON KELLYS WAVE POOL WITH KAI LENNY AND REDBULL SOAP BOX!
   19. `O5I-CFDFRBU` PUERTO ESCONDIDO BIGGEST SWELL IN 10 YEARS!
 - Cloud yt-dlp bot check blocked sample `tY3BFsGJ-5w`. Catch-up needs a working cloud stream download or a private Drive stage. Do not use Garrett's Mac screen.
+- 2026-12-23 11:00 AM PT daily check: no new `/videos` long. Full Page scan found 703 videos. Newest long `tY3BFsGJ-5w` is already on the Page. Next missing backlog is `pOi--4-Rpz0`. Cloud download failed with HTTP 403 on the signed 1080p stream. Posted nothing. Several titles from the first-100 audit are already on the Page and must not be posted again.
 
 ## Non-goals
 
