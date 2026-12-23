@@ -8,7 +8,10 @@ Recipes in this folder are specs. Live means a `subscribe_timer` on this cloud a
 | --- | --- | --- | --- |
 | Blair YT long → FB 1:1 | [`blair-yt-to-fb-daily.md`](blair-yt-to-fb-daily.md) | `cmo-blair-yt-to-fb-daily` | Daily 9:00 AM PT. New public long-form only. Skip Shorts. Cloud only. Do not use Garrett's Mac screen. |
 | Lucas TikTok → FB (+ new YT long check in same run) | [`lucas-tt-to-fb-daily.md`](lucas-tt-to-fb-daily.md) + [`lucas-yt-long-to-fb.md`](lucas-yt-long-to-fb.md) | `cmo-lucas-tt-to-fb-daily` | Daily 6:00 AM PT (YT long folded here; agent max 5 timers) |
-| Yeah You longforms → Garrett X (title + thumb) | [`yeahyou-x-to-garrett.md`](yeahyou-x-to-garrett.md) | `cmo-yeahyou-x-catchup` | Every 2h until queue empty, then every 3 days for new uploads. State: [`state/yeahyou-x-queue.json`](state/yeahyou-x-queue.json). Needs X `tweet.write` scope. Do not restore Creek Break. |
+| Yeah You Clips midforms → Spotify + FB | [`yeahyou-clips-to-spotify-fb-daily.md`](yeahyou-clips-to-spotify-fb-daily.md) | `cmo-yeahyou-daily` | Daily 10:00 AM PT. Cloud only. Do not use Garrett's Mac screen. `@YeahYouPodcastClip` `/videos` midforms → Spotify show `6PSxU4X3JkRJu1qCAvvexg` and Facebook Page `790379454169159`. Newest first. Same YouTube thumbnail. Folded with main-channel Facebook check (agent max 5 timers). State: [`state/yeahyou-clips-queue.json`](state/yeahyou-clips-queue.json). |
+| Yeah You main → FB | [`yeahyou-main-to-fb-daily.md`](yeahyou-main-to-fb-daily.md) | `cmo-yeahyou-daily` | Daily 10:00 AM PT on the same timer as Clips. `@YeahYouPodcasts` `/videos` non-Shorts → Facebook Page `790379454169159`. Newest first. State: [`state/yeahyou-main-fb-queue.json`](state/yeahyou-main-fb-queue.json). |
+| Nathan Florence YT long → FB | [`nathan-yt-to-fb-daily.md`](nathan-yt-to-fb-daily.md) | `cmo-nathan-yt-to-fb-daily` | Daily 11:00 AM PT. Cloud only. Do not use Garrett's Mac screen. `@nathanflorence` `/videos` >= 3 min → Facebook Page `325282754559050`. Newest first. Same YouTube thumbnail. State: [`state/nathan-yt-fb-queue.json`](state/nathan-yt-fb-queue.json). |
+| Yeah You longforms → Garrett X (title + thumb) | [`yeahyou-x-to-garrett.md`](yeahyou-x-to-garrett.md) | `cmo-yeahyou-x-catchup` | Paused awaiting X `tweet.write`. Do not restore Creek Break. State: [`state/yeahyou-x-queue.json`](state/yeahyou-x-queue.json). |
 | Skid Kids long-form → Spotify (dated title + thumb) | [`blair-spotify-video-daily.md`](blair-spotify-video-daily.md) | `cmo-blair-spotify-daily` | Daily 9:00 AM PT. Cloud only. Do not use Garrett's Mac screen. Does not post to Blair Facebook. New public long-form posts immediately. `California's Ocean is Steaming Hot in December!` is posted. `A Shovel Made This Wave (12.10.26)` is posted. `High Tide VS Low Tide: Where Did The Sand Go in Laguna Beach? (12.6.26)` is posted. Next backlog is `70mph Winds make Perfect Waves for Surfing in Laguna Beach (12.3.26)`, then older public long-form, one backlog video per day. Spotify titles drop today, right now, and this morning, then end with the Pacific YouTube post date as `(M.D.YY)`. Thumbnail stays the YouTube thumbnail. Skip Shorts, private clips, and `Uqsm2KjlPMk`. Do not post to Blair's YouTube. If the cloud download cannot produce a landscape file at least 1280x720, stop and email Garrett. State: [`state/blair-spotify-queue.json`](state/blair-spotify-queue.json). |
 
 ## Cancelled (do not restore)
@@ -22,9 +25,9 @@ Recipes in this folder are specs. Live means a `subscribe_timer` on this cloud a
 
 ## Out of scope on this desk
 
-- **Nathan Florence:** Facebook Page `325282754559050` is Graph-managed and actively posting (TikTok + YouTube titles match live Reels). No recipe/timer on this CMO Graph agent. Not in Accounts DB. Do not invent a Nathan job here unless Garrett adds one.
 - CFO / CEO desks
 - Metricool live queues (separate from Graph archive)
+- Yeah You → Garrett X stays paused until X `tweet.write` is restored. Do not spend a timer slot on it while the three Facebook/Spotify lanes above are live.
 
 ## Rules
 

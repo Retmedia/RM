@@ -1,0 +1,65 @@
+{
+  "source": {
+    "handle": "@YeahYouPodcasts",
+    "channel_id": "UCvTssytG0ldW4hZZf3jxKeg",
+    "pull_from": "/videos",
+    "skip": "shorts"
+  },
+  "destination": {
+    "facebook_page_id": "790379454169159",
+    "facebook_page_name": "Yeah You Podcast"
+  },
+  "rules": {
+    "order": "newest_first",
+    "facebook_title": "exact YouTube title for Graph title and description",
+    "thumbnail": "same YouTube thumbnail when Graph accepts cover",
+    "no_hashtags": true,
+    "no_view_counts": true,
+    "no_em_dashes": true,
+    "cloud_only": true,
+    "no_mac_screen": true
+  },
+  "audit_date": "2026-12-23",
+  "nonshorts_on_videos_tab": 6,
+  "posted_facebook": [
+    {
+      "youtube_id": "PWvXZwqX2RU",
+      "title": "Shane Dorian on Surf Longevity & How He Rebuilt His Body at 54 | Yeah You Podcast",
+      "facebook_title": "Shane Dorian on Surf Longevity & How He Rebuilt His Body at 54 | Yeah You Podcast"
+    },
+    {
+      "youtube_id": "ayZ702JXBDY",
+      "title": "#1 FPV Pilot Hired by Marines as the Enemy & Nearly Lost a Finger - Paddy Mack | Yeah You Podcast"
+    },
+    {
+      "youtube_id": "K1cxo1_w_Mw",
+      "title": "Austin Keen on Pepsi Costing him His Biggest Deal | Yeah You Podcast",
+      "facebook_title": "Austin Keen on Kim Kardashian & the $100k Deal He Lost | Yeah You Podcast",
+      "match_note": "same episode length family; Facebook title differs"
+    },
+    {
+      "youtube_id": "9JL4BYDLkBQ",
+      "title": "Parker Seidel: Thousands of Death Threats Over One Viral Video | Yeah You Podcast",
+      "facebook_title": "Parker Seidel: Cancelled in Hawaii & Hospitalized Over a Sunscreen Video | Yeah You Podcast",
+      "match_note": "same episode length family; Facebook title differs"
+    }
+  ],
+  "missing_facebook": [
+    {
+      "youtube_id": "unTxp7F823M",
+      "title": "EXPERT Meteorologist: California Isn't Ready for What's Coming NEXT!",
+      "seconds": 3988
+    },
+    {
+      "youtube_id": "IOnGC8KkEXI",
+      "title": "Blair Conklin on Kelvin Waves & King Tides DESTROYING California's Coast | Yeah You Podcast",
+      "seconds": 3749
+    }
+  ],
+  "next_backlog": {
+    "youtube_id": "unTxp7F823M",
+    "title": "EXPERT Meteorologist: California Isn't Ready for What's Coming NEXT!"
+  },
+  "download_status": "cloud yt-dlp bot-blocked on 2026-12-23 for sample unTxp7F823M; Drive staging needed for catch-up until cloud download works",
+  "updated_at": "2026-12-23T10:45:00Z"
+}

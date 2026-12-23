@@ -1,0 +1,155 @@
+{
+  "source": {
+    "handle": "@nathanflorence",
+    "channel_id": "UC6uX6GF5q2JxLjMkyivM2Og",
+    "pull_from": "/videos",
+    "min_duration_seconds": 180,
+    "skip": "shorts"
+  },
+  "destination": {
+    "facebook_page_id": "325282754559050",
+    "facebook_page_name": "Nathan Florence Profesional Surfer"
+  },
+  "rules": {
+    "order": "newest_first",
+    "facebook_title": "exact YouTube title for Graph title and description",
+    "thumbnail": "same YouTube thumbnail when Graph accepts cover",
+    "no_hashtags": true,
+    "no_view_counts": true,
+    "no_em_dashes": true,
+    "cloud_only": true,
+    "no_mac_screen": true
+  },
+  "audit_date": "2026-12-23",
+  "sample_window": "newest 25 /videos longs >= 3 minutes vs first 100 Facebook Page videos",
+  "already_on_facebook_sample": [
+    {
+      "youtube_id": "tY3BFsGJ-5w",
+      "title": "PIPELINE BIGGEST SET OF THE DAY AND THIS HAPPENS!"
+    },
+    {
+      "youtube_id": "JLE1LUudEmg",
+      "title": "“LANCES RIGHT” MAXES OUT LEAVING THE LINE UP EMPTY!"
+    },
+    {
+      "youtube_id": "HU0nR9o6gSA",
+      "title": "PUERTO ESCONDIDO SURVIVAL SESSION OF PADDLE OUTS"
+    },
+    {
+      "youtube_id": "Whq85Cwq9as",
+      "title": "WE MADE IT TO THE MENTAWAI’S"
+    },
+    {
+      "youtube_id": "o4JDVtmNNz8",
+      "title": "LOCALS TOOK ME SURFING IN THE PHILIPPINES"
+    },
+    {
+      "youtube_id": "nP4rHNVuknk",
+      "title": "WE TRIED TO SURF ASIA’S CRAZIEST REEF WAVES!"
+    }
+  ],
+  "missing_facebook_newest_first": [
+    {
+      "youtube_id": "pOi--4-Rpz0",
+      "title": "WAIMEA BAY HISTORIC DAY THE INSANE CLEAN UP SETS, RIDES AND WIPEOUTS",
+      "seconds": 742
+    },
+    {
+      "youtube_id": "gH-xW50rhCE",
+      "title": "WAIMEA BAY BIGGEST SWELL IN 10 YEARS!",
+      "seconds": 2164
+    },
+    {
+      "youtube_id": "kDvDGvcxla4",
+      "title": "WORST PIPELINE PADDLE OUT ON THE BEST DAY OF THE SEASON SO FAR!",
+      "seconds": 1315
+    },
+    {
+      "youtube_id": "sOn_y8IDZqE",
+      "title": "PIPELINE OPENING DAY I PADDLE OUT ON MY 7’2!",
+      "seconds": 938
+    },
+    {
+      "youtube_id": "Pbhvs17DChE",
+      "title": "THE STORM CLEARED AND THE WAVES ARRIVED!",
+      "seconds": 804
+    },
+    {
+      "youtube_id": "Ci4EDzp3nM0",
+      "title": "SURFING IN HOSSEGOR, FRANCE!",
+      "seconds": 800
+    },
+    {
+      "youtube_id": "h0D9lXpFAuI",
+      "title": "SURFING THE MENTAWAI ISLANDS NO CROWDS",
+      "seconds": 786
+    },
+    {
+      "youtube_id": "-Cgm9_YHiH4",
+      "title": "TEAHUPOO PADDLE SESSION WITH JOHN AND NATHAN FLORENCE September 16th, 2026",
+      "seconds": 1908
+    },
+    {
+      "youtube_id": "RK7FRVygxTc",
+      "title": "1 HOUR OF GIANT EMERALD WAVES AMBIENT STUDY/CAFE/SURF SHOP REEL.",
+      "seconds": 3527
+    },
+    {
+      "youtube_id": "5pRGPsorknQ",
+      "title": "TRYING WAVES IN THE QUIET CORNERS OF THE MENTAWAI",
+      "seconds": 1467
+    },
+    {
+      "youtube_id": "epcjuOkFev8",
+      "title": "THE “SURGEONS TABLE” LANCES RIGHT SCARIEST SECTION OF REEF!",
+      "seconds": 1150
+    },
+    {
+      "youtube_id": "DHPnNSTX31w",
+      "title": "“LANCES RIGHT” CROWD GETS DESTROYED BY HUGE WAVE (HTs)",
+      "seconds": 1817
+    },
+    {
+      "youtube_id": "y-fjrICTRXQ",
+      "title": "SOLO SURFING A NEW WAVE ON A REMOTE ISLAND!",
+      "seconds": 1450
+    },
+    {
+      "youtube_id": "dGfUSHFPFeY",
+      "title": "NATHAN FLORENCE IMPOSSIBLE INTERVAL WORKOUT CHALLENGE FOR SURFING ENDURANCE.",
+      "seconds": 1363
+    },
+    {
+      "youtube_id": "yuqmJyXl7kU",
+      "title": "NATHAN FLORENCE 5 MINUTE WORKOUT FOR STRENGTH, POWER, SPEED SURFING TRAINING.",
+      "seconds": 1332
+    },
+    {
+      "youtube_id": "MxVtrLWmJdI",
+      "title": "4 HOURS OF INCREDIBLE HUGE TEAHUPO'O WAVES, RELAXING CAFE, SURFSHOP SLOW MOTION SURFING.",
+      "seconds": 16237
+    },
+    {
+      "youtube_id": "f7ev1Rp1-Tk",
+      "title": "HOW I TRAIN FOR WIPEOUTS LIKE THIS…INJURY UPDATE…..",
+      "seconds": 1384
+    },
+    {
+      "youtube_id": "YNbtk0OTngo",
+      "title": "TAKING ON KELLYS WAVE POOL WITH KAI LENNY AND REDBULL SOAP BOX!",
+      "seconds": 791
+    },
+    {
+      "youtube_id": "O5I-CFDFRBU",
+      "title": "PUERTO ESCONDIDO BIGGEST SWELL IN 10 YEARS!",
+      "seconds": 2028
+    }
+  ],
+  "missing_count_sample": 19,
+  "next_backlog": {
+    "youtube_id": "pOi--4-Rpz0",
+    "title": "WAIMEA BAY HISTORIC DAY THE INSANE CLEAN UP SETS, RIDES AND WIPEOUTS"
+  },
+  "download_status": "cloud yt-dlp bot-blocked on 2026-12-23 for sample tY3BFsGJ-5w; Drive staging needed for catch-up until cloud download works",
+  "updated_at": "2026-12-23T10:45:00Z"
+}

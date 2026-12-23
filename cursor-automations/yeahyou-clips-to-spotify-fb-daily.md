@@ -1,0 +1,62 @@
+# Yeah You Podcast Clips midforms → Spotify + Facebook (CMO)
+
+**Status:** Live recipe as of 2026-12-23. Cloud only. Do not open or control Garrett's Mac screen.  
+**Desk:** CMO only.  
+**Schedule:** Daily on timer `cmo-yeahyou-daily` (folded with the main-channel Facebook check).  
+**Failure:** Email Garrett at info@.  
+**Identity:** Work as info@retmediaagency.com. Facebook Graph via Composio. Spotify for Creators as the **Yeah You Podcast** account (not Skid Kids / Ret Media Skid Kids show).
+
+## Goal
+
+Repurpose public midform videos from `@YeahYouPodcastClip` onto:
+
+1. Yeah You Podcast Spotify show `6PSxU4X3JkRJu1qCAvvexg`
+2. Yeah You Podcast Facebook Page `790379454169159`
+
+Newest first. Same YouTube thumbnail where the platform supports it. No hashtags, no view counts, no em dashes on Facebook.
+
+## Source and destinations
+
+| Field | Value |
+| --- | --- |
+| YouTube | `@YeahYouPodcastClip` / `UCIuRME-4eyD_QDTK_oVylhg` |
+| Pull from | `/videos` only. Skip `/shorts`. |
+| Midform rule | Public non-Short uploads on `/videos` (duration typically 1 minute or longer). Skip Shorts. |
+| Spotify show | Yeah You Podcast, id `6PSxU4X3JkRJu1qCAvvexg`, public https://open.spotify.com/show/6PSxU4X3JkRJu1qCAvvexg |
+| Facebook Page | Yeah You Podcast, id `790379454169159` |
+| State | [`state/yeahyou-clips-queue.json`](state/yeahyou-clips-queue.json) |
+
+## Facebook title rule
+
+Set Graph `title` and `description` both to the exact YouTube title. No hashtags. No view counts. No em dashes. Skip if the title is empty. Never ship Meta’s `TikTok video #<id>` placeholder.
+
+## Spotify title rule
+
+Use the exact YouTube title and the same YouTube thumbnail (`maxresdefault` / `hqdefault`). Description = the YouTube description. Publish date Now.
+
+## Runbook
+
+1. Do this job on the cloud machine only. Do not open or control Garrett's Mac screen.
+2. List public `/videos` on `@YeahYouPodcastClip`. Skip Shorts.
+3. List Spotify episode titles on show `6PSxU4X3JkRJu1qCAvvexg`. List Facebook Page videos/reels on `790379454169159`. Match by title (and length when titles were rewritten).
+4. Daily check first: any new midform missing from Spotify or Facebook posts on this run, newest first.
+5. Then post the next backlog item from `next_backlog` in the state file (one backlog midform per destination need, newest first). Prefer finishing both destinations for the same video before moving older.
+6. Download a landscape file at least 1280x720 with matching duration. Never sign into YouTube and never store cookies. If cloud yt-dlp is bot-blocked, use the cloud stream path (TikHub playable streams) and confirm the file actually downloads here before posting. Do not use a Facebook source copy. If the cloud download cannot produce that file, stop, email Garrett, and do not fall back to the Mac.
+7. Spotify: upload as a video episode with the YouTube thumbnail. Facebook: publish as a Reel/video with Graph title and description = YouTube title.
+8. Verify both destinations when both were required. Append a Notion one-liner. Update the state queue.
+
+## Audit baseline (2026-12-23, Europe/Warsaw)
+
+- Public `/videos` midforms: **12**.
+- Already on Facebook (exact title match in first 100 Page videos): 11 of 12.
+- Missing on Facebook: `GYqjTE5gJrI` **Why TOP Athletes Are QUITTING Competitions for YouTube (John John Florence)**.
+- Already on public Spotify show page: 10 of 12.
+- Missing on Spotify: `kyrqnhKVR_k` **Waves VS Million Dollar Homes in California!**, `da2MStG-pnU` **California's Beaches are GONE! Rising Sea Levels Get WORSE**.
+- Cloud yt-dlp bot check blocked sample midform `znIPUQLgWr4`. Catch-up needs a working cloud stream download or a private Drive stage before publish.
+
+## Non-goals
+
+- Do not post Shorts.
+- Do not use the Skid Kids Spotify show or account for this job.
+- Do not post to Blair Facebook or Nathan Facebook from this recipe.
+- Do not control Garrett's Mac screen.

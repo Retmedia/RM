@@ -1,0 +1,100 @@
+{
+  "source": {
+    "handle": "@YeahYouPodcastClip",
+    "channel_id": "UCIuRME-4eyD_QDTK_oVylhg",
+    "pull_from": "/videos",
+    "skip": "shorts"
+  },
+  "destinations": {
+    "spotify_show_id": "6PSxU4X3JkRJu1qCAvvexg",
+    "spotify_show_name": "Yeah You Podcast",
+    "facebook_page_id": "790379454169159",
+    "facebook_page_name": "Yeah You Podcast"
+  },
+  "rules": {
+    "order": "newest_first",
+    "facebook_title": "exact YouTube title for Graph title and description",
+    "spotify_title": "exact YouTube title",
+    "thumbnail": "same YouTube thumbnail",
+    "no_hashtags": true,
+    "no_view_counts": true,
+    "no_em_dashes": true,
+    "cloud_only": true,
+    "no_mac_screen": true
+  },
+  "audit_date": "2026-12-23",
+  "midforms_on_videos_tab": 12,
+  "posted_facebook": [
+    {
+      "youtube_id": "znIPUQLgWr4",
+      "title": "The #1 Rule for Raising Kids in a Phone-Obsessed World"
+    },
+    {
+      "youtube_id": "1ouYl8tVx2c",
+      "title": "What 54-Year-Old Shane Dorian Eats (And Why You're OVEREATING)"
+    },
+    {
+      "youtube_id": "4aQKLsFTIOc",
+      "title": "He Roasted Marshmallows Over Lava and Got Kicked Out of Hawaii"
+    },
+    {
+      "youtube_id": "5GdaeH-MjM0",
+      "title": "Even Kelly Slater Will DECLINE! Shane Dorian on Surfing Past 50"
+    },
+    {
+      "youtube_id": "_0xMs7eM0hc",
+      "title": "Why Ex-Pro Surfers Go to a DARK Place (Shane Dorian)"
+    },
+    {
+      "youtube_id": "mV7MOAH_XB8",
+      "title": "Why So Many Men Are Escaping Reality (GTA 6)"
+    },
+    {
+      "youtube_id": "IG4AwoTN-3c",
+      "title": "The Sand Is GONE So Waves Hit Houses Now! Kelvin Waves Taking Over California"
+    },
+    {
+      "youtube_id": "R9eFSCbp0qo",
+      "title": "How Much YouTube Paid Him for Getting HOSPITALIZED"
+    },
+    {
+      "youtube_id": "7hE-NEnvhiY",
+      "title": "Austin Keen SKIMBOARDED Kelly Slater's Wave Pool After They Said NO"
+    },
+    {
+      "youtube_id": "kyrqnhKVR_k",
+      "title": "Waves VS Million Dollar Homes in California!"
+    },
+    {
+      "youtube_id": "da2MStG-pnU",
+      "title": "California's Beaches are GONE! Rising Sea Levels Get WORSE"
+    }
+  ],
+  "missing_facebook": [
+    {
+      "youtube_id": "GYqjTE5gJrI",
+      "title": "Why TOP Athletes Are QUITTING Competitions for YouTube (John John Florence)",
+      "seconds": 797
+    }
+  ],
+  "missing_spotify": [
+    {
+      "youtube_id": "kyrqnhKVR_k",
+      "title": "Waves VS Million Dollar Homes in California!",
+      "seconds": 545
+    },
+    {
+      "youtube_id": "da2MStG-pnU",
+      "title": "California's Beaches are GONE! Rising Sea Levels Get WORSE",
+      "seconds": 763
+    }
+  ],
+  "next_backlog": {
+    "youtube_id": "GYqjTE5gJrI",
+    "title": "Why TOP Athletes Are QUITTING Competitions for YouTube (John John Florence)",
+    "needs": ["facebook"],
+    "note": "After this Facebook gap, finish Spotify for kyrqnhKVR_k then da2MStG-pnU"
+  },
+  "download_status": "cloud yt-dlp bot-blocked on 2026-12-23; TikHub list-formats returned invalid for sample znIPUQLgWr4; Drive staging needed for catch-up until cloud download works",
+  "updated_at": "2026-12-23T10:45:00Z"
+}
