@@ -94,13 +94,15 @@
     "youtube_id": "kyrqnhKVR_k",
     "title": "Waves VS Million Dollar Homes in California!",
     "needs": ["spotify"],
-    "note": "Facebook catch-up for GYqj done 2026-12-23. Spotify still blocked on cloud Google auth for Creators."
+    "note": "2026-12-23 10:00 AM PT check: Facebook already has all 12 clip midforms. Public Spotify show is still missing kyrqnhKVR_k and da2MStG-pnU. Cloud Creators session is Skid Kids only. Yeah You Podcast is not in Your shows. Drive files are staged and verified 1920x1080."
   },
   "drive_staging": {
     "folder_name": "yeahyou-catchup-2026-12-23",
     "folder_id": "1VA2rCvAHrFo-ZXV4TDcSn1MoePYoBok7",
     "parent_transfer": "1ouGmRu46s0VUMZLTSa5Ikp_zcNJSxS_w"
   },
-  "download_status": "Drive-staged catch-up works on cloud via Composio GOOGLEDRIVE_DOWNLOAD_FILE → Graph file_url. Spotify Creators cloud login blocked 2026-12-23 (Google password / iPhone recovery QR for info@).",
-  "updated_at": "2026-12-23T11:22:00Z"
+  "download_status": "Drive files kyrqnhKVR_k.mp4 and da2MStG-pnU.mp4 are on the cloud VM at 1920x1080 with matching duration. Spotify publish blocked 2026-12-23 evening: signed-in Creators account is Ret Media on Skid Kids only, and Yeah You show 6PSxU4X3JkRJu1qCAvvexg redirects away.",
+  "updated_at": "2026-12-23T18:05:00Z",
+  "last_daily_check": "2026-12-23T18:05:00Z",
+  "last_daily_check_note": "No new clip midform. Facebook complete. Spotify still missing kyrqnhKVR_k and da2MStG-pnU. Posted nothing."
 }

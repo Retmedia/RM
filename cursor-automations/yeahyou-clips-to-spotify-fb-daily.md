@@ -54,6 +54,7 @@ Use the exact YouTube title and the same YouTube thumbnail (`maxresdefault` / `h
 - Missing on Spotify: `kyrqnhKVR_k` **Waves VS Million Dollar Homes in California!**, `da2MStG-pnU` **California's Beaches are GONE! Rising Sea Levels Get WORSE**.
 - Cloud yt-dlp bot check blocked sample midform `znIPUQLgWr4`. Catch-up uses private Drive stage `yeahyou-catchup-2026-12-23` (`1VA2rCvAHrFo-ZXV4TDcSn1MoePYoBok7`) via Composio download → Graph/file_url.
 - 2026-12-23 catch-up: Facebook `GYqjTE5gJrI` published (`https://www.facebook.com/reel/1491925969717344/`). Spotify `kyrqnhKVR_k` + `da2MStG-pnU` still blocked on cloud Creators Google auth.
+- 2026-12-23 10:00 AM PT daily check: no new clip midform. All 12 are on Facebook. Public Spotify show is still missing `kyrqnhKVR_k` and `da2MStG-pnU`. Cloud Creators is signed in as Ret Media on Skid Kids only. Yeah You Podcast is not in Your shows. Posted nothing.
 
 ## Non-goals
 

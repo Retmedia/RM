@@ -47,6 +47,7 @@ Set Graph `title` and `description` both to the exact YouTube title. No hashtags
   1. `unTxp7F823M` → `https://www.facebook.com/reel/1198461616303151/`  
   2. `IOnGC8KkEXI` → `https://www.facebook.com/reel/1811494210074948/`  
 - Cloud yt-dlp remains bot-blocked; prefer Drive stage + Composio `GOOGLEDRIVE_DOWNLOAD_FILE` → Graph `file_url`.
+- 2026-12-23 10:00 AM PT daily check: all 6 main `/videos` non-Shorts are already on the Page. Newest uploads are Shorts and were skipped. Posted nothing.
 
 ## Non-goals
 
