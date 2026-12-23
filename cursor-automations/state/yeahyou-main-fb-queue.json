@@ -42,24 +42,29 @@
       "title": "Parker Seidel: Thousands of Death Threats Over One Viral Video | Yeah You Podcast",
       "facebook_title": "Parker Seidel: Cancelled in Hawaii & Hospitalized Over a Sunscreen Video | Yeah You Podcast",
       "match_note": "same episode length family; Facebook title differs"
-    }
-  ],
-  "missing_facebook": [
+    },
     {
       "youtube_id": "unTxp7F823M",
       "title": "EXPERT Meteorologist: California Isn't Ready for What's Coming NEXT!",
-      "seconds": 3988
+      "facebook_video_id": "1198461616303151",
+      "facebook_url": "https://www.facebook.com/reel/1198461616303151/",
+      "graph_accepted_at": "2026-12-23T11:17:00Z"
     },
     {
       "youtube_id": "IOnGC8KkEXI",
       "title": "Blair Conklin on Kelvin Waves & King Tides DESTROYING California's Coast | Yeah You Podcast",
-      "seconds": 3749
+      "facebook_video_id": "1811494210074948",
+      "facebook_url": "https://www.facebook.com/reel/1811494210074948/",
+      "graph_accepted_at": "2026-12-23T11:14:00Z"
     }
   ],
-  "next_backlog": {
-    "youtube_id": "unTxp7F823M",
-    "title": "EXPERT Meteorologist: California Isn't Ready for What's Coming NEXT!"
+  "missing_facebook": [],
+  "next_backlog": null,
+  "drive_staging": {
+    "folder_name": "yeahyou-catchup-2026-12-23",
+    "folder_id": "1VA2rCvAHrFo-ZXV4TDcSn1MoePYoBok7",
+    "parent_transfer": "1ouGmRu46s0VUMZLTSa5Ikp_zcNJSxS_w"
   },
-  "download_status": "cloud yt-dlp bot-blocked on 2026-12-23 for sample unTxp7F823M; Drive staging needed for catch-up until cloud download works",
-  "updated_at": "2026-12-23T10:45:00Z"
+  "download_status": "Drive-staged Graph file_url catch-up succeeded 2026-12-23 for unTx + IOnG. Large AV1/VP9 accepted by Facebook.",
+  "updated_at": "2026-12-23T11:22:00Z"
 }

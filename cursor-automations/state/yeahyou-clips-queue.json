@@ -68,15 +68,16 @@
     {
       "youtube_id": "da2MStG-pnU",
       "title": "California's Beaches are GONE! Rising Sea Levels Get WORSE"
-    }
-  ],
-  "missing_facebook": [
+    },
     {
       "youtube_id": "GYqjTE5gJrI",
       "title": "Why TOP Athletes Are QUITTING Competitions for YouTube (John John Florence)",
-      "seconds": 797
+      "facebook_video_id": "1491925969717344",
+      "facebook_url": "https://www.facebook.com/reel/1491925969717344/",
+      "published_at": "2026-12-23T11:07:19Z"
     }
   ],
+  "missing_facebook": [],
   "missing_spotify": [
     {
       "youtube_id": "kyrqnhKVR_k",
@@ -90,11 +91,16 @@
     }
   ],
   "next_backlog": {
-    "youtube_id": "GYqjTE5gJrI",
-    "title": "Why TOP Athletes Are QUITTING Competitions for YouTube (John John Florence)",
-    "needs": ["facebook"],
-    "note": "After this Facebook gap, finish Spotify for kyrqnhKVR_k then da2MStG-pnU"
+    "youtube_id": "kyrqnhKVR_k",
+    "title": "Waves VS Million Dollar Homes in California!",
+    "needs": ["spotify"],
+    "note": "Facebook catch-up for GYqj done 2026-12-23. Spotify still blocked on cloud Google auth for Creators."
   },
-  "download_status": "cloud yt-dlp bot-blocked on 2026-12-23; TikHub list-formats returned invalid for sample znIPUQLgWr4; Drive staging needed for catch-up until cloud download works",
-  "updated_at": "2026-12-23T10:45:00Z"
+  "drive_staging": {
+    "folder_name": "yeahyou-catchup-2026-12-23",
+    "folder_id": "1VA2rCvAHrFo-ZXV4TDcSn1MoePYoBok7",
+    "parent_transfer": "1ouGmRu46s0VUMZLTSa5Ikp_zcNJSxS_w"
+  },
+  "download_status": "Drive-staged catch-up works on cloud via Composio GOOGLEDRIVE_DOWNLOAD_FILE → Graph file_url. Spotify Creators cloud login blocked 2026-12-23 (Google password / iPhone recovery QR for info@).",
+  "updated_at": "2026-12-23T11:22:00Z"
 }

@@ -52,7 +52,8 @@ Use the exact YouTube title and the same YouTube thumbnail (`maxresdefault` / `h
 - Missing on Facebook: `GYqjTE5gJrI` **Why TOP Athletes Are QUITTING Competitions for YouTube (John John Florence)**.
 - Already on public Spotify show page: 10 of 12.
 - Missing on Spotify: `kyrqnhKVR_k` **Waves VS Million Dollar Homes in California!**, `da2MStG-pnU` **California's Beaches are GONE! Rising Sea Levels Get WORSE**.
-- Cloud yt-dlp bot check blocked sample midform `znIPUQLgWr4`. Catch-up needs a working cloud stream download or a private Drive stage before publish.
+- Cloud yt-dlp bot check blocked sample midform `znIPUQLgWr4`. Catch-up uses private Drive stage `yeahyou-catchup-2026-12-23` (`1VA2rCvAHrFo-ZXV4TDcSn1MoePYoBok7`) via Composio download → Graph/file_url.
+- 2026-12-23 catch-up: Facebook `GYqjTE5gJrI` published (`https://www.facebook.com/reel/1491925969717344/`). Spotify `kyrqnhKVR_k` + `da2MStG-pnU` still blocked on cloud Creators Google auth.
 
 ## Non-goals
 

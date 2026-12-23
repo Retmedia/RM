@@ -556,6 +556,24 @@
     "youtube_published_pt": "2026-12-03",
     "spotify_title": "70mph Winds make Perfect Waves for Surfing in Laguna Beach (12.3.26)"
   },
+  "drive_staging": {
+    "folder_name": "skid-kids-spotify-2026-12-23",
+    "folder_id": "1RS5yTVOJJ_usoTedHIoahV7nsWtM6iCf",
+    "parent_transfer": "1ouGmRu46s0VUMZLTSa5Ikp_zcNJSxS_w",
+    "ready_files": [
+      {
+        "youtube_id": "NbMy1JVTFOA",
+        "drive_file_id": "1BUiBoqcAPpjSojLulb3y8zxQ_NSimVxa",
+        "spotify_title": "70mph Winds make Perfect Waves for Surfing in Laguna Beach (12.3.26)"
+      },
+      {
+        "youtube_id": "LUxPZK-K1bA",
+        "drive_file_id": "1tvs-mlG2cznzqUC2AJiECISrWgluO0Ob",
+        "spotify_title": "California Experiences 70mph Winds and 9inches of Rain (12.2.26)"
+      }
+    ]
+  },
+  "catchup_blocker_2026_12_23": "Cloud Spotify Creators login for info@retmediaagency.com blocked: Google password / iPhone Camera recovery QR. No email OTP. Mac screen forbidden. Files staged on Drive and cloud VM.",
   "last_posted": "0hedJQ8xcDA",
   "title_rule": "From 2026-12-20, Spotify title = reworked YouTube title plus Pacific publish date. Do not change the YouTube title."
 }

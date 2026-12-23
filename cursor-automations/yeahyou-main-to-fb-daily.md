@@ -43,10 +43,10 @@ Set Graph `title` and `description` both to the exact YouTube title. No hashtags
   - `ayZ702JXBDY` #1 FPV Pilot Hired by Marines…  
   - `K1cxo1_w_Mw` Austin Keen (Facebook title currently “Austin Keen on Kim Kardashian & the $100k Deal He Lost”)  
   - `9JL4BYDLkBQ` Parker Seidel (Facebook title currently “Parker Seidel: Cancelled in Hawaii & Hospitalized Over a Sunscreen Video”)
-- Missing on Facebook (not found in first 100 Page videos):  
-  1. `unTxp7F823M` **EXPERT Meteorologist: California Isn't Ready for What's Coming NEXT!**  
-  2. `IOnGC8KkEXI` **Blair Conklin on Kelvin Waves & King Tides DESTROYING California's Coast | Yeah You Podcast**
-- Cloud yt-dlp bot check blocked sample `unTxp7F823M`. Catch-up needs a working cloud stream download or a private Drive stage.
+- Catch-up published 2026-12-23 from Drive `yeahyou-catchup-2026-12-23` (`1VA2rCvAHrFo-ZXV4TDcSn1MoePYoBok7`):  
+  1. `unTxp7F823M` → `https://www.facebook.com/reel/1198461616303151/`  
+  2. `IOnGC8KkEXI` → `https://www.facebook.com/reel/1811494210074948/`  
+- Cloud yt-dlp remains bot-blocked; prefer Drive stage + Composio `GOOGLEDRIVE_DOWNLOAD_FILE` → Graph `file_url`.
 
 ## Non-goals
 
