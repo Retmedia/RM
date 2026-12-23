@@ -8,7 +8,7 @@
   "youtube_rule": "read only; never upload, publish, or change Blair YouTube",
   "cadence": "daily check posts new public long-form immediately; backlog walks older, one backlog video per day",
   "catchup_target": 60,
-  "catchup_posted": 2,
+  "catchup_posted": 3,
   "skip": [
     {
       "youtube_id": "Uqsm2KjlPMk",
@@ -45,6 +45,19 @@
       "format": "Video",
       "youtube_published_pt": "2026-12-10",
       "thumbnail_rule": "same YouTube thumbnail"
+    },
+    {
+      "youtube_id": "0hedJQ8xcDA",
+      "title": "High Tide VS Low Tide: Where Did The Sand Go in Laguna Beach?",
+      "spotify_title": "High Tide VS Low Tide: Where Did The Sand Go in Laguna Beach? (12.6.26)",
+      "spotify_episode_id": "3dEyvmPpYfUdBz3CI6IKto",
+      "spotify_status": "Published",
+      "published_at": "2026-12-23",
+      "length": "32:20",
+      "format": "Video",
+      "youtube_published_pt": "2026-12-06",
+      "thumbnail_rule": "same YouTube thumbnail",
+      "public_url": "https://open.spotify.com/episode/3dEyvmPpYfUdBz3CI6IKto"
     }
   ],
   "queue": [
@@ -536,13 +549,13 @@
   "last_youtube_check": "gFLCo6bSsBQ",
   "last_youtube_check_note": "2026-12-20 9:00 AM PT check: newest public upload gFLCo6bSsBQ California VS El Niño is a 16s Short. No new public long-form. Posted backlog A Shovel Made This Wave (12.10.26).",
   "next_backlog": {
-    "youtube_id": "0hedJQ8xcDA",
-    "title": "High Tide VS Low Tide: Where Did The Sand Go in Laguna Beach?",
-    "thumbnail": "https://i.ytimg.com/vi/0hedJQ8xcDA/maxresdefault.jpg",
+    "youtube_id": "NbMy1JVTFOA",
+    "title": "70mph Winds make Perfect Waves for Surfing in Laguna Beach",
+    "thumbnail": "https://i.ytimg.com/vi/NbMy1JVTFOA/maxresdefault.jpg",
     "title_rule": "youtube title is the source; Spotify title follows the dated title rule",
-    "youtube_published_pt": "2026-12-06",
-    "spotify_title": "High Tide VS Low Tide: Where Did The Sand Go in Laguna Beach? (12.6.26)"
+    "youtube_published_pt": "2026-12-03",
+    "spotify_title": "70mph Winds make Perfect Waves for Surfing in Laguna Beach (12.3.26)"
   },
-  "last_posted": "CTT96FQuFjI",
+  "last_posted": "0hedJQ8xcDA",
   "title_rule": "From 2026-12-20, Spotify title = reworked YouTube title plus Pacific publish date. Do not change the YouTube title."
 }
