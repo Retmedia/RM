@@ -8,7 +8,7 @@
   "youtube_rule": "read only; never upload, publish, or change Blair YouTube",
   "cadence": "daily check posts new public long-form immediately; backlog walks older, one backlog video per day",
   "catchup_target": 60,
-  "catchup_posted": 3,
+  "catchup_posted": 4,
   "skip": [
     {
       "youtube_id": "Uqsm2KjlPMk",
@@ -58,6 +58,20 @@
       "youtube_published_pt": "2026-12-06",
       "thumbnail_rule": "same YouTube thumbnail",
       "public_url": "https://open.spotify.com/episode/3dEyvmPpYfUdBz3CI6IKto"
+    },
+    {
+      "youtube_id": "NbMy1JVTFOA",
+      "title": "70mph Winds make Perfect Waves for Surfing in Laguna Beach",
+      "spotify_title": "70mph Winds make Perfect Waves for Surfing in Laguna Beach (12.3.26)",
+      "spotify_episode_id": "7CjIT6GtkfgStIPubupYKs",
+      "spotify_status": "Published",
+      "published_at": "2026-12-23",
+      "length": "23:19",
+      "format": "Video",
+      "youtube_published_pt": "2026-12-03",
+      "thumbnail_rule": "same YouTube thumbnail",
+      "public_url": "https://open.spotify.com/episode/7CjIT6GtkfgStIPubupYKs",
+      "source_file": "Drive 1BUiBoqcAPpjSojLulb3y8zxQ_NSimVxa, 1920x1080, duration 1399s"
     }
   ],
   "queue": [
@@ -546,15 +560,25 @@
   ],
   "signed_in_as": "Ret Media info@retmediaagency.com",
   "direction": "newest to oldest, starting at Emopy6D_z2A",
-  "last_youtube_check": "gFLCo6bSsBQ",
-  "last_youtube_check_note": "2026-12-20 9:00 AM PT check: newest public upload gFLCo6bSsBQ California VS El Niño is a 16s Short. No new public long-form. Posted backlog A Shovel Made This Wave (12.10.26).",
+  "last_youtube_check": "ISTtz9jkyII",
+  "last_youtube_check_note": "2026-12-23 9:00 AM PT check: new public long-form ISTtz9jkyII Waves + King Tides cause Bluff Collapse in Laguna Beach, about 17:39, is not on Spotify. Cloud yt-dlp, the watch page, and local Cobalt all hit YouTube's bot check. TikHub listed a 1920x1080 stream, but the signed URL returned 403 from this cloud machine. Drive folder 1RS5yTVOJJ_usoTedHIoahV7nsWtM6iCf has no copy. Posted backlog NbMy1JVTFOA from the staged Drive file. New long stays unposted until a landscape file of at least 1280x720 is available on the cloud machine.",
+  "pending_new_long": {
+    "youtube_id": "ISTtz9jkyII",
+    "title": "Waves + King Tides cause Bluff Collapse in Laguna Beach",
+    "spotify_title": "Waves + King Tides cause Bluff Collapse in Laguna Beach (12.23.26)",
+    "youtube_published_pt": "2026-12-23",
+    "duration_seconds": 1059,
+    "thumbnail": "https://i.ytimg.com/vi/ISTtz9jkyII/maxresdefault.jpg",
+    "blocker": "Cloud download blocked. Post this before the next backlog video once a landscape file at least 1280x720 with matching duration is on the cloud machine or in the Drive staging folder."
+  },
   "next_backlog": {
-    "youtube_id": "NbMy1JVTFOA",
-    "title": "70mph Winds make Perfect Waves for Surfing in Laguna Beach",
-    "thumbnail": "https://i.ytimg.com/vi/NbMy1JVTFOA/maxresdefault.jpg",
+    "youtube_id": "LUxPZK-K1bA",
+    "title": "California Experiences 70mph Winds and 9inches of Rain",
+    "thumbnail": "https://i.ytimg.com/vi/LUxPZK-K1bA/maxresdefault.jpg",
     "title_rule": "youtube title is the source; Spotify title follows the dated title rule",
-    "youtube_published_pt": "2026-12-03",
-    "spotify_title": "70mph Winds make Perfect Waves for Surfing in Laguna Beach (12.3.26)"
+    "youtube_published_pt": "2026-12-02",
+    "spotify_title": "California Experiences 70mph Winds and 9inches of Rain (12.2.26)",
+    "drive_file_id": "1tvs-mlG2cznzqUC2AJiECISrWgluO0Ob"
   },
   "drive_staging": {
     "folder_name": "skid-kids-spotify-2026-12-23",
@@ -573,7 +597,7 @@
       }
     ]
   },
-  "catchup_blocker_2026_12_23": "Cloud Spotify Creators login for info@retmediaagency.com blocked: Google password / iPhone Camera recovery QR. No email OTP. Mac screen forbidden. Files staged on Drive and cloud VM.",
-  "last_posted": "0hedJQ8xcDA",
+  "catchup_blocker_2026_12_23": "Cloud Spotify Creators for Skid Kids was signed in as Ret Media info@ on 2026-12-23 evening. Backlog NbMy1JVTFOA published from Drive. LUxPZK-K1bA remains staged in folder 1RS5yTVOJJ_usoTedHIoahV7nsWtM6iCf.",
+  "last_posted": "NbMy1JVTFOA",
   "title_rule": "From 2026-12-20, Spotify title = reworked YouTube title plus Pacific publish date. Do not change the YouTube title."
 }
