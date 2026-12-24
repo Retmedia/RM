@@ -1,0 +1,85 @@
+{
+  "source": {
+    "handle": "@lucasfinkrj",
+    "reject_handle": "@lucasfink",
+    "youtube_channel_id": "UCtEW8Gt7SXPg9mEHm5G-Pzw",
+    "reject_youtube_channel_id": "UCXQ_nUdfsQ7l66cOf_R6xcg"
+  },
+  "destination": {
+    "facebook_page_id": "946028488753049",
+    "facebook_page_name": "Lucas Fink"
+  },
+  "rules": {
+    "order": "oldest_first_among_not_yet_posted",
+    "default_posts_per_morning": 1,
+    "encode": "1080x1080 H.264 yuv420p AAC, scale-to-fill center-crop",
+    "facebook_caption": "exact TikTok caption with hashtags and view counts stripped, on both title and description",
+    "no_hashtags": true,
+    "no_view_counts": true,
+    "no_em_dashes": true,
+    "cloud_only": true,
+    "no_mac_screen": true
+  },
+  "run_date": "2026-12-24",
+  "run_note": "Daily timer 6:00 AM PT. Posted one clip. Newest TikTok 7722631140988833030 is already Facebook reel 1498321321631683.",
+  "posted_this_run": {
+    "tiktok_id": "7706699732193676550",
+    "caption": "This one was on the list for a while!",
+    "seconds": 20.8,
+    "facebook_video_id": "1795338558204135",
+    "facebook_url": "https://www.facebook.com/reel/1795338558204135/",
+    "status": "ready and published"
+  },
+  "already_on_facebook_checked_this_run": [
+    {
+      "tiktok_id": "7722631140988833030",
+      "facebook_video_id": "1498321321631683",
+      "seconds": 31.207
+    },
+    {
+      "tiktok_id": "7706332951314779398",
+      "facebook_video_id": "1867331647735846"
+    },
+    {
+      "tiktok_id": "7707037215003577601",
+      "facebook_video_id": "1115544808036853"
+    },
+    {
+      "tiktok_id": "7707407043358985524",
+      "facebook_video_id": "2869549750098874"
+    },
+    {
+      "tiktok_id": "7707756699880361268",
+      "facebook_video_id": "1492646806323145"
+    },
+    {
+      "tiktok_id": "7708539944901414150",
+      "facebook_video_id": "1455305513392345"
+    },
+    {
+      "tiktok_id": "7708886113380879622",
+      "facebook_video_id": "2660521947797013"
+    },
+    {
+      "tiktok_id": "7709987296690441478",
+      "facebook_video_id": "3533568850137022"
+    },
+    {
+      "tiktok_id": "7710396271097384244",
+      "facebook_video_id": "1860551141755078"
+    }
+  ],
+  "next_candidate_needs_same_video_check": {
+    "tiktok_id": "7708119043802271028",
+    "caption": "I almost didn't survive this wave",
+    "seconds": 61.167,
+    "note": "Not confirmed against scheduled rescue reels 61.53, 61.277, and 61.508. Do not post until those reels are visually compared."
+  },
+  "youtube_long_check": {
+    "newest_long_id": "frY3V5fpUSw",
+    "title": "Muita coisa (louca) que aconteceu em São Paulo + Rolês em Maresias",
+    "seconds": 1977,
+    "facebook_video_id": "1892771955473277",
+    "result": "no new long"
+  }
+}
