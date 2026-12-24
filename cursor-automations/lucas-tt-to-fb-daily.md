@@ -29,6 +29,12 @@
 
 - TikTok: `@lucasfinkrj` (1.1M+, verified). YouTube from that bio: channel `UCtEW8Gt7SXPg9mEHm5G-Pzw` (not `@LucasFink` / `UCXQ_…` which has no Videos tab).
 - Prefer CDN `file_url` from AnyAPI when Composio cannot stage a local 1080×1080 encode; still strip hashtags/view counts from caption.
+- When the square encode is the file to publish and Composio cannot stage it, a temporary public URL that returns the MP4 bytes directly can be used as Graph `file_url`. Confirm `video/mp4` before publish. Do not store that temporary URL.
+
+## Last run (2026-12-24)
+
+- Posted TikTok `7706699732193676550` “This one was on the list for a while!” as reel `1795338558204135`. State: `cursor-automations/state/lucas-tt-fb-queue.json`.
+- Next oldest candidate still needs a same-video check before posting: TikTok `7708119043802271028`.
 
 ## Non-goals
 
