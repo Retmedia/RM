@@ -44,7 +44,9 @@
       "length": "17:11",
       "format": "Video",
       "youtube_published_pt": "2026-12-10",
-      "thumbnail_rule": "same YouTube thumbnail"
+      "thumbnail_rule": "same YouTube thumbnail",
+      "spotify_episode_id": "1xQIkIkzXVPVIR1pVYZooM",
+      "public_url": "https://open.spotify.com/episode/1xQIkIkzXVPVIR1pVYZooM"
     },
     {
       "youtube_id": "0hedJQ8xcDA",
@@ -72,6 +74,15 @@
       "thumbnail_rule": "same YouTube thumbnail",
       "public_url": "https://open.spotify.com/episode/7CjIT6GtkfgStIPubupYKs",
       "source_file": "Drive 1BUiBoqcAPpjSojLulb3y8zxQ_NSimVxa, 1920x1080, duration 1399s"
+    },
+    {
+      "youtube_id": "Uqsm2KjlPMk",
+      "title": "30ft Waves Break Down a Pier in California",
+      "spotify_title": "30Ft Waves Break Down The Pacifica Pier",
+      "spotify_episode_id": "6GHOtv2By9kwE2JyqV2poB",
+      "spotify_status": "Published",
+      "public_url": "https://open.spotify.com/episode/6GHOtv2By9kwE2JyqV2poB",
+      "note": "Already live before backlog rule; never re-post"
     }
   ],
   "queue": [
@@ -199,7 +210,7 @@
     },
     {
       "youtube_id": "4qKJ3kAy7q8",
-      "title": "Will These Sand Berms Hold?! King Tides and El Ni\u00f1o winter are coming",
+      "title": "Will These Sand Berms Hold?! King Tides and El Niño winter are coming",
       "thumbnail": "https://i.ytimg.com/vi/4qKJ3kAy7q8/maxresdefault.jpg",
       "publishedAt": "2026-11-16T14:42:24Z",
       "duration": "PT18M51S",
@@ -495,7 +506,7 @@
     },
     {
       "youtube_id": "Cd3XnvVbEZw",
-      "title": "Surf Report: Water Temp (3\u00b0C/37\u00b0F) Waves (Good to Epic) Crowd (1 Bear)",
+      "title": "Surf Report: Water Temp (3°C/37°F) Waves (Good to Epic) Crowd (1 Bear)",
       "thumbnail": "https://i.ytimg.com/vi/Cd3XnvVbEZw/maxresdefault.jpg",
       "publishedAt": "2026-05-28T23:40:48Z",
       "duration": "PT20M15S",
@@ -563,13 +574,11 @@
   "last_youtube_check": "ISTtz9jkyII",
   "last_youtube_check_note": "2026-12-23 9:00 AM PT check: new public long-form ISTtz9jkyII Waves + King Tides cause Bluff Collapse in Laguna Beach, about 17:39, is not on Spotify. Cloud yt-dlp, the watch page, and local Cobalt all hit YouTube's bot check. TikHub listed a 1920x1080 stream, but the signed URL returned 403 from this cloud machine. Drive folder 1RS5yTVOJJ_usoTedHIoahV7nsWtM6iCf has no copy. Posted backlog NbMy1JVTFOA from the staged Drive file. New long stays unposted until a landscape file of at least 1280x720 is available on the cloud machine.",
   "pending_new_long": {
-    "youtube_id": "ISTtz9jkyII",
-    "title": "Waves + King Tides cause Bluff Collapse in Laguna Beach",
-    "spotify_title": "Waves + King Tides cause Bluff Collapse in Laguna Beach (12.23.26)",
-    "youtube_published_pt": "2026-12-23",
-    "duration_seconds": 1059,
-    "thumbnail": "https://i.ytimg.com/vi/ISTtz9jkyII/maxresdefault.jpg",
-    "blocker": "Cloud download blocked. Post this before the next backlog video once a landscape file at least 1280x720 with matching duration is on the cloud machine or in the Drive staging folder."
+    "youtube_ids": [
+      "ISTtz9jkyII",
+      "YdW82RbOyas"
+    ],
+    "note": "Both are already on Blair Facebook. Publish to Spotify once, then move into posted with episode ids. Never post either to Facebook again."
   },
   "next_backlog": {
     "youtube_id": "LUxPZK-K1bA",
@@ -599,5 +608,39 @@
   },
   "catchup_blocker_2026_12_23": "Cloud Spotify Creators for Skid Kids was signed in as Ret Media info@ on 2026-12-23 evening. Backlog NbMy1JVTFOA published from Drive. LUxPZK-K1bA remains staged in folder 1RS5yTVOJJ_usoTedHIoahV7nsWtM6iCf.",
   "last_posted": "NbMy1JVTFOA",
-  "title_rule": "From 2026-12-20, Spotify title = reworked YouTube title plus Pacific publish date. Do not change the YouTube title."
+  "title_rule": "From 2026-12-20, Spotify title = reworked YouTube title plus Pacific publish date. Do not change the YouTube title.",
+  "already_live_on_facebook_not_spotify": [
+    {
+      "youtube_id": "ISTtz9jkyII",
+      "title": "Waves + King Tides cause Bluff Collapse in Laguna Beach",
+      "facebook_video_ids": [
+        "1883520912796654"
+      ],
+      "reported_facebook_duplicate_ids": [
+        "1579476023943614"
+      ],
+      "facebook_duplicate_note": "Garrett reported a second Dec 23 post at 10:18 AM PT. Graph no longer returns 1579476023943614. Do not re-post. Do not delete live FB videos.",
+      "duration_seconds": 1059,
+      "spotify_status": "not_live_yet_as_of_2026-12-24T16:30Z"
+    },
+    {
+      "youtube_id": "YdW82RbOyas",
+      "title": "Bluff Collapses Below Laguna Beach Homes",
+      "facebook_video_ids": [
+        "1941705440578509"
+      ],
+      "facebook_created_time_utc": "2026-12-24T15:26:34+0000",
+      "duration_seconds": 989,
+      "spotify_status": "not_live_yet_as_of_2026-12-24T16:30Z"
+    }
+  ],
+  "dedupe": {
+    "preflight_required": true,
+    "check_state_by_youtube_id_and_normalized_title": true,
+    "check_live_spotify_show_by_normalized_title_and_duration_pm_5s": true,
+    "write_state_immediately_after_each_publish": true,
+    "show_id": "2OUH82gcqH6EHOjnHpvPlU"
+  },
+  "last_dedupe_sync": "2026-12-24T16:35:00Z",
+  "drive_monthly_queue_blair": "1urjnTX3lCWxnAG_7vCZHdvmLNFGN13ll"
 }

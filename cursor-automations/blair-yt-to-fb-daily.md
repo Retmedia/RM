@@ -1,42 +1,64 @@
 # Blair YT to FB 1:1 daily (CMO Graph)
 
-**Status:** Live again 2026-12-19. Daily check for new public YouTube long-form, then post any missing long to Blair Facebook. Timer `cmo-blair-yt-to-fb-daily`. Spotify stays on its own timer and is not part of this Facebook job. Cloud only as of 2026-12-23. Do not open or control Garrett's Mac screen.  
+**Status:** Live again 2026-12-19. Drive-first + hard dedupe lock 2026-12-24. Daily check for new public YouTube long-form, then post any missing long to Blair Facebook. Timer `cmo-blair-yt-to-fb-daily`. Spotify stays on its own timer and is not part of this Facebook job. Cloud only. Do not open or control Garrett's Mac screen.  
 **Desk:** CMO only. Do not touch CFO / CEO / other desks.  
 **Standing go:** Garrett 2026-11-01.  
 **Schedule:** Daily 9:00 AM America/Los_Angeles.  
 **Failure:** Email Garrett at info@.  
-**Identity:** Work as info@retmediaagency.com. Facebook Graph via Composio.
+**Identity:** Work as info@retmediaagency.com. Facebook Graph via Composio. Drive via Composio as info@.  
+**State:** [`state/blair-yt-fb-queue.json`](state/blair-yt-fb-queue.json) — source of truth for already-posted YouTube ids.
 
 ## Goal
 
-Every morning, take Blair's new YouTube long-form uploads from the last 7 days and post any that are missing from his Facebook Page as Reels. Never post twice. Never invent extra posts.
+Every morning, take Blair's new YouTube long-form uploads from the last 7 days and post any that are missing from his Facebook Page as Reels. **Never post twice.** Never invent extra posts. Never delete a live Facebook video unless Garrett explicitly asks.
 
 ## Source and destination
 
-- **Pull from:** YouTube channel `@SkidKids` (not `@BlairConklin`, that handle 404s). Long-form only. Skip Shorts.
+- **Pull from (preferred):** Drive folder `Blair` id `1urjnTX3lCWxnAG_7vCZHdvmLNFGN13ll` under `RM-Monthly-Queue`. See [`drive-monthly-queue.md`](drive-monthly-queue.md) when present on the branch.
+- **Pull from (fallback only):** YouTube channel `@SkidKids` (not `@BlairConklin`). Long-form only. Skip Shorts. Do not attempt yt-dlp while a matching Drive master exists.
 - **Post to:** Facebook Page id `128821937198419` (Blair Conklin) via Graph API / Composio.
+
+## Hard dedupe (mandatory before every upload)
+
+Do these checks in order. If any check says the video is already present, **skip**, record it in `state/blair-yt-fb-queue.json` if missing, and move on. Never upload.
+
+1. **State file:** skip if `youtube_id` is in `already_on_facebook`, or if a normalized title matches (lowercase, strip punctuation/extra spaces, ignore trailing date suffixes).
+2. **Live Facebook preflight:** list recent Page videos **and** reels on `128821937198419` (paginate far enough to cover the last 7 days of longs). Skip if the same normalized title exists, or the same duration within ±5 seconds with clearly the same footage/title. Also check scheduled posts.
+3. **Locked ids (as of 2026-12-24 sync):** never post again:
+   - `YdW82RbOyas` → `1941705440578509`
+   - `ISTtz9jkyII` → `1883520912796654` (Garrett also reported historical duplicate `1579476023943614`; Graph no longer returns it; still never re-post this YouTube id)
+   - `Emopy6D_z2A` → `4636297320020682`
+   - `CTT96FQuFjI` → `1015084394529311` and `1473715681601649` (already doubled once)
+   - `0hedJQ8xcDA` → `3249450431929733`
+   - `NbMy1JVTFOA` → `1488260503236568`
+   - `LUxPZK-K1bA` → `2184120268980501`
+
+## Upload / retry rules
+
+- Upload **one** video at a time.
+- After Graph returns success, **immediately** append the YouTube id + Facebook video id to `state/blair-yt-fb-queue.json` and commit that state before starting the next upload.
+- If an upload times out, errors, or looks uncertain: **do not retry** until you re-run the live Page videos/reels preflight and confirm the first attempt did not already land. A timeout after Graph accepted the POST is the Dec 23 double-post failure mode.
+- Never auto-retry `POST /videos` or `FACEBOOK_PUBLISH_PAGE_REEL` solely because the client timed out.
 
 ## Runbook
 
-1. List long-form uploads from the last 7 days on `@SkidKids` (skip Shorts). Prefer YouTube Data API via Composio; if quota is exhausted, use yt-dlp listing. Do this job on the cloud machine only. Do not open or control Garrett's Mac screen. Downloads must use yt-dlp only (never SnapTik, no watermark). Never sign into YouTube and never store cookies. If this cloud machine's yt-dlp is blocked by YouTube's bot check, use the same cloud stream path that posted the Dec 18 ocean reel: list public streams with TikHub, take a landscape stream at least 1280x720, and keep the original audio. Confirm the stream actually downloads on this cloud machine before posting. Do not hand Facebook a 640x360 progressive file. Require a landscape file at least 1280x720 whose duration matches the YouTube video. Do not use a Facebook source copy, a 640x360 file, or a square crop as the download. If the cloud download path cannot produce that file, stop and email Garrett. Do not fall back to the Mac. Do not guess titles or dates.
-2. Check Blair's Facebook Page via Graph for reels and scheduled posts. Already posted = same title or clearly the same video, published or scheduled. Match by footage when titles differ. Never post twice.
-3. For each missing video, oldest first:
-   - Download with yt-dlp.
-   - Encode 1080x1080 H.264/AAC scaled to fill then center-cropped (no black bars, no blur pillars). Check a frame for bars.
-   - Upload as a Facebook Reel using the YouTube maxres thumbnail.
-   - Set Graph `title` and `description` both to the exact YouTube title. No hashtags. No view counts. No em dashes. Skip if title empty.
-   - If more than one is missing, post the first now and space the rest 2 hours apart.
-4. Verify published or scheduled and capture the reel link. Append a one-line result to Notion Client posting automations under CMO Graph automations.
+1. Read [`state/blair-yt-fb-queue.json`](state/blair-yt-fb-queue.json).
+2. List Drive masters and/or last-7-day `@SkidKids` longs (skip Shorts). Cloud only. Never open Garrett's Mac.
+3. Run **Hard dedupe** for each candidate.
+4. For each still-missing video, oldest first:
+   - Download from Drive or cloud yt-dlp/stream path. Landscape ≥ 1280x720 with matching duration.
+   - Encode 1080x1080 H.264/AAC scale-to-fill center-crop for Reels when that is the publish format.
+   - Upload as a Facebook Reel. Set Graph `title` and `description` both to the exact YouTube/sidecar title. No hashtags. No view counts. No em dashes. Skip if title empty.
+   - Verify published. Write state immediately. Notion one-liner.
+5. If more than one is missing, finish state for the first before starting the second. Space remaining publishes if needed; never parallelize two uploads of the same stem.
 
-## Dry run baseline (2026-12-16)
+## Dec 23 double-post note
 
-- Only long in last 7 days (per Garrett/CMO): `CTT96FQuFjI` "A Shovel Made This Wave" (Dec 11).
-- Already on the Page (posted Dec 15), including duplicate reel ids `1015084394529311` and `1473715681601649`.
-- Correct first run: **posts nothing**.
+`ISTtz9jkyII` landed as `1883520912796654` at 10:17 AM PT. Garrett reported a second id `1579476023943614` one minute later. Root cause: no durable `blair-yt-fb-queue.json`, so a second upload path/retry could not skip by `youtube_id`. Same class of bug previously created two `CTT96FQuFjI` reels. Fix: state + live preflight + no retry without live recheck.
 
 ## Non-goals
 
 - Do not turn on Blair Snapchat, Dylan YT long, Xander, or Trybe (cancelled). Blair TikTok, Shorts, Stories, and Creek Break stay cancelled.
+- Do not delete live Facebook videos (including any remaining Dec 23 duplicate) unless Garrett explicitly asks.
 - Do not store passwords, tokens, or cookies in this repo.
-- Do not add new Grok server routines.
 - Spotify runs on [`blair-spotify-video-daily.md`](blair-spotify-video-daily.md) and its own timer. Do not upload or change anything on Blair's YouTube channel.

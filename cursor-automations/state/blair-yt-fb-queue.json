@@ -1,0 +1,97 @@
+{
+  "source": {
+    "handle": "@SkidKids",
+    "reject_handle": "@BlairConklin",
+    "pull_from": "/videos",
+    "min_duration_seconds": 180,
+    "skip": "shorts",
+    "drive_first": true,
+    "drive_folder_id": "1urjnTX3lCWxnAG_7vCZHdvmLNFGN13ll",
+    "drive_root_id": "1WruOc_YBzYR881BbtVot55J0fEgerpdC"
+  },
+  "destination": {
+    "facebook_page_id": "128821937198419",
+    "facebook_page_name": "Blair Conklin"
+  },
+  "rules": {
+    "never_post_twice": true,
+    "cloud_only": true,
+    "no_mac_screen": true,
+    "no_hashtags": true,
+    "no_view_counts": true,
+    "no_em_dashes": true,
+    "title_and_description_required": true,
+    "write_state_immediately_after_each_publish": true,
+    "preflight": {
+      "check_state_by_youtube_id": true,
+      "check_state_by_normalized_title": true,
+      "check_live_facebook_page_videos_and_reels": true,
+      "check_scheduled_posts": true,
+      "match_duration_tolerance_seconds": 5,
+      "never_retry_upload_without_live_recheck": true
+    }
+  },
+  "dedupe_sync_at": "2026-12-24T16:35:00Z",
+  "already_on_facebook": [
+    {
+      "youtube_id": "YdW82RbOyas",
+      "title": "Bluff Collapses Below Laguna Beach Homes",
+      "facebook_video_ids": ["1941705440578509"],
+      "seconds": 989.286,
+      "created_time_utc": "2026-12-24T15:26:34+0000",
+      "permalink": "https://www.facebook.com/reel/1941705440578509/",
+      "note": "Posted Dec 24 ~7:26 AM PT. Never re-post."
+    },
+    {
+      "youtube_id": "ISTtz9jkyII",
+      "title": "Waves + King Tides cause Bluff Collapse in Laguna Beach",
+      "facebook_video_ids": ["1883520912796654"],
+      "reported_duplicate_facebook_video_ids": ["1579476023943614"],
+      "seconds": 1059.429,
+      "created_time_utc": "2026-12-23T18:17:42+0000",
+      "permalink": "https://www.facebook.com/reel/1883520912796654/",
+      "note": "Primary live reel 1883520912796654 at 10:17 AM PT Dec 23. Garrett reported a second post 1579476023943614 at 10:18 AM PT. Graph no longer returns that second id as of 2026-12-24 audit. Do not re-post. Do not delete any live FB video."
+    },
+    {
+      "youtube_id": "Emopy6D_z2A",
+      "title": "California's Ocean is Steaming Hot in December!",
+      "facebook_video_ids": ["4636297320020682"],
+      "seconds": 1111.585,
+      "permalink": "https://www.facebook.com/reel/4636297320020682/"
+    },
+    {
+      "youtube_id": "CTT96FQuFjI",
+      "title": "A Shovel Made This Wave",
+      "facebook_video_ids": ["1015084394529311", "1473715681601649"],
+      "seconds": 1031.43,
+      "note": "Historical double-post already on Page. Never add a third."
+    },
+    {
+      "youtube_id": "0hedJQ8xcDA",
+      "title": "High Tide VS Low Tide: Where Did The Sand Go in Laguna Beach?",
+      "facebook_video_ids": ["3249450431929733"],
+      "seconds": 1940.653
+    },
+    {
+      "youtube_id": "NbMy1JVTFOA",
+      "title": "70mph Winds make Perfect Waves for Surfing in Laguna Beach",
+      "facebook_video_ids": ["1488260503236568"],
+      "seconds": 1399.095
+    },
+    {
+      "youtube_id": "LUxPZK-K1bA",
+      "title": "California Experiences 70mph Winds and 9inches of Rain",
+      "facebook_video_ids": ["2184120268980501"],
+      "seconds": 1368.211
+    }
+  ],
+  "double_post_incident": {
+    "date_pt": "2026-12-23",
+    "youtube_id": "ISTtz9jkyII",
+    "primary_facebook_video_id": "1883520912796654",
+    "reported_duplicate_facebook_video_id": "1579476023943614",
+    "likely_cause": "No blair-yt-fb-queue.json existed, so a second upload path (timer retry after Graph already accepted the first POST, or overlapping Drive/manual publish) could not skip by youtube_id. Same failure mode previously created two CTT96FQuFjI reels.",
+    "fix": "Mandatory live Page preflight + state write immediately after each single publish + never retry without live recheck"
+  },
+  "do_not_delete_live_facebook_videos": true
+}
