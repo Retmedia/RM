@@ -172,7 +172,7 @@
     },
     {
       "youtube_id": "4qKJ3kAy7q8",
-      "title": "Will These Sand Berms Hold?! King Tides and El Ni\u00f1o winter are coming",
+      "title": "Will These Sand Berms Hold?! King Tides and El Niño winter are coming",
       "thumbnail": "https://i.ytimg.com/vi/4qKJ3kAy7q8/maxresdefault.jpg",
       "publishedAt": "2026-11-16T14:42:24Z",
       "duration": "PT18M51S",
@@ -468,7 +468,7 @@
     },
     {
       "youtube_id": "Cd3XnvVbEZw",
-      "title": "Surf Report: Water Temp (3\u00b0C/37\u00b0F) Waves (Good to Epic) Crowd (1 Bear)",
+      "title": "Surf Report: Water Temp (3°C/37°F) Waves (Good to Epic) Crowd (1 Bear)",
       "thumbnail": "https://i.ytimg.com/vi/Cd3XnvVbEZw/maxresdefault.jpg",
       "publishedAt": "2026-05-28T23:40:48Z",
       "duration": "PT20M15S",
@@ -544,5 +544,18 @@
     "spotify_title": "High Tide VS Low Tide: Where Did The Sand Go in Laguna Beach? (12.6.26)"
   },
   "last_posted": "CTT96FQuFjI",
-  "title_rule": "From 2026-12-20, Spotify title = reworked YouTube title plus Pacific publish date. Do not change the YouTube title."
+  "title_rule": "From 2026-12-20, Spotify title = reworked YouTube title plus Pacific publish date. Do not change the YouTube title.",
+  "drive_first": true,
+  "drive_folder_id": "1urjnTX3lCWxnAG_7vCZHdvmLNFGN13ll",
+  "drive_root_id": "1WruOc_YBzYR881BbtVot55J0fEgerpdC",
+  "cloud_only": true,
+  "no_mac_screen": true,
+  "monthly_batch_schedule": true,
+  "spotify_schedule": "Creators UI future Publish date instead of Now for monthly batch",
+  "facebook_companion_page_id": "128821937198419",
+  "drive_cleanup": {
+    "tool": "GOOGLEDRIVE_GOOGLE_DRIVE_DELETE_FOLDER_OR_FILE_ACTION",
+    "only_after_all_required_destinations_recorded": true,
+    "note": "Blair vlogs that also go to Facebook wait until Facebook is confirmed too"
+  }
 }

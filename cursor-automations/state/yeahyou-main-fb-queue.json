@@ -1,0 +1,30 @@
+{
+  "source": {
+    "handle": "@YeahYouPodcasts",
+    "drive_first": true,
+    "drive_folder_id": "1-bnkrVBZcd7YESP3aZlSboVhvHzYunLo",
+    "drive_root_id": "1WruOc_YBzYR881BbtVot55J0fEgerpdC",
+    "skip": "shorts"
+  },
+  "destination": {
+    "facebook_page_id": "790379454169159"
+  },
+  "rules": {
+    "no_hashtags": true,
+    "no_view_counts": true,
+    "no_em_dashes": true,
+    "cloud_only": true,
+    "no_mac_screen": true,
+    "monthly_batch_schedule": true,
+    "facebook_schedule": {
+      "reels": "FACEBOOK_PUBLISH_PAGE_REEL video_state=SCHEDULED + scheduled_publish_time",
+      "videos": "FACEBOOK_CREATE_VIDEO_POST published=false + scheduled_publish_time"
+    },
+    "drive_cleanup": {
+      "tool": "GOOGLEDRIVE_GOOGLE_DRIVE_DELETE_FOLDER_OR_FILE_ACTION",
+      "only_after_destination_id_recorded": true
+    }
+  },
+  "scheduled_or_posted": [],
+  "pending_drive_files": []
+}

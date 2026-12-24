@@ -1,0 +1,34 @@
+{
+  "source": {
+    "handle": "@lucasfinkrj",
+    "reject_handle": "@lucasfink",
+    "youtube_channel_id": "UCtEW8Gt7SXPg9mEHm5G-Pzw",
+    "reject_youtube_channel_id": "UCXQ_nUdfsQ7l66cOf_R6xcg",
+    "drive_first": true,
+    "drive_folder_id": "1xbeNjkTP2GzxmTea1A5yXDHYHTsiAtqT",
+    "drive_root_id": "1WruOc_YBzYR881BbtVot55J0fEgerpdC"
+  },
+  "destination": {
+    "facebook_page_id": "946028488753049",
+    "facebook_page_name": "Lucas Fink"
+  },
+  "rules": {
+    "order": "oldest_first_among_not_yet_posted",
+    "default_posts_per_morning": 1,
+    "encode": "1080x1080 H.264 yuv420p AAC, scale-to-fill center-crop for TikTok reels",
+    "facebook_caption": "exact TikTok caption with hashtags and view counts stripped, on both title and description",
+    "no_hashtags": true,
+    "no_view_counts": true,
+    "no_em_dashes": true,
+    "cloud_only": true,
+    "no_mac_screen": true,
+    "monthly_batch_schedule": true,
+    "facebook_schedule": "FACEBOOK_PUBLISH_PAGE_REEL video_state=SCHEDULED + scheduled_publish_time",
+    "drive_cleanup": {
+      "tool": "GOOGLEDRIVE_GOOGLE_DRIVE_DELETE_FOLDER_OR_FILE_ACTION",
+      "only_after_destination_id_recorded": true
+    }
+  },
+  "scheduled_or_posted": [],
+  "pending_drive_files": []
+}

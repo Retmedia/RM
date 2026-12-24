@@ -45,19 +45,21 @@ Examples:
 
 ## Source and destination
 
-- **Pull from:** public YouTube `@SkidKids` long-form, newest first from the ocean video toward older.
+- **Pull from (preferred):** Drive folder `Blair` id `1urjnTX3lCWxnAG_7vCZHdvmLNFGN13ll` under `RM-Monthly-Queue` (`1WruOc_YBzYR881BbtVot55J0fEgerpdC`). Optional sidecar metadata + thumb. See [`drive-monthly-queue.md`](drive-monthly-queue.md).
+- **Pull from (fallback only):** public YouTube `@SkidKids` long-form, newest first from the ocean video toward older. Do not attempt yt-dlp while a matching Drive master exists.
 - **Post to:** Spotify for Creators show Skid Kids as a video episode.
 - Queue state: [`state/blair-spotify-queue.json`](state/blair-spotify-queue.json)
 
 ## Runbook
 
-1. Confirm Spotify for Creators is signed in as `info@retmediaagency.com` on Skid Kids. If the dashboard is a login page, stop and do not guess a password. A fresh email code can be read from the info@ inbox.
+1. Confirm Spotify for Creators is signed in as `info@retmediaagency.com` on Skid Kids (cloud session only). If the dashboard is a login page, stop and do not guess a password. A fresh email code can be read from the info@ inbox.
 2. List existing Spotify episode titles. Skip a video if its YouTube title, or its reworked dated Spotify title, is already on the show.
-3. Daily check first: list the newest public YouTube uploads. Any public long-form newer than the last check that is not on Spotify and is not the skip video gets posted on this run, newest first. Shorts and private videos are ignored.
-4. Then post the next unposted backlog item from `next_backlog`, walking older through the 60. One backlog video per daily run. Skip anything already on the show. Skip `Uqsm2KjlPMk`.
-5. Download that public YouTube video and its thumbnail. Use a landscape file at least 1280x720. Do not post a 640x360 Facebook copy, a square Facebook copy, or a Facebook source file. Do not sign into Blair's YouTube and do not store YouTube cookies. If this cloud machine's yt-dlp is blocked by YouTube's bot check, download the same public video with yt-dlp on the approved Mac worker, upload it privately to the Ret Media Drive transfer folder, and copy the file onto the machine that uploads to Spotify. Confirm the file is landscape at least 1280x720 and the duration matches the YouTube video before upload. If that download path is unavailable, stop and email Garrett. Do not post a lower-resolution copy.
-6. Upload as a Spotify video episode. Title = the Title rule result. Thumbnail = YouTube thumbnail (`maxresdefault` / `hqdefault`). Description = the YouTube description. Select Publish date Now before clicking Publish.
-7. Verify the episode is on the show with that dated title and a video length that matches. Append a Notion one-liner. Move `next_backlog` to the following unposted item.
+3. List staged masters in the Blair Drive folder first. Prefer those for monthly batch scheduling. If Drive is empty: daily check lists newest public YouTube uploads; any public long-form newer than the last check that is not on Spotify and is not the skip video gets posted on this run, newest first. Shorts and private videos are ignored.
+4. Then post the next unposted backlog item from `next_backlog`, walking older through the 60. One backlog video per daily run when not running a monthly batch. Skip anything already on the show. Skip `Uqsm2KjlPMk`.
+5. Download the Drive master with `GOOGLEDRIVE_DOWNLOAD_FILE` (or yt-dlp only when Drive has no master) and its thumbnail. Use a landscape file at least 1280x720. Do not post a 640x360 Facebook copy, a square Facebook copy, or a Facebook source file. Do not sign into Blair's YouTube and do not store YouTube cookies. Do not open Garrett's Mac. If cloud yt-dlp is blocked and Drive has no master, stop and email Garrett.
+6. Upload as a Spotify video episode. Title = the Title rule result. Thumbnail = YouTube/sidecar thumbnail (`maxresdefault` / `hqdefault` when from YouTube). Description = the YouTube/sidecar description. For monthly batch, set Creators **Publish date** to a future date/time instead of **Now**. For a single daily post, Publish date Now is fine.
+7. Verify the episode is on the show (Scheduled or Published) with that dated title and a video length that matches. Record the Spotify episode id in state. Append a Notion one-liner. Move `next_backlog` to the following unposted item when applicable.
+8. Permanent Drive cleanup only after confirm: if this stem also requires Facebook, wait until Facebook is confirmed too. Then permanently delete the Drive master and matching sidecars with `GOOGLEDRIVE_GOOGLE_DRIVE_DELETE_FOLDER_OR_FILE_ACTION` (`fileId`). Do not Trash. Do not delete `RM-transfer-dec19` files from this job.
 
 ## Non-goals
 

@@ -1,0 +1,89 @@
+{
+  "owner": "info@retmediaagency.com",
+  "workflow": "drive-first monthly batch schedule + verified permanent Drive cleanup",
+  "cloud_only": true,
+  "no_mac_screen": true,
+  "root": {
+    "name": "RM-Monthly-Queue",
+    "drive_folder_id": "1WruOc_YBzYR881BbtVot55J0fEgerpdC"
+  },
+  "clients": {
+    "Blair": {
+      "drive_folder_id": "1urjnTX3lCWxnAG_7vCZHdvmLNFGN13ll",
+      "facebook_page_id": "128821937198419",
+      "spotify_show_id": "2OUH82gcqH6EHOjnHpvPlU",
+      "destinations": ["facebook", "spotify"],
+      "recipes": [
+        "blair-yt-to-fb-daily.md",
+        "blair-spotify-video-daily.md"
+      ]
+    },
+    "Nathan": {
+      "drive_folder_id": "1-I27o51zqVF_UmIjgJ7XlpKFobtmTEjT",
+      "facebook_page_id": "325282754559050",
+      "destinations": ["facebook"],
+      "recipes": ["nathan-yt-to-fb-daily.md"]
+    },
+    "YeahYou": {
+      "drive_folder_id": "1-bnkrVBZcd7YESP3aZlSboVhvHzYunLo",
+      "facebook_page_id": "790379454169159",
+      "spotify_show_id": "6PSxU4X3JkRJu1qCAvvexg",
+      "destinations": ["facebook", "spotify"],
+      "recipes": [
+        "yeahyou-clips-to-spotify-fb-daily.md",
+        "yeahyou-main-to-fb-daily.md"
+      ]
+    },
+    "Lucas": {
+      "drive_folder_id": "1xbeNjkTP2GzxmTea1A5yXDHYHTsiAtqT",
+      "facebook_page_id": "946028488753049",
+      "destinations": ["facebook"],
+      "recipes": [
+        "lucas-tt-to-fb-daily.md",
+        "lucas-yt-long-to-fb.md"
+      ]
+    }
+  },
+  "facebook_schedule": {
+    "reels_tool": "FACEBOOK_PUBLISH_PAGE_REEL",
+    "reels_params": {
+      "video_state": "SCHEDULED",
+      "scheduled_publish_time": "Unix timestamp required; America/Los_Angeles wall time converted to epoch"
+    },
+    "video_tool": "FACEBOOK_CREATE_VIDEO_POST",
+    "video_params": {
+      "published": false,
+      "scheduled_publish_time": "Unix timestamp required when published=false; at least ~10 minutes ahead"
+    },
+    "caption_rules": {
+      "no_hashtags": true,
+      "no_view_counts": true,
+      "no_em_dashes": true,
+      "title_and_description_required": true
+    }
+  },
+  "spotify_schedule": {
+    "path": "Spotify for Creators UI",
+    "composio_tool": null,
+    "publish_date": "Set future Publish date instead of Now for monthly batch"
+  },
+  "drive_cleanup": {
+    "never_before_confirm": true,
+    "require_destination_id_readback": true,
+    "require_state_record": true,
+    "multi_destination_delete_only_when_all_done": true,
+    "permanent_delete_tool": "GOOGLEDRIVE_GOOGLE_DRIVE_DELETE_FOLDER_OR_FILE_ACTION",
+    "do_not_use_trash_for_quota": true,
+    "do_not_touch": ["RM-transfer-dec19"]
+  },
+  "delete_scope_test": {
+    "date": "2026-12-24",
+    "file_name": "_delete_scope_test.txt",
+    "parent_folder_id": "1WruOc_YBzYR881BbtVot55J0fEgerpdC",
+    "created_file_id": "1SVZGv623C9eKHb0lGJ3aiSkXt_IOxU3Q",
+    "size_bytes": 1,
+    "permanent_delete": "passed",
+    "gone_from_listing": true,
+    "not_in_trash": true
+  }
+}

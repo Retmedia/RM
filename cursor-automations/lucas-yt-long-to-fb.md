@@ -12,22 +12,24 @@ When Lucas publishes a **new long YouTube video**, post that video to his Facebo
 
 ## Source and destination
 
-- **Pull from:** YouTube channel id `UCtEW8Gt7SXPg9mEHm5G-Pzw` (from `@lucasfinkrj` bio). Do **not** use `@LucasFink` / `UCXQ_nUdfsQ7l66cOf_R6xcg` (empty Videos tab).
+- **Pull from (preferred):** Drive folder `Lucas` id `1xbeNjkTP2GzxmTea1A5yXDHYHTsiAtqT` under `RM-Monthly-Queue`. See [`drive-monthly-queue.md`](drive-monthly-queue.md).
+- **Pull from (fallback only):** YouTube channel id `UCtEW8Gt7SXPg9mEHm5G-Pzw` (from `@lucasfinkrj` bio). Do **not** use `@LucasFink` / `UCXQ_nUdfsQ7l66cOf_R6xcg` (empty Videos tab). Do not attempt yt-dlp while a matching Drive master exists.
 - **Long only:** duration ≥ 3 minutes (or clearly not a Short). Skip Shorts and clips under that floor.
 - **Post to:** Facebook Page id `946028488753049` (Lucas Fink) via Graph / Composio.
 
 ## Runbook
 
-1. List recent uploads (YouTube Data API preferred; yt-dlp flat playlist as fallback).
-2. Filter to new longs not already on Lucas Facebook (match title / video id in caption when present).
+1. List Drive masters in the Lucas folder first. Otherwise list recent YouTube uploads (YouTube Data API preferred; yt-dlp flat playlist as fallback).
+2. Filter to new longs not already on Lucas Facebook (match title / video id in caption when present), including already-scheduled posts.
 3. If none, exit clean with Notion note "no new long".
-4. Download the public YouTube video with yt-dlp (best mp4). Keep native aspect for long-form Page video (do not force 1:1). Never sign into YouTube and never store cookies. If this cloud machine's yt-dlp is blocked by YouTube's bot check, download the same public video on the approved Mac worker, keep the transfer private through the Ret Media Drive transfer folder, and use a landscape file at least 1280x720 whose duration matches the YouTube video. If that path is unavailable, stop and email Garrett.
-5. Upload as Facebook video/reel per Graph capability for long form. Set Graph `title` to the YouTube title and `description` to title + first paragraph (hashtags/view counts stripped). No em dashes. Never publish with empty title or Meta’s `TikTok video #<id>` placeholder.
-6. Verify published, capture link, Notion one-liner.
+4. Download from Drive with `GOOGLEDRIVE_DOWNLOAD_FILE`, or yt-dlp only when Drive has no master. Keep native aspect for long-form Page video (do not force 1:1). Never sign into YouTube and never store cookies. Cloud only; do not open Garrett's Mac. If cloud yt-dlp is blocked and Drive has no master, stop and email Garrett.
+5. Publish now or schedule: `FACEBOOK_PUBLISH_PAGE_REEL` (`video_state=SCHEDULED` + `scheduled_publish_time`) or `FACEBOOK_CREATE_VIDEO_POST` (`published=false` + `scheduled_publish_time`). Set Graph `title` to the YouTube/sidecar title and `description` to title + first paragraph (hashtags/view counts stripped). No em dashes. Never publish with empty title or Meta’s `TikTok video #<id>` placeholder.
+6. Verify published or scheduled, capture link, record the id in state, Notion one-liner.
+7. Permanent Drive delete only after confirm: `GOOGLEDRIVE_GOOGLE_DRIVE_DELETE_FOLDER_OR_FILE_ACTION`.
 
-## Notes (2026-12-18)
+## Notes (2026-12-18 / 2026-12-24)
 
-- Correct channel confirmed via TikTok bio → `UCtEW8Gt7SXPg9mEHm5G-Pzw`. yt-dlp flat `/videos` works. Per-video download on this cloud machine can hit YouTube's bot check; the approved Mac worker yt-dlp path downloads the public file without cookies.
+- Correct channel confirmed via TikTok bio → `UCtEW8Gt7SXPg9mEHm5G-Pzw`. yt-dlp flat `/videos` works. Per-video download on this cloud machine can hit YouTube's bot check; Drive-first staging avoids that for monthly batches.
 
 ## Non-goals
 

@@ -1,32 +1,34 @@
 # Blair YT to FB 1:1 daily (CMO Graph)
 
-**Status:** Live again 2026-12-19. Daily check for new public YouTube long-form, then post any missing long to Blair Facebook. Timer `cmo-blair-yt-to-fb-daily`. Spotify stays on its own timer and is not part of this Facebook job.  
+**Status:** Live again 2026-12-19. Drive-first monthly batch supported 2026-12-24. Daily check for new public YouTube long-form, then post any missing long to Blair Facebook. Timer `cmo-blair-yt-to-fb-daily`. Spotify stays on its own timer and is not part of this Facebook job.  
 **Desk:** CMO only. Do not touch CFO / CEO / other desks.  
 **Standing go:** Garrett 2026-11-01.  
-**Schedule:** Daily 9:00 AM America/Los_Angeles.  
+**Schedule:** Daily 9:00 AM America/Los_Angeles, or a monthly batch when Drive has staged masters.  
 **Failure:** Email Garrett at info@.  
-**Identity:** Work as info@retmediaagency.com. Facebook Graph via Composio.
+**Identity:** Work as info@retmediaagency.com. Facebook Graph via Composio. Drive via Composio as info@. Cloud only. Do not open Garrett's Mac screen.
 
 ## Goal
 
-Every morning, take Blair's new YouTube long-form uploads from the last 7 days and post any that are missing from his Facebook Page as Reels. Never post twice. Never invent extra posts.
+Every morning, take Blair's new YouTube long-form uploads from the last 7 days and post any that are missing from his Facebook Page as Reels. Prefer Drive-staged masters for media. Support scheduling a full month ahead. Never post twice. Never invent extra posts.
 
 ## Source and destination
 
-- **Pull from:** YouTube channel `@SkidKids` (not `@BlairConklin`, that handle 404s). Long-form only. Skip Shorts.
+- **Pull from (preferred):** Drive folder `Blair` id `1urjnTX3lCWxnAG_7vCZHdvmLNFGN13ll` under `RM-Monthly-Queue` (`1WruOc_YBzYR881BbtVot55J0fEgerpdC`). Optional sidecar `.json`/`.txt` + `.jpg`/`.png` thumb. See [`drive-monthly-queue.md`](drive-monthly-queue.md).
+- **Pull from (fallback only):** YouTube channel `@SkidKids` (not `@BlairConklin`, that handle 404s). Long-form only. Skip Shorts. Do not attempt yt-dlp while a matching Drive master exists.
 - **Post to:** Facebook Page id `128821937198419` (Blair Conklin) via Graph API / Composio.
 
 ## Runbook
 
-1. List long-form uploads from the last 7 days on `@SkidKids` (skip Shorts). Prefer YouTube Data API via Composio; if quota is exhausted, use yt-dlp listing. Downloads must use yt-dlp only (never SnapTik, no watermark). Never sign into YouTube and never store cookies. If this cloud machine's yt-dlp is blocked by YouTube's bot check, download the same public long-form on the approved Mac worker, keep the transfer private through the Ret Media Drive transfer folder, and copy the file onto the machine that uploads to Facebook. Require a landscape file at least 1280x720 whose duration matches the YouTube video. Do not use a Facebook source copy, a 640x360 file, or a square crop as the download. If that download path is unavailable, stop and email Garrett. Do not guess titles or dates.
+1. List staged masters in the Blair Drive folder first (`GOOGLEDRIVE_FIND_FILE`). If masters are present, use those bytes and sidecar titles/thumbs. Only if Drive is empty for the needed video, list long-form uploads from the last 7 days on `@SkidKids` (skip Shorts). Prefer YouTube Data API via Composio for listing; if quota is exhausted, use yt-dlp listing. Never sign into YouTube and never store cookies. Do not open Garrett's Mac. If cloud yt-dlp is blocked and Drive has no master, stop and email Garrett.
 2. Check Blair's Facebook Page via Graph for reels and scheduled posts. Already posted = same title or clearly the same video, published or scheduled. Match by footage when titles differ. Never post twice.
-3. For each missing video, oldest first:
-   - Download with yt-dlp.
+3. For each missing video, oldest first (or full-month schedule times from sidecars / cadence):
+   - Download from Drive with `GOOGLEDRIVE_DOWNLOAD_FILE`, or yt-dlp only when Drive has no master.
    - Encode 1080x1080 H.264/AAC scaled to fill then center-cropped (no black bars, no blur pillars). Check a frame for bars.
-   - Upload as a Facebook Reel using the YouTube maxres thumbnail.
-   - Set Graph `title` and `description` both to the exact YouTube title. No hashtags. No view counts. No em dashes. Skip if title empty.
-   - If more than one is missing, post the first now and space the rest 2 hours apart.
-4. Verify published or scheduled and capture the reel link. Append a one-line result to Notion Client posting automations under CMO Graph automations.
+   - Schedule or publish as a Facebook Reel. Prefer monthly schedule: `FACEBOOK_PUBLISH_PAGE_REEL` with `video_state=SCHEDULED` and `scheduled_publish_time` (Unix from America/Los_Angeles). Use the YouTube/sidecar thumbnail when provided.
+   - Set Graph `title` and `description` both to the exact YouTube/sidecar title. No hashtags. No view counts. No em dashes. Skip if title empty.
+   - If posting now instead of scheduling and more than one is missing, post the first now and space the rest 2 hours apart.
+4. Verify published or scheduled (read back the video/reel id). Record the id in state. Append a one-line result to Notion Client posting automations under CMO Graph automations.
+5. Permanent Drive cleanup only after confirm: if this stem also requires Spotify, wait until Spotify is confirmed too. Then `GOOGLEDRIVE_GOOGLE_DRIVE_DELETE_FOLDER_OR_FILE_ACTION` with the Drive `fileId` (and matching sidecars). Do not Trash. Do not delete `RM-transfer-dec19` files from this job.
 
 ## Dry run baseline (2026-12-16)
 
