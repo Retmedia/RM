@@ -50,6 +50,11 @@
   ],
   "missing_facebook_newest_first": [
     {
+      "youtube_id": "1Ig5NlLoxYo",
+      "title": "PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!",
+      "seconds": 1255
+    },
+    {
       "youtube_id": "pOi--4-Rpz0",
       "title": "WAIMEA BAY HISTORIC DAY THE INSANE CLEAN UP SETS, RIDES AND WIPEOUTS",
       "seconds": 742
@@ -145,11 +150,23 @@
       "seconds": 2028
     }
   ],
-  "missing_count_sample": 19,
+  "missing_count_sample": 20,
+  "pending_new": {
+    "youtube_id": "1Ig5NlLoxYo",
+    "title": "PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!",
+    "seconds": 1255,
+    "status": "missing from Facebook Page 325282754559050 as of 2026-12-24 11:00 AM PT; not posted because no landscape file downloaded"
+  },
   "next_backlog": {
     "youtube_id": "pOi--4-Rpz0",
     "title": "WAIMEA BAY HISTORIC DAY THE INSANE CLEAN UP SETS, RIDES AND WIPEOUTS"
   },
-  "download_status": "cloud yt-dlp bot-blocked on 2026-12-23 for sample tY3BFsGJ-5w; Drive staging needed for catch-up until cloud download works",
-  "updated_at": "2026-12-23T10:45:00Z"
+  "download_status": "2026-12-24: cloud yt-dlp bot-blocked on 1Ig5NlLoxYo (tv, web_safari, mweb, android_vr). TikHub returned 1080p itag 299 and audio itag 140, but googlevideo returned 403 from this VM and from the Composio sandbox because the URLs are bound to another IP. Drive folder RM-Monthly-Queue/Nathan is empty. No file was confirmed, so nothing was posted.",
+  "last_run": {
+    "at": "2026-12-24T19:05:00Z",
+    "timer": "cmo-nathan-yt-to-fb-daily",
+    "posted": [],
+    "skipped_backlog": "pOi--4-Rpz0 not attempted because the new long download failed and the recipe says stop"
+  },
+  "updated_at": "2026-12-24T19:05:00Z"
 }

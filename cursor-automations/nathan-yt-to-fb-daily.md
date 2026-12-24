@@ -61,6 +61,12 @@ Set Graph `title` and `description` both to the exact YouTube title. No hashtags
   19. `O5I-CFDFRBU` PUERTO ESCONDIDO BIGGEST SWELL IN 10 YEARS!
 - Cloud yt-dlp bot check blocked sample `tY3BFsGJ-5w`. Catch-up needs a working cloud stream download or a private Drive stage. Do not use Garrett's Mac screen.
 
+## Run note (2026-12-24, 11:00 AM PT)
+
+- Newest `/videos` long is `1Ig5NlLoxYo` **PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!** (1255s). It is not on Page `325282754559050` in the latest 100 videos.
+- Cloud yt-dlp is still bot-blocked. TikHub listed a 1920x1080 stream, but the playback URL returned 403 here and did not download. Drive `RM-Monthly-Queue/Nathan` is empty.
+- Posted nothing. Backlog `pOi--4-Rpz0` was not attempted. Emailed Garrett at info@.
+
 ## Non-goals
 
 - Do not invent Nathan TikTok → Facebook posts here.
