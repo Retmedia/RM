@@ -32,6 +32,18 @@
     }
   },
   "dedupe_sync_at": "2026-12-24T16:35:00Z",
+  "last_daily_check": {
+    "at_utc": "2026-12-24T17:47:00Z",
+    "timer": "cmo-blair-yt-to-fb-daily",
+    "result": "posted_nothing",
+    "last_7_day_longs": [
+      {"youtube_id": "YdW82RbOyas", "facebook_video_id": "1941705440578509", "status": "already_on_page"},
+      {"youtube_id": "ISTtz9jkyII", "facebook_video_id": "1883520912796654", "status": "already_on_page"},
+      {"youtube_id": "Emopy6D_z2A", "facebook_video_id": "4636297320020682", "status": "already_on_page"}
+    ],
+    "scheduled_posts": 0,
+    "note": "Live Page preflight confirmed matching titles and durations within 5s. Shorts skipped. Spotify not run on this timer."
+  },
   "already_on_facebook": [
     {
       "youtube_id": "YdW82RbOyas",
