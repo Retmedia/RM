@@ -8,7 +8,7 @@
   "youtube_rule": "read only; never upload, publish, or change Blair YouTube",
   "cadence": "daily check posts new public long-form immediately; backlog walks older, one backlog video per day",
   "catchup_target": 60,
-  "catchup_posted": 4,
+  "catchup_posted": 5,
   "skip": [
     {
       "youtube_id": "Uqsm2KjlPMk",
@@ -120,8 +120,28 @@
         "mp4": "1UgOn14my5yXetPPh8sE8ICPIHO5-u_4u",
         "thumb": "1czuO3H0WT9ty4XGfMCoQLE0EsTXIyScS"
       },
-      "public_page_note": "Creators Published 2026-12-24; public open.spotify page may lag a few minutes after publish",
+      "public_page_note": "Creators Published 2026-12-24; public open.spotify page still 404 as of 2026-12-24T17:37Z. Do not re-upload.",
       "note": "Catch-up from Drive 2026-12-24. Exact YouTube title (no dated suffix). Never re-post to Facebook or Spotify."
+    },
+    {
+      "youtube_id": "LUxPZK-K1bA",
+      "title": "California Experiences 70mph Winds and 9inches of Rain",
+      "spotify_title": "California Experiences 70mph Winds and 9inches of Rain (12.2.26)",
+      "spotify_episode_id": "3yBqz6EeGVtcsSquuOXWNB",
+      "spotify_status": "Published",
+      "published_at": "2026-12-24",
+      "length": "22:48",
+      "format": "Video",
+      "youtube_published_pt": "2026-12-02",
+      "thumbnail_rule": "same YouTube/Drive sidecar thumbnail",
+      "public_url": "https://open.spotify.com/episode/3yBqz6EeGVtcsSquuOXWNB",
+      "drive_file_ids": {
+        "mp4": "1tvs-mlG2cznzqUC2AJiECISrWgluO0Ob",
+        "thumb": "1yBNjV9mhAe1e27ZhX9-4L7DMJWIMEQBz",
+        "description": "1DIaEKlXIRojQLR7BqhwjG3NEMAxBWhQV"
+      },
+      "public_page_note": "Creators Published 2026-12-24 5:36 PM; public page may lag. Do not re-upload.",
+      "source_file": "Drive 1tvs-mlG2cznzqUC2AJiECISrWgluO0Ob transcoded H.264 1920x1080 duration 1368s"
     }
   ],
   "queue": [
@@ -611,19 +631,21 @@
   "signed_in_as": "Ret Media info@retmediaagency.com",
   "direction": "newest to oldest, starting at Emopy6D_z2A",
   "last_youtube_check": "YdW82RbOyas",
-  "last_youtube_check_note": "2026-12-24: published ISTtz9jkyII and YdW82RbOyas to Skid Kids Spotify from Drive masters via Creators (Ret Media info@). Episode ids recorded in posted. Never re-post either to Facebook or Spotify.",
+  "last_youtube_check_note": "2026-12-24 9:00 AM PT daily: newest public longs YdW82RbOyas and ISTtz9jkyII already on Skid Kids Spotify. No newer public long. Posted backlog LUxPZK-K1bA. YdW82RbOyas Creators Published but public page still 404. Never re-post ISTtz, YdW, or LUxPZK.",
   "pending_new_long": {
     "youtube_ids": [],
     "note": "Cleared 2026-12-24 after Creators publish of ISTtz9jkyII and YdW82RbOyas."
   },
   "next_backlog": {
-    "youtube_id": "LUxPZK-K1bA",
-    "title": "California Experiences 70mph Winds and 9inches of Rain",
-    "thumbnail": "https://i.ytimg.com/vi/LUxPZK-K1bA/maxresdefault.jpg",
+    "youtube_id": "a4uvOhw7oU4",
+    "title": "When King Tides Fill The Aliso Creek ",
+    "thumbnail": "https://i.ytimg.com/vi/a4uvOhw7oU4/maxresdefault.jpg",
     "title_rule": "youtube title is the source; Spotify title follows the dated title rule",
-    "youtube_published_pt": "2026-12-02",
-    "spotify_title": "California Experiences 70mph Winds and 9inches of Rain (12.2.26)",
-    "drive_file_id": "1tvs-mlG2cznzqUC2AJiECISrWgluO0Ob"
+    "youtube_published_pt": "2026-11-29",
+    "spotify_title": "When King Tides Fill The Aliso Creek (11.29.26)",
+    "drive_file_id": null,
+    "drive_thumb_id": "1TlhHG3zgi4liKsQvF4hXF7yvx7ocbcxO",
+    "drive_description_id": "15bBWFgqpWAeBXX8bwF9WaX13t6ZYO5Vo"
   },
   "drive_staging": {
     "folder_name": "skid-kids-spotify-2026-12-23",
@@ -643,7 +665,7 @@
     ]
   },
   "catchup_blocker_2026_12_23": "Cloud Spotify Creators for Skid Kids was signed in as Ret Media info@ on 2026-12-23 evening. Backlog NbMy1JVTFOA published from Drive. LUxPZK-K1bA remains staged in folder 1RS5yTVOJJ_usoTedHIoahV7nsWtM6iCf.",
-  "last_posted": "YdW82RbOyas",
+  "last_posted": "LUxPZK-K1bA",
   "title_rule": "From 2026-12-20, Spotify title = reworked YouTube title plus Pacific publish date. Do not change the YouTube title. Catch-up posts on 2026-12-24 for ISTtz9jkyII and YdW82RbOyas used the exact clean YouTube titles per Garrett.",
   "already_live_on_facebook_not_spotify": [],
   "dedupe": {
@@ -659,7 +681,8 @@
       "7CjIT6GtkfgStIPubupYKs",
       "6GHOtv2By9kwE2JyqV2poB",
       "6t9Uvrzx60E0QRYvmf6HqH",
-      "3y7eIWIJgjnt93vEwlJkhR"
+      "3y7eIWIJgjnt93vEwlJkhR",
+      "3yBqz6EeGVtcsSquuOXWNB"
     ]
   },
   "last_dedupe_sync": "2026-12-24T16:45:00Z",
