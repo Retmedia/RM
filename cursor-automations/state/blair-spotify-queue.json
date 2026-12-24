@@ -83,6 +83,45 @@
       "spotify_status": "Published",
       "public_url": "https://open.spotify.com/episode/6GHOtv2By9kwE2JyqV2poB",
       "note": "Already live before backlog rule; never re-post"
+    },
+    {
+      "youtube_id": "ISTtz9jkyII",
+      "title": "Waves + King Tides cause Bluff Collapse in Laguna Beach",
+      "spotify_title": "Waves + King Tides cause Bluff Collapse in Laguna Beach",
+      "spotify_episode_id": "6t9Uvrzx60E0QRYvmf6HqH",
+      "spotify_status": "Published",
+      "published_at": "2026-12-24",
+      "length": "17:39",
+      "format": "Video",
+      "youtube_published_pt": "2026-12-23",
+      "thumbnail_rule": "same YouTube/Drive sidecar thumbnail",
+      "public_url": "https://open.spotify.com/episode/6t9Uvrzx60E0QRYvmf6HqH",
+      "facebook_video_ids": ["1883520912796654"],
+      "drive_file_ids": {
+        "mp4": "1I6RLjbvX0hs9kk9Rll9z7INCsYllEPM3",
+        "thumb": "153kE3OFUwSqo6In86gWyjUl2gc4Y5-Iz"
+      },
+      "note": "Catch-up from Drive 2026-12-24. Exact YouTube title (no dated suffix). Never re-post to Facebook or Spotify."
+    },
+    {
+      "youtube_id": "YdW82RbOyas",
+      "title": "Bluff Collapses Below Laguna Beach Homes",
+      "spotify_title": "Bluff Collapses Below Laguna Beach Homes",
+      "spotify_episode_id": "3y7eIWIJgjnt93vEwlJkhR",
+      "spotify_status": "Published",
+      "published_at": "2026-12-24",
+      "length": "16:29",
+      "format": "Video",
+      "youtube_published_pt": "2026-12-24",
+      "thumbnail_rule": "same YouTube/Drive sidecar thumbnail",
+      "public_url": "https://open.spotify.com/episode/3y7eIWIJgjnt93vEwlJkhR",
+      "facebook_video_ids": ["1941705440578509"],
+      "drive_file_ids": {
+        "mp4": "1UgOn14my5yXetPPh8sE8ICPIHO5-u_4u",
+        "thumb": "1czuO3H0WT9ty4XGfMCoQLE0EsTXIyScS"
+      },
+      "public_page_note": "Creators Published 2026-12-24; public open.spotify page may lag a few minutes after publish",
+      "note": "Catch-up from Drive 2026-12-24. Exact YouTube title (no dated suffix). Never re-post to Facebook or Spotify."
     }
   ],
   "queue": [
@@ -571,14 +610,11 @@
   ],
   "signed_in_as": "Ret Media info@retmediaagency.com",
   "direction": "newest to oldest, starting at Emopy6D_z2A",
-  "last_youtube_check": "ISTtz9jkyII",
-  "last_youtube_check_note": "2026-12-23 9:00 AM PT check: new public long-form ISTtz9jkyII Waves + King Tides cause Bluff Collapse in Laguna Beach, about 17:39, is not on Spotify. Cloud yt-dlp, the watch page, and local Cobalt all hit YouTube's bot check. TikHub listed a 1920x1080 stream, but the signed URL returned 403 from this cloud machine. Drive folder 1RS5yTVOJJ_usoTedHIoahV7nsWtM6iCf has no copy. Posted backlog NbMy1JVTFOA from the staged Drive file. New long stays unposted until a landscape file of at least 1280x720 is available on the cloud machine.",
+  "last_youtube_check": "YdW82RbOyas",
+  "last_youtube_check_note": "2026-12-24: published ISTtz9jkyII and YdW82RbOyas to Skid Kids Spotify from Drive masters via Creators (Ret Media info@). Episode ids recorded in posted. Never re-post either to Facebook or Spotify.",
   "pending_new_long": {
-    "youtube_ids": [
-      "ISTtz9jkyII",
-      "YdW82RbOyas"
-    ],
-    "note": "Both are already on Blair Facebook. Publish to Spotify once, then move into posted with episode ids. Never post either to Facebook again."
+    "youtube_ids": [],
+    "note": "Cleared 2026-12-24 after Creators publish of ISTtz9jkyII and YdW82RbOyas."
   },
   "next_backlog": {
     "youtube_id": "LUxPZK-K1bA",
@@ -607,40 +643,44 @@
     ]
   },
   "catchup_blocker_2026_12_23": "Cloud Spotify Creators for Skid Kids was signed in as Ret Media info@ on 2026-12-23 evening. Backlog NbMy1JVTFOA published from Drive. LUxPZK-K1bA remains staged in folder 1RS5yTVOJJ_usoTedHIoahV7nsWtM6iCf.",
-  "last_posted": "NbMy1JVTFOA",
-  "title_rule": "From 2026-12-20, Spotify title = reworked YouTube title plus Pacific publish date. Do not change the YouTube title.",
-  "already_live_on_facebook_not_spotify": [
-    {
-      "youtube_id": "ISTtz9jkyII",
-      "title": "Waves + King Tides cause Bluff Collapse in Laguna Beach",
-      "facebook_video_ids": [
-        "1883520912796654"
-      ],
-      "reported_facebook_duplicate_ids": [
-        "1579476023943614"
-      ],
-      "facebook_duplicate_note": "Garrett reported a second Dec 23 post at 10:18 AM PT. Graph no longer returns 1579476023943614. Do not re-post. Do not delete live FB videos.",
-      "duration_seconds": 1059,
-      "spotify_status": "not_live_yet_as_of_2026-12-24T16:30Z"
-    },
-    {
-      "youtube_id": "YdW82RbOyas",
-      "title": "Bluff Collapses Below Laguna Beach Homes",
-      "facebook_video_ids": [
-        "1941705440578509"
-      ],
-      "facebook_created_time_utc": "2026-12-24T15:26:34+0000",
-      "duration_seconds": 989,
-      "spotify_status": "not_live_yet_as_of_2026-12-24T16:30Z"
-    }
-  ],
+  "last_posted": "YdW82RbOyas",
+  "title_rule": "From 2026-12-20, Spotify title = reworked YouTube title plus Pacific publish date. Do not change the YouTube title. Catch-up posts on 2026-12-24 for ISTtz9jkyII and YdW82RbOyas used the exact clean YouTube titles per Garrett.",
+  "already_live_on_facebook_not_spotify": [],
   "dedupe": {
     "preflight_required": true,
     "check_state_by_youtube_id_and_normalized_title": true,
     "check_live_spotify_show_by_normalized_title_and_duration_pm_5s": true,
     "write_state_immediately_after_each_publish": true,
-    "show_id": "2OUH82gcqH6EHOjnHpvPlU"
+    "show_id": "2OUH82gcqH6EHOjnHpvPlU",
+    "locked_spotify_episode_ids_2026_12_24": [
+      "2z9oTuXyla4tHowyDmfhcM",
+      "1xQIkIkzXVPVIR1pVYZooM",
+      "3dEyvmPpYfUdBz3CI6IKto",
+      "7CjIT6GtkfgStIPubupYKs",
+      "6GHOtv2By9kwE2JyqV2poB",
+      "6t9Uvrzx60E0QRYvmf6HqH",
+      "3y7eIWIJgjnt93vEwlJkhR"
+    ]
   },
-  "last_dedupe_sync": "2026-12-24T16:35:00Z",
-  "drive_monthly_queue_blair": "1urjnTX3lCWxnAG_7vCZHdvmLNFGN13ll"
+  "last_dedupe_sync": "2026-12-24T16:45:00Z",
+  "drive_monthly_queue_blair": "1urjnTX3lCWxnAG_7vCZHdvmLNFGN13ll",
+  "drive_cleanup_pending": {
+    "wait_for_public_page": ["YdW82RbOyas"],
+    "ready_after_public_confirm": {
+      "ISTtz9jkyII": {
+        "mp4": "1I6RLjbvX0hs9kk9Rll9z7INCsYllEPM3",
+        "thumb": "153kE3OFUwSqo6In86gWyjUl2gc4Y5-Iz",
+        "spotify_episode_id": "6t9Uvrzx60E0QRYvmf6HqH",
+        "public_confirmed": true
+      },
+      "YdW82RbOyas": {
+        "mp4": "1UgOn14my5yXetPPh8sE8ICPIHO5-u_4u",
+        "thumb": "1czuO3H0WT9ty4XGfMCoQLE0EsTXIyScS",
+        "spotify_episode_id": "3y7eIWIJgjnt93vEwlJkhR",
+        "public_confirmed": false
+      },
+      "manifest": "1g2Flo-nBx3jblw-akc3Sz2DCt6jhEMt4"
+    },
+    "note": "Permanent Drive delete only after public Spotify confirm for each stem. Hold YdW until open.spotify episode page returns 200."
+  }
 }
