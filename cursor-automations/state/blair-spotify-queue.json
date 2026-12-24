@@ -664,15 +664,17 @@
   },
   "last_dedupe_sync": "2026-12-24T16:45:00Z",
   "drive_monthly_queue_blair": "1urjnTX3lCWxnAG_7vCZHdvmLNFGN13ll",
+  "drive_cleanup_done": {
+    "ISTtz9jkyII": {
+      "mp4": "1I6RLjbvX0hs9kk9Rll9z7INCsYllEPM3",
+      "thumb": "153kE3OFUwSqo6In86gWyjUl2gc4Y5-Iz",
+      "deleted_at": "2026-12-24T16:35:00Z",
+      "method": "GOOGLEDRIVE_GOOGLE_DRIVE_DELETE_FOLDER_OR_FILE_ACTION"
+    }
+  },
   "drive_cleanup_pending": {
     "wait_for_public_page": ["YdW82RbOyas"],
-    "ready_after_public_confirm": {
-      "ISTtz9jkyII": {
-        "mp4": "1I6RLjbvX0hs9kk9Rll9z7INCsYllEPM3",
-        "thumb": "153kE3OFUwSqo6In86gWyjUl2gc4Y5-Iz",
-        "spotify_episode_id": "6t9Uvrzx60E0QRYvmf6HqH",
-        "public_confirmed": true
-      },
+    "files": {
       "YdW82RbOyas": {
         "mp4": "1UgOn14my5yXetPPh8sE8ICPIHO5-u_4u",
         "thumb": "1czuO3H0WT9ty4XGfMCoQLE0EsTXIyScS",
@@ -681,6 +683,6 @@
       },
       "manifest": "1g2Flo-nBx3jblw-akc3Sz2DCt6jhEMt4"
     },
-    "note": "Permanent Drive delete only after public Spotify confirm for each stem. Hold YdW until open.spotify episode page returns 200."
+    "note": "Hold YdW Drive files + manifest until open.spotify episode 3y7eIWIJgjnt93vEwlJkhR returns 200."
   }
 }
