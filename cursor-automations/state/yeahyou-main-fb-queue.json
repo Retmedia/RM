@@ -61,11 +61,11 @@
   "missing_facebook": [],
   "next_backlog": null,
   "last_daily_check": {
-    "at_utc": "2026-12-24T18:08:00Z",
+    "at_utc": "2026-12-25T18:10:00Z",
     "timer": "cmo-yeahyou-daily",
     "nonshorts_on_videos_tab": 6,
     "result": "posted_nothing",
-    "note": "All 6 public non-Shorts already on Facebook Page 790379454169159. Historical doubles for unTxp7F823M and IOnGC8KkEXI left in place. Do not re-post. Do not delete."
+    "note": "All 6 public non-Shorts already on Facebook Page 790379454169159 by title or duration within 5s. No new main-channel upload. Historical doubles left in place. Do not re-post. Do not delete."
   },
   "drive_staging": {
     "folder_name": "yeahyou-catchup-2026-12-23",
@@ -73,5 +73,5 @@
     "parent_transfer": "1ouGmRu46s0VUMZLTSa5Ikp_zcNJSxS_w"
   },
   "download_status": "Drive-staged Graph file_url catch-up succeeded 2026-12-23 for unTx + IOnG. Large AV1/VP9 accepted by Facebook.",
-  "updated_at": "2026-12-24T18:08:00Z"
+  "updated_at": "2026-12-25T18:10:00Z"
 }
