@@ -120,7 +120,7 @@
         "mp4": "1UgOn14my5yXetPPh8sE8ICPIHO5-u_4u",
         "thumb": "1czuO3H0WT9ty4XGfMCoQLE0EsTXIyScS"
       },
-      "public_page_note": "Creators Published 2026-12-24; public open.spotify page still 404 as of 2026-12-24T18:07Z. Do not re-upload.",
+      "public_page_note": "Creators Published 2026-12-24. Public open.spotify page returned 200 on 2026-12-25 with title Bluff Collapses Below Laguna Beach Homes. Do not re-upload.",
       "note": "Catch-up from Drive 2026-12-24. Exact YouTube title (no dated suffix). Never re-post to Facebook or Spotify."
     },
     {
@@ -630,11 +630,15 @@
   ],
   "signed_in_as": "Ret Media info@retmediaagency.com",
   "direction": "newest to oldest, starting at Emopy6D_z2A",
-  "last_youtube_check": "YdW82RbOyas",
-  "last_youtube_check_note": "2026-12-24 9:00 AM PT daily: newest public longs YdW82RbOyas and ISTtz9jkyII already on Skid Kids Spotify. No newer public long. Posted backlog LUxPZK-K1bA. YdW82RbOyas Creators Published but public page still 404. Never re-post ISTtz, YdW, or LUxPZK.",
+  "last_youtube_check": "oXW29iKz83k",
+  "last_youtube_check_note": "2026-12-25 9:00 AM PT daily: new public long oXW29iKz83k King Tides and LARGE Waves Slam Northern California (26:03) is not on Skid Kids Spotify. Backlog a4uvOhw7oU4 is also not on the show. Drive has no MP4 for either. Cloud download failed, so nothing was posted. Next backlog stays a4uvOhw7oU4. YdW82RbOyas public episode page now returns 200. Never re-post ISTtz, YdW, or LUxPZK.",
   "pending_new_long": {
-    "youtube_ids": [],
-    "note": "Cleared 2026-12-24 after Creators publish of ISTtz9jkyII and YdW82RbOyas."
+    "youtube_ids": ["oXW29iKz83k"],
+    "title": "King Tides and LARGE Waves Slam Northern California",
+    "seconds": 1563,
+    "youtube_published_pt": "2026-12-25",
+    "spotify_title": "King Tides and LARGE Waves Slam Northern California (12.25.26)",
+    "note": "Missing from Spotify as of 2026-12-25 9:00 AM PT. Not posted because the cloud download failed. Post before the next backlog once a landscape file at least 1280x720 is available."
   },
   "next_backlog": {
     "youtube_id": "a4uvOhw7oU4",
@@ -693,19 +697,21 @@
       "thumb": "153kE3OFUwSqo6In86gWyjUl2gc4Y5-Iz",
       "deleted_at": "2026-12-24T16:35:00Z",
       "method": "GOOGLEDRIVE_GOOGLE_DRIVE_DELETE_FOLDER_OR_FILE_ACTION"
+    },
+    "YdW82RbOyas": {
+      "mp4": "1UgOn14my5yXetPPh8sE8ICPIHO5-u_4u",
+      "thumb": "1czuO3H0WT9ty4XGfMCoQLE0EsTXIyScS",
+      "manifest": "1g2Flo-nBx3jblw-akc3Sz2DCt6jhEMt4",
+      "spotify_episode_id": "3y7eIWIJgjnt93vEwlJkhR",
+      "facebook_video_id": "1941705440578509",
+      "deleted_at": "2026-12-25T17:15:00Z",
+      "method": "GOOGLEDRIVE_GOOGLE_DRIVE_DELETE_FOLDER_OR_FILE_ACTION",
+      "note": "Deleted after public Spotify episode page returned 200 and Facebook reel was already confirmed."
     }
   },
   "drive_cleanup_pending": {
-    "wait_for_public_page": ["YdW82RbOyas"],
-    "files": {
-      "YdW82RbOyas": {
-        "mp4": "1UgOn14my5yXetPPh8sE8ICPIHO5-u_4u",
-        "thumb": "1czuO3H0WT9ty4XGfMCoQLE0EsTXIyScS",
-        "spotify_episode_id": "3y7eIWIJgjnt93vEwlJkhR",
-        "public_confirmed": false
-      },
-      "manifest": "1g2Flo-nBx3jblw-akc3Sz2DCt6jhEMt4"
-    },
-    "note": "Hold YdW Drive files + manifest until open.spotify episode 3y7eIWIJgjnt93vEwlJkhR returns 200."
+    "wait_for_public_page": [],
+    "files": {},
+    "note": "YdW82RbOyas Drive master, thumbnail, and manifest deleted 2026-12-25 after public episode page returned 200."
   }
 }
