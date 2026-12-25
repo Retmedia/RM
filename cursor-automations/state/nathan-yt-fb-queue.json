@@ -24,6 +24,15 @@
   "sample_window": "newest 25 /videos longs >= 3 minutes vs first 100 Facebook Page videos",
   "already_on_facebook_sample": [
     {
+      "youtube_id": "pOi--4-Rpz0",
+      "title": "WAIMEA BAY HISTORIC DAY THE INSANE CLEAN UP SETS, RIDES AND WIPEOUTS",
+      "facebook_video_id": "1231289372895362",
+      "facebook_url": "https://www.facebook.com/reel/1231289372895362/",
+      "seconds": 742,
+      "scheduled_publish_time": "2026-12-25T19:00:00Z",
+      "status": "scheduled"
+    },
+    {
       "youtube_id": "1Ig5NlLoxYo",
       "title": "PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!",
       "facebook_video_id": "1866198305078921",
@@ -58,11 +67,6 @@
     }
   ],
   "missing_facebook_newest_first": [
-    {
-      "youtube_id": "pOi--4-Rpz0",
-      "title": "WAIMEA BAY HISTORIC DAY THE INSANE CLEAN UP SETS, RIDES AND WIPEOUTS",
-      "seconds": 742
-    },
     {
       "youtube_id": "gH-xW50rhCE",
       "title": "WAIMEA BAY BIGGEST SWELL IN 10 YEARS!",
@@ -154,23 +158,41 @@
       "seconds": 2028
     }
   ],
-  "missing_count_sample": 19,
+  "missing_count_sample": 18,
   "next_backlog": {
-    "youtube_id": "pOi--4-Rpz0",
-    "title": "WAIMEA BAY HISTORIC DAY THE INSANE CLEAN UP SETS, RIDES AND WIPEOUTS"
+    "youtube_id": "gH-xW50rhCE",
+    "title": "WAIMEA BAY BIGGEST SWELL IN 10 YEARS!"
   },
-  "download_status": "Drive masters staged in RM-Monthly-Queue/Nathan; 1Ig5NlLoxYo published live as 1866198305078921",
+  "download_status": "Drive masters used; 1Ig5 published 1866198305078921; pOi scheduled 1231289372895362 for 2026-12-25T19:00:00Z",
   "last_run": {
-    "at": "2026-12-25T04:48:00Z",
+    "at": "2026-12-25T04:49:00Z",
     "action": "manual_go_drive_batch",
     "posted_live": [
       "1Ig5NlLoxYo"
     ],
-    "scheduled": [],
-    "notes": "Garrett GO: publish 1Ig5NlLoxYo live from Drive; pOi next"
+    "scheduled": [
+      "pOi--4-Rpz0"
+    ],
+    "facebook_ids": {
+      "1Ig5NlLoxYo": "1866198305078921",
+      "pOi--4-Rpz0": "1231289372895362"
+    },
+    "notes": "Garrett GO: 1Ig5 live now; pOi scheduled 2026-12-25 11:00 AM PT"
   },
-  "updated_at": "2026-12-25T04:48:00Z",
+  "updated_at": "2026-12-25T04:49:00Z",
   "posted": [
+    {
+      "youtube_id": "pOi--4-Rpz0",
+      "title": "WAIMEA BAY HISTORIC DAY THE INSANE CLEAN UP SETS, RIDES AND WIPEOUTS",
+      "facebook_video_id": "1231289372895362",
+      "facebook_url": "https://www.facebook.com/reel/1231289372895362/",
+      "mode": "scheduled",
+      "scheduled_publish_time": "2026-12-25T19:00:00Z",
+      "at": "2026-12-25T04:48:04Z",
+      "drive_mp4": "1Omp6sGD7_-YzyI0YROFXrspNFV5hNw1n",
+      "drive_thumb": "1YSoLuUH7ISSTxBI5dsyi1hkLG2T9BAkp",
+      "drive_deleted": false
+    },
     {
       "youtube_id": "1Ig5NlLoxYo",
       "title": "PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!",
