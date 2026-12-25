@@ -20,60 +20,52 @@
     "cloud_only": true,
     "no_mac_screen": true
   },
-  "run_date": "2026-12-24",
-  "run_note": "Daily timer 6:00 AM PT. Posted one clip. Newest TikTok 7722631140988833030 is already Facebook reel 1498321321631683.",
+  "run_date": "2026-12-25",
+  "run_note": "Daily timer 6:00 AM PT. Posted one clip. Newest TikTok 7722954400284544308 Caldo de 2026 is already on Facebook as reels 2339081579831979 and 950602594750397. Do not post it again.",
   "posted_this_run": {
-    "tiktok_id": "7706699732193676550",
-    "caption": "This one was on the list for a while!",
-    "seconds": 20.8,
-    "facebook_video_id": "1795338558204135",
-    "facebook_url": "https://www.facebook.com/reel/1795338558204135/",
+    "tiktok_id": "7699490863906360577",
+    "caption": "Só quem anda sabe! O que mais temos no nosso esporte?",
+    "seconds": 64.576,
+    "facebook_video_id": "2326428795419011",
+    "facebook_url": "https://www.facebook.com/reel/2326428795419011/",
     "status": "ready and published"
   },
   "already_on_facebook_checked_this_run": [
     {
-      "tiktok_id": "7722631140988833030",
-      "facebook_video_id": "1498321321631683",
-      "seconds": 31.207
+      "tiktok_id": "7722954400284544308",
+      "facebook_video_id": "2339081579831979",
+      "seconds": 76.556,
+      "also_facebook_video_id": "950602594750397",
+      "note": "Same video already live twice since 2026-09-09. Facebook caption is It all worked out guys, ready for the next one!"
     },
     {
-      "tiktok_id": "7706332951314779398",
-      "facebook_video_id": "1867331647735846"
+      "tiktok_id": "7699182741727776021",
+      "facebook_video_id": "1423022719277778",
+      "seconds": 11.609,
+      "note": "Caption match: My favorite way to start the day"
     },
     {
-      "tiktok_id": "7707037215003577601",
-      "facebook_video_id": "1115544808036853"
+      "tiktok_id": "7699921181456993537",
+      "facebook_video_id": "28703975155962641",
+      "seconds": 143.2,
+      "note": "Same Peniche finals clip. Facebook caption: Duelo de Titans brasileiros"
     },
     {
-      "tiktok_id": "7707407043358985524",
-      "facebook_video_id": "2869549750098874"
+      "tiktok_id": "7701467429259463942",
+      "facebook_video_id": "28948070221524579",
+      "seconds": 32.716
     },
     {
-      "tiktok_id": "7707756699880361268",
-      "facebook_video_id": "1492646806323145"
-    },
-    {
-      "tiktok_id": "7708539944901414150",
-      "facebook_video_id": "1455305513392345"
-    },
-    {
-      "tiktok_id": "7708886113380879622",
-      "facebook_video_id": "2660521947797013"
-    },
-    {
-      "tiktok_id": "7709987296690441478",
-      "facebook_video_id": "3533568850137022"
-    },
-    {
-      "tiktok_id": "7710396271097384244",
-      "facebook_video_id": "1860551141755078"
+      "tiktok_id": "7701693643085598004",
+      "facebook_video_id": "2157562491541465",
+      "seconds": 22.615
     }
   ],
   "next_candidate_needs_same_video_check": {
-    "tiktok_id": "7708119043802271028",
-    "caption": "I almost didn't survive this wave",
-    "seconds": 61.167,
-    "note": "Not confirmed against scheduled rescue reels 61.53, 61.277, and 61.508. Do not post until those reels are visually compared."
+    "tiktok_id": "7701110402481917236",
+    "caption": "Back to my Portuguese backyard",
+    "seconds": 14.257,
+    "note": "Not the same scene as duration-near reels 2344459336321447 or 2029022037756416, and not caption-matched to Sunset session in my Portuguese backyard (reel 1526177482601155, 12.516s). Do not post until a fresh same-video check against live reels, page videos, and the full scheduled queue."
   },
   "youtube_long_check": {
     "newest_long_id": "frY3V5fpUSw",

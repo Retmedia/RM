@@ -31,10 +31,10 @@
 - Prefer CDN `file_url` from AnyAPI when Composio cannot stage a local 1080×1080 encode; still strip hashtags/view counts from caption.
 - When the square encode is the file to publish and Composio cannot stage it, a temporary public URL that returns the MP4 bytes directly can be used as Graph `file_url`. Confirm `video/mp4` before publish. Do not store that temporary URL.
 
-## Last run (2026-12-24)
+## Last run (2026-12-25)
 
-- Posted TikTok `7706699732193676550` “This one was on the list for a while!” as reel `1795338558204135`. State: `cursor-automations/state/lucas-tt-fb-queue.json`.
-- Next oldest candidate still needs a same-video check before posting: TikTok `7708119043802271028`.
+- Posted TikTok `7699490863906360577` “Só quem anda sabe! O que mais temos no nosso esporte?” as reel `2326428795419011`. State: `cursor-automations/state/lucas-tt-fb-queue.json`.
+- Newest TikTok `7722954400284544308` is already on the Page. Next oldest candidate still needs a same-video check before posting: TikTok `7701110402481917236`.
 
 ## Non-goals
 
