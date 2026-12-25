@@ -24,12 +24,21 @@
   "sample_window": "newest 25 /videos longs >= 3 minutes vs first 100 Facebook Page videos",
   "already_on_facebook_sample": [
     {
+      "youtube_id": "1Ig5NlLoxYo",
+      "title": "PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!",
+      "facebook_video_id": "1866198305078921",
+      "facebook_url": "https://www.facebook.com/reel/1866198305078921/",
+      "seconds": 1254,
+      "posted_at": "2026-12-25T04:47:15Z",
+      "status": "published"
+    },
+    {
       "youtube_id": "tY3BFsGJ-5w",
       "title": "PIPELINE BIGGEST SET OF THE DAY AND THIS HAPPENS!"
     },
     {
       "youtube_id": "JLE1LUudEmg",
-      "title": "“LANCES RIGHT” MAXES OUT LEAVING THE LINE UP EMPTY!"
+      "title": "\u201cLANCES RIGHT\u201d MAXES OUT LEAVING THE LINE UP EMPTY!"
     },
     {
       "youtube_id": "HU0nR9o6gSA",
@@ -37,7 +46,7 @@
     },
     {
       "youtube_id": "Whq85Cwq9as",
-      "title": "WE MADE IT TO THE MENTAWAI’S"
+      "title": "WE MADE IT TO THE MENTAWAI\u2019S"
     },
     {
       "youtube_id": "o4JDVtmNNz8",
@@ -45,15 +54,10 @@
     },
     {
       "youtube_id": "nP4rHNVuknk",
-      "title": "WE TRIED TO SURF ASIA’S CRAZIEST REEF WAVES!"
+      "title": "WE TRIED TO SURF ASIA\u2019S CRAZIEST REEF WAVES!"
     }
   ],
   "missing_facebook_newest_first": [
-    {
-      "youtube_id": "1Ig5NlLoxYo",
-      "title": "PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!",
-      "seconds": 1255
-    },
     {
       "youtube_id": "pOi--4-Rpz0",
       "title": "WAIMEA BAY HISTORIC DAY THE INSANE CLEAN UP SETS, RIDES AND WIPEOUTS",
@@ -71,7 +75,7 @@
     },
     {
       "youtube_id": "sOn_y8IDZqE",
-      "title": "PIPELINE OPENING DAY I PADDLE OUT ON MY 7’2!",
+      "title": "PIPELINE OPENING DAY I PADDLE OUT ON MY 7\u20192!",
       "seconds": 938
     },
     {
@@ -106,12 +110,12 @@
     },
     {
       "youtube_id": "epcjuOkFev8",
-      "title": "THE “SURGEONS TABLE” LANCES RIGHT SCARIEST SECTION OF REEF!",
+      "title": "THE \u201cSURGEONS TABLE\u201d LANCES RIGHT SCARIEST SECTION OF REEF!",
       "seconds": 1150
     },
     {
       "youtube_id": "DHPnNSTX31w",
-      "title": "“LANCES RIGHT” CROWD GETS DESTROYED BY HUGE WAVE (HTs)",
+      "title": "\u201cLANCES RIGHT\u201d CROWD GETS DESTROYED BY HUGE WAVE (HTs)",
       "seconds": 1817
     },
     {
@@ -136,7 +140,7 @@
     },
     {
       "youtube_id": "f7ev1Rp1-Tk",
-      "title": "HOW I TRAIN FOR WIPEOUTS LIKE THIS…INJURY UPDATE…..",
+      "title": "HOW I TRAIN FOR WIPEOUTS LIKE THIS\u2026INJURY UPDATE\u2026..",
       "seconds": 1384
     },
     {
@@ -150,23 +154,33 @@
       "seconds": 2028
     }
   ],
-  "missing_count_sample": 20,
-  "pending_new": {
-    "youtube_id": "1Ig5NlLoxYo",
-    "title": "PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!",
-    "seconds": 1255,
-    "status": "missing from Facebook Page 325282754559050 as of 2026-12-24 11:00 AM PT; not posted because no landscape file downloaded"
-  },
+  "missing_count_sample": 19,
   "next_backlog": {
     "youtube_id": "pOi--4-Rpz0",
     "title": "WAIMEA BAY HISTORIC DAY THE INSANE CLEAN UP SETS, RIDES AND WIPEOUTS"
   },
-  "download_status": "2026-12-24: cloud yt-dlp bot-blocked on 1Ig5NlLoxYo (tv, web_safari, mweb, android_vr). TikHub returned 1080p itag 299 and audio itag 140, but googlevideo returned 403 from this VM and from the Composio sandbox because the URLs are bound to another IP. Drive folder RM-Monthly-Queue/Nathan is empty. No file was confirmed, so nothing was posted.",
+  "download_status": "Drive masters staged in RM-Monthly-Queue/Nathan; 1Ig5NlLoxYo published live as 1866198305078921",
   "last_run": {
-    "at": "2026-12-24T19:05:00Z",
-    "timer": "cmo-nathan-yt-to-fb-daily",
-    "posted": [],
-    "skipped_backlog": "pOi--4-Rpz0 not attempted because the new long download failed and the recipe says stop"
+    "at": "2026-12-25T04:48:00Z",
+    "action": "manual_go_drive_batch",
+    "posted_live": [
+      "1Ig5NlLoxYo"
+    ],
+    "scheduled": [],
+    "notes": "Garrett GO: publish 1Ig5NlLoxYo live from Drive; pOi next"
   },
-  "updated_at": "2026-12-24T19:05:00Z"
+  "updated_at": "2026-12-25T04:48:00Z",
+  "posted": [
+    {
+      "youtube_id": "1Ig5NlLoxYo",
+      "title": "PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!",
+      "facebook_video_id": "1866198305078921",
+      "facebook_url": "https://www.facebook.com/reel/1866198305078921/",
+      "mode": "published_live",
+      "at": "2026-12-25T04:47:15Z",
+      "drive_mp4": "1abnnteHN5_ydAMYr2ITqctBXb39I7dYw",
+      "drive_thumb": "14kqRpVF7kxHGuyzPMuSkSG-eZ6npfJ9l",
+      "drive_deleted": false
+    }
+  ]
 }
