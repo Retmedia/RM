@@ -67,6 +67,14 @@ Set Graph `title` and `description` both to the exact YouTube title. No hashtags
 - Cloud yt-dlp is still bot-blocked. TikHub listed a 1920x1080 stream, but the playback URL returned 403 here and did not download. Drive `RM-Monthly-Queue/Nathan` is empty.
 - Posted nothing. Backlog `pOi--4-Rpz0` was not attempted. Emailed Garrett at info@.
 
+
+## Run note (2026-12-25, Garrett GO — Drive batch)
+
+- Preflight: neither title on live Page videos/scheduled. State still listed both as missing.
+- Published live `1Ig5NlLoxYo` → Facebook reel `1866198305078921` ([link](https://www.facebook.com/reel/1866198305078921/)). Title+description exact. Thumbnail set from Drive. Length 1254.179s.
+- Scheduled `pOi--4-Rpz0` → Facebook reel `1231289372895362` for **2026-12-25 11:00 AM PT** (`2026-12-25T19:00:00Z`). Length 741.993s. Status ready/scheduled.
+- Drive masters + `manifest.json` permanently deleted from `RM-Monthly-Queue/Nathan` after Graph confirmation. Next backlog `gH-xW50rhCE`.
+
 ## Non-goals
 
 - Do not invent Nathan TikTok → Facebook posts here.

@@ -163,7 +163,7 @@
     "youtube_id": "gH-xW50rhCE",
     "title": "WAIMEA BAY BIGGEST SWELL IN 10 YEARS!"
   },
-  "download_status": "Drive masters used; 1Ig5 published 1866198305078921; pOi scheduled 1231289372895362 for 2026-12-25T19:00:00Z",
+  "download_status": "Drive Nathan folder cleaned after FB confirm: 1Ig5=1866198305078921 live, pOi=1231289372895362 scheduled 2026-12-25T19:00:00Z",
   "last_run": {
     "at": "2026-12-25T04:49:00Z",
     "action": "manual_go_drive_batch",
@@ -179,7 +179,7 @@
     },
     "notes": "Garrett GO: 1Ig5 live now; pOi scheduled 2026-12-25 11:00 AM PT"
   },
-  "updated_at": "2026-12-25T04:49:00Z",
+  "updated_at": "2026-12-25T05:05:00Z",
   "posted": [
     {
       "youtube_id": "pOi--4-Rpz0",
@@ -191,7 +191,9 @@
       "at": "2026-12-25T04:48:04Z",
       "drive_mp4": "1Omp6sGD7_-YzyI0YROFXrspNFV5hNw1n",
       "drive_thumb": "1YSoLuUH7ISSTxBI5dsyi1hkLG2T9BAkp",
-      "drive_deleted": false
+      "drive_deleted": true,
+      "drive_deleted_at": "2026-12-25T04:52:00Z",
+      "facebook_status_note": "ready + scheduled for 2026-12-25T19:00:00Z"
     },
     {
       "youtube_id": "1Ig5NlLoxYo",
@@ -202,7 +204,21 @@
       "at": "2026-12-25T04:47:15Z",
       "drive_mp4": "1abnnteHN5_ydAMYr2ITqctBXb39I7dYw",
       "drive_thumb": "14kqRpVF7kxHGuyzPMuSkSG-eZ6npfJ9l",
-      "drive_deleted": false
+      "drive_deleted": true,
+      "drive_deleted_at": "2026-12-25T05:05:00Z",
+      "facebook_status_note": "published=true on Page 325282754559050; upload complete; Meta still encoding at delete time"
     }
-  ]
+  ],
+  "drive_cleanup": {
+    "folder_id": "1-I27o51zqVF_UmIjgJ7XlpKFobtmTEjT",
+    "deleted_ids": [
+      "1Omp6sGD7_-YzyI0YROFXrspNFV5hNw1n",
+      "1YSoLuUH7ISSTxBI5dsyi1hkLG2T9BAkp",
+      "1abnnteHN5_ydAMYr2ITqctBXb39I7dYw",
+      "14kqRpVF7kxHGuyzPMuSkSG-eZ6npfJ9l",
+      "1GwAV7mHsRAwRDgSlsTfm3tmmGls1QkjA"
+    ],
+    "manifest_deleted": true,
+    "at": "2026-12-25T05:05:00Z"
+  }
 }
