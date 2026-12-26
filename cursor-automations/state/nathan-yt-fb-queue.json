@@ -174,17 +174,17 @@
     "title": "THE STORM CLEARED AND THE WAVES ARRIVED!",
     "note": "Do not post this until 1Ig5NlLoxYo is either live on the Page or the failed reel 1866198305078921 is resolved. Nearby 799s Hossegor reel is a different video."
   },
-  "download_status": "2026-12-25 11:00 AM PT: Drive Nathan folder empty. yt-dlp bot wall. TikHub stream list failed. Just One listed 1920x1080 and 1280x720 H.264, but downloads returned HTTP 403. No landscape file downloaded. Posted nothing.",
+  "download_status": "2026-12-26 11:00 AM PT: Drive Nathan folder empty. yt-dlp bot wall. Landscape mp4 streams returned HTTP 403 here. HLS playlists were not a usable file. Progressive 640x360 was rejected. No landscape file downloaded. Posted nothing.",
   "last_run": {
-    "at": "2026-12-25T19:05:00Z",
+    "at": "2026-12-26T19:05:00Z",
     "action": "daily_check",
     "posted": [],
     "result": "posted_nothing",
     "newest_long": "1Ig5NlLoxYo",
     "pOi_published": "1231289372895362",
-    "notes": "No new /videos long. pOi scheduled reel published on time. 1Ig5 reel is in error and not public. Backlog gH and several older titles are already on the Page. Download failed, so backlog was not attempted."
+    "notes": "No new /videos long. Newest long 1Ig5 is still not on the live Page. Failed reel 1866198305078921 still exists with video_status error, so a second copy was not uploaded. Waimea historic reel is live. Backlog was not attempted because 1Ig5 is unresolved and the download failed."
   },
-  "updated_at": "2026-12-25T19:05:00Z",
+  "updated_at": "2026-12-26T19:05:00Z",
   "posted": [
     {
       "youtube_id": "pOi--4-Rpz0",
@@ -234,7 +234,7 @@
     "facebook_url": "https://www.facebook.com/reel/1866198305078921/",
     "video_status": "error",
     "publishing_phase": "not_started",
-    "checked_at": "2026-12-25T19:04:00Z",
-    "note": "Not on the live Page inventory. Drive master was already deleted. Do not upload a second copy while this Graph id exists."
+    "checked_at": "2026-12-26T19:01:08Z",
+    "note": "Still not on the live Page inventory. Graph still returns video_status error and publishing_phase not_started. Public reel page was not found. Drive master was already deleted. Do not upload a second copy while this Graph id exists."
   }
 }
