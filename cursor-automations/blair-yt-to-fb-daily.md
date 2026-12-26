@@ -24,7 +24,8 @@ Do these checks in order. If any check says the video is already present, **skip
 
 1. **State file:** skip if `youtube_id` is in `already_on_facebook`, or if a normalized title matches (lowercase, strip punctuation/extra spaces, ignore trailing date suffixes).
 2. **Live Facebook preflight:** list recent Page videos **and** reels on `128821937198419` (paginate far enough to cover the last 7 days of longs). Skip if the same normalized title exists, or the same duration within ±5 seconds with clearly the same footage/title. Also check scheduled posts.
-3. **Locked ids (as of 2026-12-24 sync):** never post again:
+3. **Locked ids (as of 2026-12-26 sync):** never post again:
+   - `oXW29iKz83k` → `4637246806590785` (post `128821937198419_1748533106903154`, published 2026-12-25 10:06:05 AM PT). ALREADY LIVE. Never repost.
    - `YdW82RbOyas` → `1941705440578509`
    - `ISTtz9jkyII` → `1883520912796654` (Garrett also reported historical duplicate `1579476023943614`; Graph no longer returns it; still never re-post this YouTube id)
    - `Emopy6D_z2A` → `4636297320020682`

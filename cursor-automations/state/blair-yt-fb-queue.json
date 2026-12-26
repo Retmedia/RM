@@ -31,19 +31,20 @@
       "never_retry_upload_without_live_recheck": true
     }
   },
-  "dedupe_sync_at": "2026-12-26T16:10:00Z",
+  "dedupe_sync_at": "2026-12-26T17:06:00Z",
   "last_daily_check": {
-    "at_utc": "2026-12-25T17:12:00Z",
+    "at_utc": "2026-12-26T17:06:00Z",
     "timer": "cmo-blair-yt-to-fb-daily",
-    "result": "posted_nothing_download_blocked",
+    "result": "posted_nothing_already_on_page",
+    "drive_folder_empty": true,
     "last_7_day_longs": [
-      {"youtube_id": "oXW29iKz83k", "title": "King Tides and LARGE Waves Slam Northern California", "seconds": 1563, "status": "already_on_page", "facebook_video_id": "4637246806590785", "facebook_post_id": "128821937198419_1748533106903154"},
-      {"youtube_id": "YdW82RbOyas", "facebook_video_id": "1941705440578509", "status": "already_on_page"},
-      {"youtube_id": "ISTtz9jkyII", "facebook_video_id": "1883520912796654", "status": "already_on_page"},
-      {"youtube_id": "Emopy6D_z2A", "facebook_video_id": "4636297320020682", "status": "already_on_page"}
+      {"youtube_id": "oXW29iKz83k", "title": "King Tides and LARGE Waves Slam Northern California", "seconds": 1563, "status": "already_on_page", "facebook_video_id": "4637246806590785", "facebook_post_id": "128821937198419_1748533106903154", "facebook_length": 1562.977},
+      {"youtube_id": "YdW82RbOyas", "title": "Bluff Collapses Below Laguna Beach Homes", "seconds": 990, "facebook_video_id": "1941705440578509", "facebook_length": 989.286, "status": "already_on_page"},
+      {"youtube_id": "ISTtz9jkyII", "title": "Waves + King Tides cause Bluff Collapse in Laguna Beach", "seconds": 1060, "facebook_video_id": "1883520912796654", "facebook_length": 1059.429, "status": "already_on_page"},
+      {"youtube_id": "Emopy6D_z2A", "title": "California's Ocean is Steaming Hot in December!", "seconds": 1112, "facebook_video_id": "4636297320020682", "facebook_length": 1111.585, "status": "already_on_page"}
     ],
     "scheduled_posts": 0,
-    "note": "Dec 25 timer could not download oXW29iKz83k. Later locked as already published by older Grok Automation Blair YT to FB daily via Composio (reel 4637246806590785 / post 128821937198419_1748533106903154 at 2026-12-25 10:06:05 AM PT, 1080x1080). Never re-post. Spotify not run on this timer."
+    "note": "Dec 26 9:00 AM PT timer. Drive folder Blair 1urjnTX3lCWxnAG_7vCZHdvmLNFGN13ll empty. Newest public long still oXW29iKz83k. Live Page preflight confirmed oXW reel 4637246806590785 published and ready. YdW, ISTtz, and Emopy also live with matching titles and duration within 5s. Scheduled posts empty. Posted nothing. Did not repost oXW29iKz83k. Spotify not run."
   },
   "already_on_facebook": [
     {
