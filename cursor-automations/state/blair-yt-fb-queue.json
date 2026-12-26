@@ -31,21 +31,33 @@
       "never_retry_upload_without_live_recheck": true
     }
   },
-  "dedupe_sync_at": "2026-12-24T16:35:00Z",
+  "dedupe_sync_at": "2026-12-26T16:10:00Z",
   "last_daily_check": {
     "at_utc": "2026-12-25T17:12:00Z",
     "timer": "cmo-blair-yt-to-fb-daily",
     "result": "posted_nothing_download_blocked",
     "last_7_day_longs": [
-      {"youtube_id": "oXW29iKz83k", "title": "King Tides and LARGE Waves Slam Northern California", "seconds": 1563, "status": "missing_from_page_download_blocked"},
+      {"youtube_id": "oXW29iKz83k", "title": "King Tides and LARGE Waves Slam Northern California", "seconds": 1563, "status": "already_on_page", "facebook_video_id": "4637246806590785", "facebook_post_id": "128821937198419_1748533106903154"},
       {"youtube_id": "YdW82RbOyas", "facebook_video_id": "1941705440578509", "status": "already_on_page"},
       {"youtube_id": "ISTtz9jkyII", "facebook_video_id": "1883520912796654", "status": "already_on_page"},
       {"youtube_id": "Emopy6D_z2A", "facebook_video_id": "4636297320020682", "status": "already_on_page"}
     ],
     "scheduled_posts": 0,
-    "note": "New long oXW29iKz83k is missing from Page 128821937198419 by youtube id, normalized title, and duration within 5s. Drive folder has no master. Cloud yt-dlp hit the bot check. Stream URLs were IP locked and downloads returned HTTP 403. Progressive file was 640x360 and was rejected. Posted nothing. oXW29iKz83k is not in already_on_facebook. Shorts skipped. Spotify not run on this timer. Emailed info@."
+    "note": "Dec 25 timer could not download oXW29iKz83k. Later locked as already published by older Grok Automation Blair YT to FB daily via Composio (reel 4637246806590785 / post 128821937198419_1748533106903154 at 2026-12-25 10:06:05 AM PT, 1080x1080). Never re-post. Spotify not run on this timer."
   },
   "already_on_facebook": [
+    {
+      "youtube_id": "oXW29iKz83k",
+      "title": "King Tides and LARGE Waves Slam Northern California",
+      "facebook_video_ids": ["4637246806590785"],
+      "facebook_post_id": "128821937198419_1748533106903154",
+      "seconds": 1563,
+      "created_time_utc": "2026-12-25T18:06:05+0000",
+      "published_at_pt": "2026-12-25 10:06:05 AM PT",
+      "permalink": "https://www.facebook.com/reel/4637246806590785/",
+      "posted_by": "Older Grok Automation Blair YT to FB daily via Composio (1080x1080)",
+      "note": "ALREADY PUBLISHED on Page 128821937198419. Do NOT repost oXW29iKz83k to Blair Facebook under any circumstance. State locked 2026-12-26. Spotify still not posted for this video."
+    },
     {
       "youtube_id": "YdW82RbOyas",
       "title": "Bluff Collapses Below Laguna Beach Homes",
