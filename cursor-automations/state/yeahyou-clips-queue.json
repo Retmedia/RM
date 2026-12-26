@@ -23,7 +23,7 @@
     "no_mac_screen": true
   },
   "audit_date": "2026-12-23",
-  "midforms_on_videos_tab": 12,
+  "midforms_on_videos_tab": 13,
   "posted_facebook": [
     {
       "youtube_id": "znIPUQLgWr4",
@@ -77,8 +77,20 @@
       "published_at": "2026-12-23T11:07:19Z"
     }
   ],
-  "missing_facebook": [],
-  "missing_spotify": [],
+  "missing_facebook": [
+    {
+      "youtube_id": "e438iB-v4PA",
+      "title": "Is This the BEST Wave in the World?",
+      "seconds": 446
+    }
+  ],
+  "missing_spotify": [
+    {
+      "youtube_id": "e438iB-v4PA",
+      "title": "Is This the BEST Wave in the World?",
+      "seconds": 446
+    }
+  ],
   "posted_spotify": [
     {
       "youtube_id": "znIPUQLgWr4",
@@ -149,22 +161,27 @@
       "match_note": "Already on Yeah You Podcast under a rewritten title. Public duration 762s matches the YouTube file within 5s. Description is the same Blair sea-level clip. Do not post again."
     }
   ],
-  "next_backlog": null,
+  "next_backlog": {
+    "youtube_id": "e438iB-v4PA",
+    "title": "Is This the BEST Wave in the World?",
+    "seconds": 446,
+    "needs": ["facebook", "spotify"]
+  },
   "drive_staging": {
     "folder_name": "yeahyou-catchup-2026-12-23",
     "folder_id": "1VA2rCvAHrFo-ZXV4TDcSn1MoePYoBok7",
     "parent_transfer": "1ouGmRu46s0VUMZLTSa5Ikp_zcNJSxS_w"
   },
-  "download_status": "2026-12-25: local 1920x1080 masters still present, but not uploaded. Both clips are already on the public Yeah You show under rewritten titles.",
+  "download_status": "2026-12-26: e438iB-v4PA is missing from Facebook and Spotify. RM-Monthly-Queue/YeahYou is empty. Catch-up Drive folder has only older masters. Cloud yt-dlp hit YouTube bot checks. Landscape streams listed, but downloads from this VM and the Composio sandbox returned HTTP 403. Progressive 640x360 was rejected. Posted nothing.",
   "last_daily_check": {
-    "at_utc": "2026-12-25T18:10:00Z",
+    "at_utc": "2026-12-26T18:10:00Z",
     "timer": "cmo-yeahyou-daily",
-    "clips_on_videos_tab": 12,
-    "facebook": "all 12 midforms already on Page 790379454169159 by exact title and duration within 5s; posted nothing",
+    "clips_on_videos_tab": 13,
+    "facebook": "12 older midforms already on Page 790379454169159. e438iB-v4PA Is This the BEST Wave in the World? is not on the Page and not in the scheduled queue. Posted nothing.",
     "spotify_public_show_episodes": 18,
-    "spotify_missing": [],
+    "spotify_missing": ["e438iB-v4PA"],
     "spotify_result": "posted_nothing",
-    "note": "kyrqnhKVR_k is already live as 2lFSz3c15sUZeXSTdjTcmt (544s). da2MStG-pnU is already live as 3NO59dWxMw2JmMs7T1zR9z (762s). Titles were rewritten. Did not post duplicates. Creators session is still Skid Kids only, which did not matter because both clips are already on the show."
+    "note": "Public Yeah You show and Podcast Republic still list 18 episodes. Newest remains the meteorologist episode. The new clip title is not on the show. Older rewritten titles stay locked as already posted. Did not publish on Skid Kids. Drive monthly folder has no master. Next run should post this clip only after a landscape file at least 1280x720 with matching duration is in Drive or downloads here."
   },
-  "updated_at": "2026-12-25T18:10:00Z"
+  "updated_at": "2026-12-26T18:10:00Z"
 }
