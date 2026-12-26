@@ -3,8 +3,16 @@
 **Status:** Cursor cloud timer on this Grok Build agent.  
 **Desk:** CMO only.  
 **Schedule:** Daily 8:00 AM America/Los_Angeles (check for new long uploads; post only when one exists).  
-**Failure:** Email Garrett at info@.  
+**Failure:** Email Garrett at info@ using the glance format in [`daily-update-language.md`](daily-update-language.md).  
 **Identity:** Work as info@retmediaagency.com. Facebook Graph via Composio.
+
+## Reporting
+
+Follow [`daily-update-language.md`](daily-update-language.md). Tag: `[Lucas FB]`.
+
+- Commit subject examples: `[Lucas FB] Nothing new to post`, `[Lucas FB] Posted: <Short Video Title>`, `[Lucas FB] Blocked: need video in Google Drive`.
+- Email subject matches the commit subject. Body: 2 to 4 short plain-English lines. No jargon, no em dashes, no raw YouTube ids in the subject.
+- If nothing posted and state did not change, skip a state-only commit. Still append the Notion one-liner.
 
 ## Goal
 

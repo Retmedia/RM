@@ -3,11 +3,19 @@
 **Status:** Signed in on this agent as Ret Media (`info@retmediaagency.com`). Posted `California's Ocean is Steaming Hot in December!` on 2026-12-19 as a video episode, exact YouTube title, same YouTube thumbnail, length 18:31. That live episode keeps the old title unless Garrett asks to change it. Posted `A Shovel Made This Wave (12.10.26)` on 2026-12-20 as a 17:11 video episode with the YouTube thumbnail. Posted `High Tide VS Low Tide: Where Did The Sand Go in Laguna Beach? (12.6.26)` on 2026-12-23 as episode `3dEyvmPpYfUdBz3CI6IKto`, video, length 32:20, same YouTube thumbnail. Posted `70mph Winds make Perfect Waves for Surfing in Laguna Beach (12.3.26)` on 2026-12-23 as episode `7CjIT6GtkfgStIPubupYKs`, video, length 23:19, same YouTube thumbnail, from the Drive file in `skid-kids-spotify-2026-12-23` (`1RS5yTVOJJ_usoTedHIoahV7nsWtM6iCf`). Next backlog post is `California Experiences 70mph Winds and 9inches of Rain` (`LUxPZK-K1bA`), Spotify title `California Experiences 70mph Winds and 9inches of Rain (12.2.26)`, Drive file `1tvs-mlG2cznzqUC2AJiECISrWgluO0Ob` in that same folder. New public long-form `Waves + King Tides cause Bluff Collapse in Laguna Beach` (`ISTtz9jkyII`, 2026-12-23 PT, about 17:39) is not on Spotify yet because the cloud machine could not download a landscape file. Post it before the next backlog video once that file is available. The earlier Spotify episode `Homes taking it on the cliffs` was a private short clip and is not part of this backlog. Cloud only as of 2026-12-23. Do not open or control Garrett's Mac screen.  
 **Desk:** CMO only.  
 **Schedule:** Daily 9:00 AM America/Los_Angeles on timer `cmo-blair-spotify-daily`. This job does not post to Blair Facebook. New public long-form uploads post to Spotify on that check. The backlog posts the next older public long-form on that same daily run, one backlog video per day.  
-**Failure:** Email Garrett at info@.  
+**Failure:** Email Garrett at info@ using the glance format in [`daily-update-language.md`](daily-update-language.md).  
 **Identity:** Spotify account Ret Media, `info@retmediaagency.com`, already a member of Skid Kids. Do not use the Yeah You Podcast account. Dashboard: https://creators.spotify.com/pod/show/2OUH82gcqH6EHOjnHpvPlU/episodes  
 **Show:** Skid Kids, id `2OUH82gcqH6EHOjnHpvPlU`  
 **Hard rule:** Each new Spotify episode uses the **same YouTube thumbnail**. Do not invent a thumbnail. The Spotify title starts from the YouTube title, drops time words that make an older video sound like it is from today, and ends with the date the video was posted on YouTube. See Title rule below.  
 **Hard rule:** Do not upload, publish, edit, or delete anything on Blair's YouTube channel. This job only reads public YouTube and posts to Spotify.
+
+## Reporting
+
+Follow [`daily-update-language.md`](daily-update-language.md). Tag: `[Blair Spotify]`.
+
+- Commit subject examples: `[Blair Spotify] Nothing new to post`, `[Blair Spotify] Posted: <Short Episode Title>`, `[Blair Spotify] Blocked: need video in Google Drive`.
+- Email subject matches the commit subject. Body: 2 to 4 short plain-English lines (What / Why if blocked / Next step if needed). No jargon, no raw stack traces, no em dashes, no raw YouTube ids in the subject.
+- If nothing posted and state did not change, skip a state-only commit. Still append the Notion one-liner.
 
 ## Goal
 
