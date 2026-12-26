@@ -1,0 +1,56 @@
+{
+  "lane": "blair-creek-break",
+  "timer": "cmo-blair-creek-break-2d",
+  "schedule": "every 2 days at 10:00 AM America/Los_Angeles (0 18 */2 * * UTC)",
+  "destination": {
+    "facebook_page_id": "128821937198419",
+    "facebook_page_name": "Blair Conklin",
+    "channel": "Meta Graph only"
+  },
+  "source": {
+    "drive_folder_name": "RM-Monthly-Queue/Blair/Creek-Break",
+    "drive_folder_id": "1P5WR5jP8Q6fJDjkJWUyAdRlxJ9yE1oHK",
+    "manifest_name": "manifest.json",
+    "manifest_drive_file_id": "1YJ7OfjUOWVLmbRaFusRUlkOpDLnkMDtY",
+    "queue_size": 15,
+    "order": "index ascending 1..15"
+  },
+  "rules": {
+    "one_video_per_fire": true,
+    "facebook_title": "exact manifest title for Graph title and description",
+    "no_hashtags": true,
+    "no_view_counts": true,
+    "no_em_dashes": true,
+    "cloud_only": true,
+    "no_mac_screen": true,
+    "no_metricool": true,
+    "no_tiktok": true,
+    "no_youtube": true,
+    "separate_from_blair_yt_to_fb_daily": true,
+    "verify_size_and_sha256_before_upload": true,
+    "delete_drive_parts_only_after_live_confirm": true
+  },
+  "index_1_leftover_parts_to_delete_after_publish": [
+    {
+      "name": "01_February Creek Trench on a Bluebird Day.mp4.part_aa",
+      "drive_file_id": "1ptD8__CLcgvUGDOYEYwVa5RiHXADQGc_"
+    },
+    {
+      "name": "01_February Creek Trench on a Bluebird Day.mp4.part_ab",
+      "drive_file_id": "1DUeLXl9-5yXh3W6-BBfgHdZK2bA-iYMY"
+    },
+    {
+      "name": "01_February Creek Trench on a Bluebird Day.mp4.part_ac",
+      "drive_file_id": "1xlmefXyhCmZ8TiedJaQtieY9aF798IFq"
+    }
+  ],
+  "posted": [],
+  "next_index": 1,
+  "next_title": "February Creek Trench on a Bluebird Day",
+  "setup": {
+    "at_utc": "2026-12-26T20:05:00Z",
+    "note": "Recipe, state, and timer registered. No publish on setup run. First post fires on next 10:00 AM PT slot."
+  },
+  "last_run": null,
+  "updated_at": "2026-12-26T20:05:00Z"
+}

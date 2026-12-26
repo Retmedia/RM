@@ -67,7 +67,7 @@ Do these checks in order. If any check says the video is already present, **skip
 
 ## Non-goals
 
-- Do not turn on Blair Snapchat, Dylan YT long, Xander, or Trybe (cancelled). Blair TikTok, Shorts, Stories, and Creek Break stay cancelled.
+- Do not turn on Blair Snapchat, Dylan YT long, Xander, or Trybe (cancelled). Blair TikTok, Shorts, and Stories stay cancelled. Creek Break runs on its own recipe [`blair-creek-break-graph-wave.md`](blair-creek-break-graph-wave.md) / timer `cmo-blair-creek-break-2d`. Do not fold Creek Break into this daily.
 - Do not delete live Facebook videos (including any remaining Dec 23 duplicate) unless Garrett explicitly asks.
 - Do not store passwords, tokens, or cookies in this repo.
 - Spotify runs on [`blair-spotify-video-daily.md`](blair-spotify-video-daily.md) and its own timer. Do not upload or change anything on Blair's YouTube channel.
