@@ -20,17 +20,23 @@
     "cloud_only": true,
     "no_mac_screen": true
   },
-  "run_date": "2026-12-25",
-  "run_note": "Daily timer 6:00 AM PT. Posted one clip. Newest TikTok 7722954400284544308 Caldo de 2026 is already on Facebook as reels 2339081579831979 and 950602594750397. Do not post it again.",
+  "run_date": "2026-12-26",
+  "run_note": "Daily timer 6:00 AM PT. Posted one clip. TikTok 7701110402481917236 Back to my Portuguese backyard was missing from live reels, page videos, and the full scheduled queue. Duration-near reels, including 2344459336321447 at 14.256s and 1726762895734792 at 14.266s, are different scenes. Do not post 7701110402481917236 again.",
   "posted_this_run": {
-    "tiktok_id": "7699490863906360577",
-    "caption": "Só quem anda sabe! O que mais temos no nosso esporte?",
-    "seconds": 64.576,
-    "facebook_video_id": "2326428795419011",
-    "facebook_url": "https://www.facebook.com/reel/2326428795419011/",
+    "tiktok_id": "7701110402481917236",
+    "caption": "Back to my Portuguese backyard",
+    "seconds": 14.28,
+    "facebook_video_id": "1901188040881596",
+    "facebook_url": "https://www.facebook.com/reel/1901188040881596/",
     "status": "ready and published"
   },
   "already_on_facebook_checked_this_run": [
+    {
+      "tiktok_id": "7699490863906360577",
+      "facebook_video_id": "2326428795419011",
+      "seconds": 64.576,
+      "note": "Posted on 2026-12-25. Do not post again."
+    },
     {
       "tiktok_id": "7722954400284544308",
       "facebook_video_id": "2339081579831979",
@@ -39,33 +45,33 @@
       "note": "Same video already live twice since 2026-09-09. Facebook caption is It all worked out guys, ready for the next one!"
     },
     {
-      "tiktok_id": "7699182741727776021",
-      "facebook_video_id": "1423022719277778",
-      "seconds": 11.609,
-      "note": "Caption match: My favorite way to start the day"
+      "facebook_video_id": "1526177482601155",
+      "seconds": 12.516,
+      "note": "Sunset session in my Portuguese backyard is a different clip from TikTok 7701110402481917236."
     },
     {
-      "tiktok_id": "7699921181456993537",
-      "facebook_video_id": "28703975155962641",
-      "seconds": 143.2,
-      "note": "Same Peniche finals clip. Facebook caption: Duelo de Titans brasileiros"
+      "facebook_video_id": "2344459336321447",
+      "seconds": 14.256,
+      "note": "I found a little diamond in Brazil. Same duration as the backyard TikTok, different scene."
     },
     {
-      "tiktok_id": "7701467429259463942",
-      "facebook_video_id": "28948070221524579",
-      "seconds": 32.716
-    },
-    {
-      "tiktok_id": "7701693643085598004",
-      "facebook_video_id": "2157562491541465",
-      "seconds": 22.615
+      "facebook_video_id": "1726762895734792",
+      "seconds": 14.266,
+      "note": "Can't get waves with any other board. Different scene from the backyard TikTok."
     }
   ],
+  "dedupe_this_run": {
+    "reels_checked": 750,
+    "reels_oldest_created": "2026-10-19",
+    "scheduled_posts_checked": 272,
+    "page_videos_checked": 1300,
+    "caption_hits_for_posted_clip": 0
+  },
   "next_candidate_needs_same_video_check": {
-    "tiktok_id": "7701110402481917236",
-    "caption": "Back to my Portuguese backyard",
-    "seconds": 14.257,
-    "note": "Not the same scene as duration-near reels 2344459336321447 or 2029022037756416, and not caption-matched to Sunset session in my Portuguese backyard (reel 1526177482601155, 12.516s). Do not post until a fresh same-video check against live reels, page videos, and the full scheduled queue."
+    "tiktok_id": "7702233569346850049",
+    "caption": "Front flip training for big waves 😂",
+    "seconds": 15,
+    "note": "Next newer TikTok after 7701110402481917236. 7701467429259463942 and 7701693643085598004 were already on Facebook. Do not post until a fresh same-video check against live reels, page videos, and the full scheduled queue. Newest TikTok 7723342852222209281 Christmas this year was different has no caption match yet and stays behind older unchecked clips."
   },
   "youtube_long_check": {
     "newest_long_id": "frY3V5fpUSw",
