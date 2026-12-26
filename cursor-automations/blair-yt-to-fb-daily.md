@@ -4,9 +4,17 @@
 **Desk:** CMO only. Do not touch CFO / CEO / other desks.  
 **Standing go:** Garrett 2026-11-01.  
 **Schedule:** Daily 9:00 AM America/Los_Angeles.  
-**Failure:** Email Garrett at info@.  
+**Failure:** Email Garrett at info@ using the glance format in [`daily-update-language.md`](daily-update-language.md).  
 **Identity:** Work as info@retmediaagency.com. Facebook Graph via Composio. Drive via Composio as info@.  
 **State:** [`state/blair-yt-fb-queue.json`](state/blair-yt-fb-queue.json) — source of truth for already-posted YouTube ids.
+
+## Reporting
+
+Follow [`daily-update-language.md`](daily-update-language.md). Tag: `[Blair FB]`.
+
+- Commit subject examples: `[Blair FB] Nothing new to post`, `[Blair FB] Posted: <Short Video Title>`, `[Blair FB] Blocked: need video in Google Drive`.
+- Email subject matches the commit subject. Body: 2 to 4 short plain-English lines (What / Why if blocked / Next step if needed). No jargon, no raw stack traces, no em dashes, no raw YouTube ids in the subject.
+- If nothing posted and state did not change, skip a state-only commit. Still append the Notion one-liner.
 
 ## Goal
 

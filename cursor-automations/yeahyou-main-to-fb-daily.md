@@ -3,8 +3,16 @@
 **Status:** Live recipe as of 2026-12-23. Cloud only. Do not open or control Garrett's Mac screen.  
 **Desk:** CMO only.  
 **Schedule:** Daily on timer `cmo-yeahyou-daily` (folded with the Clips midform Spotify + Facebook check).  
-**Failure:** Email Garrett at info@.  
+**Failure:** Email Garrett at info@ using the glance format in [`daily-update-language.md`](daily-update-language.md).  
 **Identity:** Work as info@retmediaagency.com. Facebook Graph via Composio.
+
+## Reporting
+
+Follow [`daily-update-language.md`](daily-update-language.md). Tag: `[Yeah You]`.
+
+- Commit subject examples: `[Yeah You] Nothing new to post`, `[Yeah You] Posted: <Short Video Title>`, `[Yeah You] Blocked: need video in Google Drive`.
+- Email subject matches the commit subject. Body: 2 to 4 short plain-English lines (What / Why if blocked / Next step if needed). No jargon, no raw stack traces, no em dashes, no raw YouTube ids in the subject.
+- If nothing posted and state did not change, skip a state-only commit. Still append the Notion one-liner.
 
 ## Goal
 

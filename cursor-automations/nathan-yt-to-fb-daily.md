@@ -3,8 +3,16 @@
 **Status:** Live recipe as of 2026-12-23. Cloud only. Do not open or control Garrett's Mac screen.  
 **Desk:** CMO only. Garrett opened this lane on 2026-12-23.  
 **Schedule:** Daily on timer `cmo-nathan-yt-to-fb-daily`.  
-**Failure:** Email Garrett at info@.  
+**Failure:** Email Garrett at info@ using the glance format in [`daily-update-language.md`](daily-update-language.md).  
 **Identity:** Work as info@retmediaagency.com. Facebook Graph via Composio.
+
+## Reporting
+
+Follow [`daily-update-language.md`](daily-update-language.md). Tag: `[Nathan FB]`.
+
+- Commit subject examples: `[Nathan FB] Nothing new to post`, `[Nathan FB] Posted: <Short Video Title>`, `[Nathan FB] Blocked: need video in Google Drive`.
+- Email subject matches the commit subject. Body: 2 to 4 short plain-English lines (What / Why if blocked / Next step if needed). No jargon, no raw stack traces, no em dashes, no raw YouTube ids in the subject.
+- If nothing posted and state did not change, skip a state-only commit. Still append the Notion one-liner.
 
 ## Goal
 
@@ -81,6 +89,13 @@ Set Graph `title` and `description` both to the exact YouTube title. No hashtags
 - Scheduled reel `1231289372895362` for `pOi--4-Rpz0` published at 2026-12-25 11:00 AM PT. Do not post it again.
 - Reel `1866198305078921` for `1Ig5NlLoxYo` is still `video_status` error, publishing not started, and is not on the live Page list. The public reel page has no title. Do not upload a second copy while that Graph id exists.
 - Live title and duration check found several older backlog titles already on the Page, including `gH-xW50rhCE` as reel `1180710657729043`. Next missing backlog is `Pbhvs17DChE`.
+- Drive `RM-Monthly-Queue/Nathan` is empty. Cloud download failed, so nothing was posted. Backlog was not attempted. Emailed Garrett at info@.
+
+## Run note (2026-12-26, 11:00 AM PT)
+
+- No new `/videos` long. Newest remains `1Ig5NlLoxYo`.
+- Reel `1866198305078921` is still `video_status` error and is not on the live Page. Do not upload a second copy while that Graph id exists.
+- Waimea historic reel `1231289372895362` is live. `gH-xW50rhCE` remains on the Page as reel `1180710657729043`.
 - Drive `RM-Monthly-Queue/Nathan` is empty. Cloud download failed, so nothing was posted. Backlog was not attempted. Emailed Garrett at info@.
 
 ## Non-goals
