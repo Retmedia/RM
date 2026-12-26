@@ -631,14 +631,14 @@
   "signed_in_as": "Ret Media info@retmediaagency.com",
   "direction": "newest to oldest, starting at Emopy6D_z2A",
   "last_youtube_check": "oXW29iKz83k",
-  "last_youtube_check_note": "2026-12-25 9:00 AM PT daily: new public long oXW29iKz83k King Tides and LARGE Waves Slam Northern California (26:03) is not on Skid Kids Spotify. Backlog a4uvOhw7oU4 is also not on the show. Drive has no MP4 for either. Cloud download failed, so nothing was posted. Next backlog stays a4uvOhw7oU4. YdW82RbOyas public episode page now returns 200. Never re-post ISTtz, YdW, or LUxPZK.",
+  "last_youtube_check_note": "2026-12-26 9:00 AM PT daily: no newer public long than oXW29iKz83k. oXW29iKz83k and backlog a4uvOhw7oU4 are still not on Skid Kids Spotify. Drive Blair monthly folder is empty. Staging folder has a4uv thumb and description only, no MP4. Cloud yt-dlp hit the bot check. TikHub listed 1280x720 and 1920x1080 streams, but downloads from this VM returned HTTP 403 because the URLs are IP locked. Progressive itag 18 is 640x360 and was rejected. Posted nothing. Next backlog stays a4uvOhw7oU4. Pending new long stays oXW29iKz83k. Did not post to Blair Facebook. Emailed info@.",
   "pending_new_long": {
     "youtube_ids": ["oXW29iKz83k"],
     "title": "King Tides and LARGE Waves Slam Northern California",
     "seconds": 1563,
     "youtube_published_pt": "2026-12-25",
     "spotify_title": "King Tides and LARGE Waves Slam Northern California (12.25.26)",
-    "note": "Missing from Spotify as of 2026-12-25 9:00 AM PT. Not posted because the cloud download failed. Post before the next backlog once a landscape file at least 1280x720 is available."
+    "note": "Missing from Spotify as of 2026-12-26 9:00 AM PT. Not posted because the cloud download failed. Post before the next backlog once a landscape file at least 1280x720 is available. Facebook already has this video as reel 4637246806590785; do not post it to Facebook from this job."
   },
   "next_backlog": {
     "youtube_id": "a4uvOhw7oU4",
