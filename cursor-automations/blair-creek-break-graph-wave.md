@@ -2,8 +2,8 @@
 
 **Status:** Live 2026-12-26. Garrett voice-call approval. Drive-manifest monthly queue. Cloud only. Do not open or control Garrett's Mac screen.  
 **Desk:** CMO only. Do not touch CFO / CEO / other desks.  
-**Timer:** `cmo-blair-creek-break-2d`  
-**Schedule:** Every 2 days at 10:00 AM America/Los_Angeles (`0 18 */2 * *` UTC). One video per fire. Do not publish off-timer.  
+**Timer:** `cmo-blair-creek-break-2d` (live; subscription id assigned 2026-12-26).  
+**Schedule:** Every 2 days at 10:00 AM America/Los_Angeles (`0 18 */2 * *` UTC). One video per fire. Do not publish off-timer. First post is the next scheduled 10:00 AM PT slot after setup (no publish during setup).  
 **Failure:** Email Garrett at info@ using the glance format in [`daily-update-language.md`](daily-update-language.md).  
 **Identity:** Work as info@retmediaagency.com. Facebook Graph via Composio. Drive via Composio as info@.  
 **State:** [`state/blair-creek-break.json`](state/blair-creek-break.json)

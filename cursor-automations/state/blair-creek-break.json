@@ -48,8 +48,9 @@
   "next_index": 1,
   "next_title": "February Creek Trench on a Bluebird Day",
   "setup": {
-    "at_utc": "2026-12-26T20:05:00Z",
-    "note": "Recipe, state, and timer registered. No publish on setup run. First post fires on next 10:00 AM PT slot."
+    "at_utc": "2026-12-26T20:10:00Z",
+    "timer_subscription_id": "sub_25342ce7-dff3-4995-bfdb-67956cba7e33",
+    "note": "Recipe, state, and live timer cmo-blair-creek-break-2d registered. To free the 5th timer slot, Skid Kids Spotify was folded into cmo-blair-yt-to-fb-daily. No publish on setup run. First post fires on next 10:00 AM PT slot matching */2 day-of-month."
   },
   "last_run": null,
   "updated_at": "2026-12-26T20:05:00Z"
