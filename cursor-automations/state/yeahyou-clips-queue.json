@@ -78,29 +78,93 @@
     }
   ],
   "missing_facebook": [],
-  "missing_spotify": [
+  "missing_spotify": [],
+  "posted_spotify": [
+    {
+      "youtube_id": "znIPUQLgWr4",
+      "title": "The #1 Rule for Raising Kids in a Phone-Obsessed World",
+      "spotify_episode_id": "2jJET2b9PmstvXpwHHd5Wp"
+    },
+    {
+      "youtube_id": "1ouYl8tVx2c",
+      "title": "What 54-Year-Old Shane Dorian Eats (And Why You're OVEREATING)",
+      "spotify_episode_id": "1NCwMEhnHhcEeltBIGHLnA"
+    },
+    {
+      "youtube_id": "4aQKLsFTIOc",
+      "title": "He Roasted Marshmallows Over Lava and Got Kicked Out of Hawaii",
+      "spotify_episode_id": "6I2VqWwLzr167oWs7W7ntO"
+    },
+    {
+      "youtube_id": "5GdaeH-MjM0",
+      "title": "Even Kelly Slater Will DECLINE! Shane Dorian on Surfing Past 50",
+      "spotify_episode_id": "3fex4Ejmnj8s9nMQl8XMHz"
+    },
+    {
+      "youtube_id": "_0xMs7eM0hc",
+      "title": "Why Ex-Pro Surfers Go to a DARK Place (Shane Dorian)",
+      "spotify_episode_id": "0yBGaQ4J9p18SeILjinoRT"
+    },
+    {
+      "youtube_id": "mV7MOAH_XB8",
+      "title": "Why So Many Men Are Escaping Reality (GTA 6)",
+      "spotify_episode_id": "0EKXbXrTMcq6fGGKhpcNLw"
+    },
+    {
+      "youtube_id": "IG4AwoTN-3c",
+      "title": "The Sand Is GONE So Waves Hit Houses Now! Kelvin Waves Taking Over California",
+      "spotify_episode_id": "0LULIr0CzOY35ht8tSxhVu"
+    },
+    {
+      "youtube_id": "R9eFSCbp0qo",
+      "title": "How Much YouTube Paid Him for Getting HOSPITALIZED",
+      "spotify_episode_id": "3HUUa8jVgwWgeRH3rNPixw"
+    },
+    {
+      "youtube_id": "7hE-NEnvhiY",
+      "title": "Austin Keen SKIMBOARDED Kelly Slater's Wave Pool After They Said NO",
+      "spotify_episode_id": "7go4Bf0fCQfOAkhqhqAkQt"
+    },
+    {
+      "youtube_id": "GYqjTE5gJrI",
+      "title": "Why TOP Athletes Are QUITTING Competitions for YouTube (John John Florence)",
+      "spotify_episode_id": "5ZEwY0yzNNxWZ3EnR2PV5u"
+    },
     {
       "youtube_id": "kyrqnhKVR_k",
       "title": "Waves VS Million Dollar Homes in California!",
-      "seconds": 545
+      "spotify_title": "Beaches Erased: Waves Crashing Directly Into Million Dollar Homes in California",
+      "spotify_episode_id": "2lFSz3c15sUZeXSTdjTcmt",
+      "public_url": "https://open.spotify.com/episode/2lFSz3c15sUZeXSTdjTcmt",
+      "seconds": 544,
+      "match_note": "Already on Yeah You Podcast under a rewritten title. Public duration 544s matches the YouTube file within 5s. Description is the same Blair coastal clip. Do not post again."
     },
     {
       "youtube_id": "da2MStG-pnU",
       "title": "California's Beaches are GONE! Rising Sea Levels Get WORSE",
-      "seconds": 763
+      "spotify_title": "EL NI\u00d1O + KELVIN WAVES: Nature is Warning Us!",
+      "spotify_episode_id": "3NO59dWxMw2JmMs7T1zR9z",
+      "public_url": "https://open.spotify.com/episode/3NO59dWxMw2JmMs7T1zR9z",
+      "seconds": 762,
+      "match_note": "Already on Yeah You Podcast under a rewritten title. Public duration 762s matches the YouTube file within 5s. Description is the same Blair sea-level clip. Do not post again."
     }
   ],
-  "next_backlog": {
-    "youtube_id": "kyrqnhKVR_k",
-    "title": "Waves VS Million Dollar Homes in California!",
-    "needs": ["spotify"],
-    "note": "Facebook catch-up for GYqj done 2026-12-23. Spotify still blocked on cloud Google auth for Creators."
-  },
+  "next_backlog": null,
   "drive_staging": {
     "folder_name": "yeahyou-catchup-2026-12-23",
     "folder_id": "1VA2rCvAHrFo-ZXV4TDcSn1MoePYoBok7",
     "parent_transfer": "1ouGmRu46s0VUMZLTSa5Ikp_zcNJSxS_w"
   },
-  "download_status": "Drive-staged catch-up works on cloud via Composio GOOGLEDRIVE_DOWNLOAD_FILE → Graph file_url. Spotify Creators cloud login blocked 2026-12-23 (Google password / iPhone recovery QR for info@).",
-  "updated_at": "2026-12-23T11:22:00Z"
+  "download_status": "2026-12-25: local 1920x1080 masters still present, but not uploaded. Both clips are already on the public Yeah You show under rewritten titles.",
+  "last_daily_check": {
+    "at_utc": "2026-12-25T18:10:00Z",
+    "timer": "cmo-yeahyou-daily",
+    "clips_on_videos_tab": 12,
+    "facebook": "all 12 midforms already on Page 790379454169159 by exact title and duration within 5s; posted nothing",
+    "spotify_public_show_episodes": 18,
+    "spotify_missing": [],
+    "spotify_result": "posted_nothing",
+    "note": "kyrqnhKVR_k is already live as 2lFSz3c15sUZeXSTdjTcmt (544s). da2MStG-pnU is already live as 3NO59dWxMw2JmMs7T1zR9z (762s). Titles were rewritten. Did not post duplicates. Creators session is still Skid Kids only, which did not matter because both clips are already on the show."
+  },
+  "updated_at": "2026-12-25T18:10:00Z"
 }

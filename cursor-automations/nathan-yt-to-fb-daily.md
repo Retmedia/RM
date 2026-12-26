@@ -61,6 +61,28 @@ Set Graph `title` and `description` both to the exact YouTube title. No hashtags
   19. `O5I-CFDFRBU` PUERTO ESCONDIDO BIGGEST SWELL IN 10 YEARS!
 - Cloud yt-dlp bot check blocked sample `tY3BFsGJ-5w`. Catch-up needs a working cloud stream download or a private Drive stage. Do not use Garrett's Mac screen.
 
+## Run note (2026-12-24, 11:00 AM PT)
+
+- Newest `/videos` long is `1Ig5NlLoxYo` **PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!** (1255s). It is not on Page `325282754559050` in the latest 100 videos.
+- Cloud yt-dlp is still bot-blocked. TikHub listed a 1920x1080 stream, but the playback URL returned 403 here and did not download. Drive `RM-Monthly-Queue/Nathan` is empty.
+- Posted nothing. Backlog `pOi--4-Rpz0` was not attempted. Emailed Garrett at info@.
+
+
+## Run note (2026-12-25, Garrett GO — Drive batch)
+
+- Preflight: neither title on live Page videos/scheduled. State still listed both as missing.
+- Published live `1Ig5NlLoxYo` → Facebook reel `1866198305078921` ([link](https://www.facebook.com/reel/1866198305078921/)). Title+description exact. Thumbnail set from Drive. Length 1254.179s.
+- Scheduled `pOi--4-Rpz0` → Facebook reel `1231289372895362` for **2026-12-25 11:00 AM PT** (`2026-12-25T19:00:00Z`). Length 741.993s. Status ready/scheduled.
+- Drive masters + `manifest.json` permanently deleted from `RM-Monthly-Queue/Nathan` after Graph confirmation. Next backlog `gH-xW50rhCE`.
+
+## Run note (2026-12-25, 11:00 AM PT)
+
+- No new `/videos` long. Newest remains `1Ig5NlLoxYo`.
+- Scheduled reel `1231289372895362` for `pOi--4-Rpz0` published at 2026-12-25 11:00 AM PT. Do not post it again.
+- Reel `1866198305078921` for `1Ig5NlLoxYo` is still `video_status` error, publishing not started, and is not on the live Page list. The public reel page has no title. Do not upload a second copy while that Graph id exists.
+- Live title and duration check found several older backlog titles already on the Page, including `gH-xW50rhCE` as reel `1180710657729043`. Next missing backlog is `Pbhvs17DChE`.
+- Drive `RM-Monthly-Queue/Nathan` is empty. Cloud download failed, so nothing was posted. Backlog was not attempted. Emailed Garrett at info@.
+
 ## Non-goals
 
 - Do not invent Nathan TikTok → Facebook posts here.

@@ -24,12 +24,30 @@
   "sample_window": "newest 25 /videos longs >= 3 minutes vs first 100 Facebook Page videos",
   "already_on_facebook_sample": [
     {
+      "youtube_id": "pOi--4-Rpz0",
+      "title": "WAIMEA BAY HISTORIC DAY THE INSANE CLEAN UP SETS, RIDES AND WIPEOUTS",
+      "facebook_video_id": "1231289372895362",
+      "facebook_url": "https://www.facebook.com/reel/1231289372895362/",
+      "seconds": 742,
+      "status": "published",
+      "published_at": "2026-12-25T19:00:01Z"
+    },
+    {
+      "youtube_id": "1Ig5NlLoxYo",
+      "title": "PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!",
+      "facebook_video_id": "1866198305078921",
+      "facebook_url": "https://www.facebook.com/reel/1866198305078921/",
+      "seconds": 1254,
+      "posted_at": "2026-12-25T04:47:15Z",
+      "status": "published"
+    },
+    {
       "youtube_id": "tY3BFsGJ-5w",
       "title": "PIPELINE BIGGEST SET OF THE DAY AND THIS HAPPENS!"
     },
     {
       "youtube_id": "JLE1LUudEmg",
-      "title": "“LANCES RIGHT” MAXES OUT LEAVING THE LINE UP EMPTY!"
+      "title": "\u201cLANCES RIGHT\u201d MAXES OUT LEAVING THE LINE UP EMPTY!"
     },
     {
       "youtube_id": "HU0nR9o6gSA",
@@ -37,7 +55,7 @@
     },
     {
       "youtube_id": "Whq85Cwq9as",
-      "title": "WE MADE IT TO THE MENTAWAI’S"
+      "title": "WE MADE IT TO THE MENTAWAI\u2019S"
     },
     {
       "youtube_id": "o4JDVtmNNz8",
@@ -45,39 +63,69 @@
     },
     {
       "youtube_id": "nP4rHNVuknk",
-      "title": "WE TRIED TO SURF ASIA’S CRAZIEST REEF WAVES!"
-    }
-  ],
-  "missing_facebook_newest_first": [
-    {
-      "youtube_id": "pOi--4-Rpz0",
-      "title": "WAIMEA BAY HISTORIC DAY THE INSANE CLEAN UP SETS, RIDES AND WIPEOUTS",
-      "seconds": 742
+      "title": "WE TRIED TO SURF ASIA\u2019S CRAZIEST REEF WAVES!"
     },
     {
       "youtube_id": "gH-xW50rhCE",
       "title": "WAIMEA BAY BIGGEST SWELL IN 10 YEARS!",
-      "seconds": 2164
+      "facebook_video_id": "1180710657729043",
+      "seconds": 2163.1
     },
     {
       "youtube_id": "kDvDGvcxla4",
       "title": "WORST PIPELINE PADDLE OUT ON THE BEST DAY OF THE SEASON SO FAR!",
-      "seconds": 1315
+      "facebook_video_id": "1586641913223446",
+      "seconds": 1314.69
     },
     {
       "youtube_id": "sOn_y8IDZqE",
-      "title": "PIPELINE OPENING DAY I PADDLE OUT ON MY 7’2!",
-      "seconds": 938
-    },
-    {
-      "youtube_id": "Pbhvs17DChE",
-      "title": "THE STORM CLEARED AND THE WAVES ARRIVED!",
-      "seconds": 804
+      "title": "PIPELINE OPENING DAY I PADDLE OUT ON MY 7\u20192!",
+      "facebook_video_id": "1464821928533715",
+      "seconds": 937.9
     },
     {
       "youtube_id": "Ci4EDzp3nM0",
       "title": "SURFING IN HOSSEGOR, FRANCE!",
-      "seconds": 800
+      "facebook_video_id": "29509683985352221",
+      "seconds": 799.44
+    },
+    {
+      "youtube_id": "epcjuOkFev8",
+      "title": "THE \u201cSURGEONS TABLE\u201d LANCES RIGHT SCARIEST SECTION OF REEF!",
+      "facebook_video_id": "1594913689111414",
+      "seconds": 1149.457
+    },
+    {
+      "youtube_id": "DHPnNSTX31w",
+      "title": "\u201cLANCES RIGHT\u201d CROWD GETS DESTROYED BY HUGE WAVE (HTs)",
+      "facebook_video_id": "2088311521874521",
+      "seconds": 1816.751,
+      "note": "A second same-length Page video 1112332154460403 has an empty title. Left in place. Do not post a third."
+    },
+    {
+      "youtube_id": "yuqmJyXl7kU",
+      "title": "NATHAN FLORENCE 5 MINUTE WORKOUT FOR STRENGTH, POWER, SPEED SURFING TRAINING.",
+      "facebook_video_id": "1862303868340485",
+      "seconds": 1331.942
+    },
+    {
+      "youtube_id": "f7ev1Rp1-Tk",
+      "title": "HOW I TRAIN FOR WIPEOUTS LIKE THIS\u2026INJURY UPDATE\u2026..",
+      "facebook_video_id": "1182463357578259",
+      "seconds": 1383.142
+    },
+    {
+      "youtube_id": "O5I-CFDFRBU",
+      "title": "PUERTO ESCONDIDO BIGGEST SWELL IN 10 YEARS!",
+      "facebook_video_id": "1477994707098112",
+      "seconds": 2027.751
+    }
+  ],
+  "missing_facebook_newest_first": [
+    {
+      "youtube_id": "Pbhvs17DChE",
+      "title": "THE STORM CLEARED AND THE WAVES ARRIVED!",
+      "seconds": 804
     },
     {
       "youtube_id": "h0D9lXpFAuI",
@@ -100,16 +148,6 @@
       "seconds": 1467
     },
     {
-      "youtube_id": "epcjuOkFev8",
-      "title": "THE “SURGEONS TABLE” LANCES RIGHT SCARIEST SECTION OF REEF!",
-      "seconds": 1150
-    },
-    {
-      "youtube_id": "DHPnNSTX31w",
-      "title": "“LANCES RIGHT” CROWD GETS DESTROYED BY HUGE WAVE (HTs)",
-      "seconds": 1817
-    },
-    {
       "youtube_id": "y-fjrICTRXQ",
       "title": "SOLO SURFING A NEW WAVE ON A REMOTE ISLAND!",
       "seconds": 1450
@@ -120,36 +158,83 @@
       "seconds": 1363
     },
     {
-      "youtube_id": "yuqmJyXl7kU",
-      "title": "NATHAN FLORENCE 5 MINUTE WORKOUT FOR STRENGTH, POWER, SPEED SURFING TRAINING.",
-      "seconds": 1332
-    },
-    {
       "youtube_id": "MxVtrLWmJdI",
       "title": "4 HOURS OF INCREDIBLE HUGE TEAHUPO'O WAVES, RELAXING CAFE, SURFSHOP SLOW MOTION SURFING.",
       "seconds": 16237
     },
     {
-      "youtube_id": "f7ev1Rp1-Tk",
-      "title": "HOW I TRAIN FOR WIPEOUTS LIKE THIS…INJURY UPDATE…..",
-      "seconds": 1384
-    },
-    {
       "youtube_id": "YNbtk0OTngo",
       "title": "TAKING ON KELLYS WAVE POOL WITH KAI LENNY AND REDBULL SOAP BOX!",
       "seconds": 791
-    },
-    {
-      "youtube_id": "O5I-CFDFRBU",
-      "title": "PUERTO ESCONDIDO BIGGEST SWELL IN 10 YEARS!",
-      "seconds": 2028
     }
   ],
-  "missing_count_sample": 19,
+  "missing_count_sample": 9,
   "next_backlog": {
-    "youtube_id": "pOi--4-Rpz0",
-    "title": "WAIMEA BAY HISTORIC DAY THE INSANE CLEAN UP SETS, RIDES AND WIPEOUTS"
+    "youtube_id": "Pbhvs17DChE",
+    "title": "THE STORM CLEARED AND THE WAVES ARRIVED!",
+    "note": "Do not post this until 1Ig5NlLoxYo is either live on the Page or the failed reel 1866198305078921 is resolved. Nearby 799s Hossegor reel is a different video."
   },
-  "download_status": "cloud yt-dlp bot-blocked on 2026-12-23 for sample tY3BFsGJ-5w; Drive staging needed for catch-up until cloud download works",
-  "updated_at": "2026-12-23T10:45:00Z"
+  "download_status": "2026-12-25 11:00 AM PT: Drive Nathan folder empty. yt-dlp bot wall. TikHub stream list failed. Just One listed 1920x1080 and 1280x720 H.264, but downloads returned HTTP 403. No landscape file downloaded. Posted nothing.",
+  "last_run": {
+    "at": "2026-12-25T19:05:00Z",
+    "action": "daily_check",
+    "posted": [],
+    "result": "posted_nothing",
+    "newest_long": "1Ig5NlLoxYo",
+    "pOi_published": "1231289372895362",
+    "notes": "No new /videos long. pOi scheduled reel published on time. 1Ig5 reel is in error and not public. Backlog gH and several older titles are already on the Page. Download failed, so backlog was not attempted."
+  },
+  "updated_at": "2026-12-25T19:05:00Z",
+  "posted": [
+    {
+      "youtube_id": "pOi--4-Rpz0",
+      "title": "WAIMEA BAY HISTORIC DAY THE INSANE CLEAN UP SETS, RIDES AND WIPEOUTS",
+      "facebook_video_id": "1231289372895362",
+      "facebook_url": "https://www.facebook.com/reel/1231289372895362/",
+      "mode": "published",
+      "scheduled_publish_time": "2026-12-25T19:00:00Z",
+      "at": "2026-12-25T04:48:04Z",
+      "drive_mp4": "1Omp6sGD7_-YzyI0YROFXrspNFV5hNw1n",
+      "drive_thumb": "1YSoLuUH7ISSTxBI5dsyi1hkLG2T9BAkp",
+      "drive_deleted": true,
+      "drive_deleted_at": "2026-12-25T04:52:00Z",
+      "facebook_status_note": "published at 2026-12-25T19:00:01Z on Page 325282754559050; video_status ready",
+      "published_at": "2026-12-25T19:00:01Z"
+    },
+    {
+      "youtube_id": "1Ig5NlLoxYo",
+      "title": "PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!",
+      "facebook_video_id": "1866198305078921",
+      "facebook_url": "https://www.facebook.com/reel/1866198305078921/",
+      "mode": "publish_failed",
+      "at": "2026-12-25T04:47:15Z",
+      "drive_mp4": "1abnnteHN5_ydAMYr2ITqctBXb39I7dYw",
+      "drive_thumb": "14kqRpVF7kxHGuyzPMuSkSG-eZ6npfJ9l",
+      "drive_deleted": true,
+      "drive_deleted_at": "2026-12-25T05:05:00Z",
+      "facebook_status_note": "Graph id exists but video_status error, publishing_phase not_started, absent from Page videos and recent reels, public reel page has no title. Do not upload a second copy while this id exists."
+    }
+  ],
+  "drive_cleanup": {
+    "folder_id": "1-I27o51zqVF_UmIjgJ7XlpKFobtmTEjT",
+    "deleted_ids": [
+      "1Omp6sGD7_-YzyI0YROFXrspNFV5hNw1n",
+      "1YSoLuUH7ISSTxBI5dsyi1hkLG2T9BAkp",
+      "1abnnteHN5_ydAMYr2ITqctBXb39I7dYw",
+      "14kqRpVF7kxHGuyzPMuSkSG-eZ6npfJ9l",
+      "1GwAV7mHsRAwRDgSlsTfm3tmmGls1QkjA"
+    ],
+    "manifest_deleted": true,
+    "at": "2026-12-25T05:05:00Z"
+  },
+  "publish_failed": {
+    "youtube_id": "1Ig5NlLoxYo",
+    "title": "PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!",
+    "facebook_video_id": "1866198305078921",
+    "facebook_url": "https://www.facebook.com/reel/1866198305078921/",
+    "video_status": "error",
+    "publishing_phase": "not_started",
+    "checked_at": "2026-12-25T19:04:00Z",
+    "note": "Not on the live Page inventory. Drive master was already deleted. Do not upload a second copy while this Graph id exists."
+  }
 }

@@ -45,25 +45,46 @@ Examples:
 
 ## Source and destination
 
-- **Pull from:** public YouTube `@SkidKids` long-form, newest first from the ocean video toward older.
-- **Post to:** Spotify for Creators show Skid Kids as a video episode.
+- **Pull from (preferred):** Drive folder `Blair` id `1urjnTX3lCWxnAG_7vCZHdvmLNFGN13ll` under `RM-Monthly-Queue`. Fall back to public YouTube `@SkidKids` long-form only when no Drive master exists.
+- **Post to:** Spotify for Creators show Skid Kids (`2OUH82gcqH6EHOjnHpvPlU`) as a video episode.
 - Queue state: [`state/blair-spotify-queue.json`](state/blair-spotify-queue.json)
+- This job does **not** post to Blair Facebook. Facebook is [`blair-yt-to-fb-daily.md`](blair-yt-to-fb-daily.md).
+
+## Hard dedupe (mandatory before every upload)
+
+Do these checks in order. If any check says the episode is already present, **skip**, record it in state if missing, and move on. Never upload a duplicate.
+
+1. **State file:** skip if `youtube_id` is in `posted` or `skip`, or if a normalized title matches (YouTube title or dated Spotify title; lowercase, strip punctuation/extra spaces).
+2. **Live Spotify preflight:** list public/Creators episodes on show `2OUH82gcqH6EHOjnHpvPlU`. Skip if the same normalized title exists, or duration matches within ±5 seconds with the same title family.
+3. **Locked live Spotify ids (as of 2026-12-24 sync):** never post again:
+   - `NbMy1JVTFOA` → `7CjIT6GtkfgStIPubupYKs`
+   - `0hedJQ8xcDA` → `3dEyvmPpYfUdBz3CI6IKto`
+   - `CTT96FQuFjI` → `1xQIkIkzXVPVIR1pVYZooM`
+   - `Emopy6D_z2A` → `2z9oTuXyla4tHowyDmfhcM`
+   - `Uqsm2KjlPMk` → `6GHOtv2By9kwE2JyqV2poB`
+4. **Facebook-already-live, Spotify-not-yet:** `ISTtz9jkyII` and `YdW82RbOyas` are already on Blair Facebook (`1883520912796654`, `1941705440578509`). Spotify may still need them once. When publishing those to Spotify, still run the live Spotify preflight first. Never post either to Facebook from this job.
+
+Upload **one** episode at a time. After Creators confirms Published/Scheduled, **immediately** write the Spotify episode id into `posted` and commit before the next upload. Never retry an uncertain upload without a fresh live show preflight.
 
 ## Runbook
 
-1. Confirm Spotify for Creators is signed in as `info@retmediaagency.com` on Skid Kids. If the dashboard is a login page, stop and do not guess a password. A fresh email code can be read from the info@ inbox.
-2. List existing Spotify episode titles. Skip a video if its YouTube title, or its reworked dated Spotify title, is already on the show.
-3. Daily check first: list the newest public YouTube uploads. Any public long-form newer than the last check that is not on Spotify and is not the skip video gets posted on this run, newest first. Shorts and private videos are ignored.
-4. Then post the next unposted backlog item from `next_backlog`, walking older through the 60. One backlog video per daily run. Skip anything already on the show. Skip `Uqsm2KjlPMk`.
-5. Do this job on the cloud machine only. Do not open or control Garrett's Mac screen. Download that public YouTube video and its thumbnail here. Use a landscape file at least 1280x720. Do not post a 640x360 Facebook copy, a square Facebook copy, or a Facebook source file. Do not sign into Blair's YouTube and do not store YouTube cookies. If this cloud machine's yt-dlp is blocked by YouTube's bot check, use the cloud stream path: list public streams, take a landscape stream at least 1280x720, and keep the original audio. Confirm the stream actually downloads on this cloud machine before upload. Confirm the file is landscape at least 1280x720 and the duration matches the YouTube video. If the cloud download path cannot produce that file, stop and email Garrett. Do not fall back to the Mac. Do not post a lower-resolution copy.
-6. Upload as a Spotify video episode. Title = the Title rule result. Thumbnail = YouTube thumbnail (`maxresdefault` / `hqdefault`). Description = the YouTube description. Select Publish date Now before clicking Publish.
-7. Verify the episode is on the show with that dated title and a video length that matches. Append a Notion one-liner. Move `next_backlog` to the following unposted item.
+1. Confirm Spotify for Creators is signed in as `info@retmediaagency.com` on Skid Kids (cloud session only). If the dashboard is a login page, stop and do not guess a password. A fresh email code can be read from the info@ inbox.
+2. Read [`state/blair-spotify-queue.json`](state/blair-spotify-queue.json). Run **Hard dedupe** live preflight against the show.
+3. Daily check first: newest public YouTube longs / Drive masters not on Spotify. Shorts and private videos are ignored. Prefer Drive masters.
+4. Then post the next unposted backlog item from `next_backlog`, walking older through the 60. One backlog video per daily run when not running a monthly batch. Skip anything already on the show. Skip `Uqsm2KjlPMk`.
+5. Download the Drive master (or cloud yt-dlp/stream only if Drive has no master) and its thumbnail. Landscape ≥ 1280x720. Do not post a Facebook source copy. Do not open Garrett's Mac. If cloud download fails and Drive has no master, stop and email Garrett.
+6. Upload as a Spotify video episode. Title = the Title rule result (or the exact clean title Garrett specifies for a catch-up). Thumbnail = YouTube/sidecar thumbnail. Description = the YouTube/sidecar description. Publish date Now for a single live catch-up, or a future Publish date for monthly batch.
+7. Verify the episode is live/scheduled with matching length. Write state immediately with the episode id and public URL. Notion one-liner. Move `next_backlog` only after state is written.
+8. Permanent Drive cleanup only after Spotify (and Facebook, if that stem also required FB) are confirmed. Use `GOOGLEDRIVE_GOOGLE_DRIVE_DELETE_FOLDER_OR_FILE_ACTION`. Do not Trash. Do not delete `RM-transfer-dec19` from this job.
 
 ## Non-goals
 
 - Do not post more than one backlog video per day. New public long-form found on the daily check is extra and posts on that same check.
 - Do not post Shorts, private videos, or short private clips.
 - Do not upload, publish, or change anything on Blair's YouTube channel.
+- Do not post to Blair Facebook from this job.
+- Do not delete live Facebook videos (including any Dec 23 duplicate) unless Garrett asks.
 - Do not delete the earlier `Homes taking it on the cliffs` Spotify episode unless Garrett asks.
 - Do not use a different Spotify or Google account than `info@retmediaagency.com`.
 - Do not store passwords, tokens, cookies, or login codes in this repo.
+- Do not open or control Garrett's Mac screen.
