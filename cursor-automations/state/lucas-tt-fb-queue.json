@@ -20,64 +20,51 @@
     "cloud_only": true,
     "no_mac_screen": true
   },
-  "run_date": "2026-12-26",
-  "run_note": "Daily timer 6:00 AM PT. Posted one clip. TikTok 7701110402481917236 Back to my Portuguese backyard was missing from live reels, page videos, and the full scheduled queue. Duration-near reels, including 2344459336321447 at 14.256s and 1726762895734792 at 14.266s, are different scenes. Do not post 7701110402481917236 again.",
+  "run_date": "2026-12-27",
+  "run_note": "Daily timer 6:00 AM PT. Posted one clip. TikTok 7702233569346850049 Front flip training for big waves was missing from live reels, page videos, and the full scheduled queue. Duration-near reels, including 1121674500670692 and 2245728729315016, are different scenes. Do not post 7702233569346850049 again. New YouTube long ONDAS GIGANTES EM NAZARÉ (quebrei a clavícula) is not on Facebook. Cloud download failed and the Lucas Drive folder is empty, so the long was not posted.",
   "posted_this_run": {
-    "tiktok_id": "7701110402481917236",
-    "caption": "Back to my Portuguese backyard",
-    "seconds": 14.28,
-    "facebook_video_id": "1901188040881596",
-    "facebook_url": "https://www.facebook.com/reel/1901188040881596/",
+    "tiktok_id": "7702233569346850049",
+    "caption": "Front flip training for big waves 😂",
+    "seconds": 15.023,
+    "facebook_video_id": "1165273923016698",
+    "facebook_url": "https://www.facebook.com/reel/1165273923016698/",
     "status": "ready and published"
   },
   "already_on_facebook_checked_this_run": [
     {
-      "tiktok_id": "7699490863906360577",
-      "facebook_video_id": "2326428795419011",
-      "seconds": 64.576,
-      "note": "Posted on 2026-12-25. Do not post again."
+      "tiktok_id": "7701110402481917236",
+      "facebook_video_id": "1901188040881596",
+      "seconds": 14.28,
+      "note": "Posted on 2026-12-26. Do not post again."
     },
     {
-      "tiktok_id": "7722954400284544308",
-      "facebook_video_id": "2339081579831979",
-      "seconds": 76.556,
-      "also_facebook_video_id": "950602594750397",
-      "note": "Same video already live twice since 2026-09-09. Facebook caption is It all worked out guys, ready for the next one!"
+      "facebook_video_id": "1121674500670692",
+      "seconds": 14.535,
+      "note": "I couldn't miss the flip training is a different clip from the Front flip TikTok."
     },
     {
-      "facebook_video_id": "1526177482601155",
-      "seconds": 12.516,
-      "note": "Sunset session in my Portuguese backyard is a different clip from TikTok 7701110402481917236."
-    },
-    {
-      "facebook_video_id": "2344459336321447",
-      "seconds": 14.256,
-      "note": "I found a little diamond in Brazil. Same duration as the backyard TikTok, different scene."
-    },
-    {
-      "facebook_video_id": "1726762895734792",
-      "seconds": 14.266,
-      "note": "Can't get waves with any other board. Different scene from the backyard TikTok."
+      "facebook_video_id": "2245728729315016",
+      "seconds": 16.533,
+      "note": "When you're late for the waves is a different clip from the Front flip TikTok."
     }
   ],
   "dedupe_this_run": {
-    "reels_checked": 750,
-    "reels_oldest_created": "2026-10-19",
-    "scheduled_posts_checked": 272,
-    "page_videos_checked": 1300,
+    "reels_checked": 800,
+    "scheduled_posts_checked": 256,
+    "page_videos_checked": 1040,
     "caption_hits_for_posted_clip": 0
   },
   "next_candidate_needs_same_video_check": {
-    "tiktok_id": "7702233569346850049",
-    "caption": "Front flip training for big waves 😂",
-    "seconds": 15,
-    "note": "Next newer TikTok after 7701110402481917236. 7701467429259463942 and 7701693643085598004 were already on Facebook. Do not post until a fresh same-video check against live reels, page videos, and the full scheduled queue. Newest TikTok 7723342852222209281 Christmas this year was different has no caption match yet and stays behind older unchecked clips."
+    "tiktok_id": "7702549857927449862",
+    "caption": "Sliding far for this one",
+    "seconds": 12,
+    "note": "Next newer TikTok after 7702233569346850049. Do not post until a fresh same-video check against live reels, page videos, and the full scheduled queue. Newer clips, including Christmas this year was different and Can't choose my favorite color, stay behind older unchecked clips."
   },
   "youtube_long_check": {
-    "newest_long_id": "frY3V5fpUSw",
-    "title": "Muita coisa (louca) que aconteceu em São Paulo + Rolês em Maresias",
-    "seconds": 1977,
-    "facebook_video_id": "1892771955473277",
-    "result": "no new long"
+    "newest_long_id": "tj2id5I19g8",
+    "title": "ONDAS GIGANTES EM NAZARÉ (quebrei a clavícula)",
+    "seconds": 1359,
+    "result": "blocked",
+    "note": "New long is not on Lucas Facebook. Drive folder RM-Monthly-Queue/Lucas is empty. Cloud yt-dlp hit the bot check. Playable 1080p and 720p streams returned HTTP 403 from this cloud machine. Do not fall back to the Mac. Next run should post this long only after the file is in Drive or a cloud download succeeds."
   }
 }
