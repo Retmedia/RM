@@ -33,25 +33,43 @@
   "index_1_leftover_parts_to_delete_after_publish": [
     {
       "name": "01_February Creek Trench on a Bluebird Day.mp4.part_aa",
-      "drive_file_id": "1ptD8__CLcgvUGDOYEYwVa5RiHXADQGc_"
+      "drive_file_id": "1ptD8__CLcgvUGDOYEYwVa5RiHXADQGc_",
+      "deleted_after_live": true
     },
     {
       "name": "01_February Creek Trench on a Bluebird Day.mp4.part_ab",
-      "drive_file_id": "1DUeLXl9-5yXh3W6-BBfgHdZK2bA-iYMY"
+      "drive_file_id": "1DUeLXl9-5yXh3W6-BBfgHdZK2bA-iYMY",
+      "deleted_after_live": true
     },
     {
       "name": "01_February Creek Trench on a Bluebird Day.mp4.part_ac",
-      "drive_file_id": "1xlmefXyhCmZ8TiedJaQtieY9aF798IFq"
+      "drive_file_id": "1xlmefXyhCmZ8TiedJaQtieY9aF798IFq",
+      "deleted_after_live": true
     }
   ],
-  "posted": [],
-  "next_index": 1,
-  "next_title": "February Creek Trench on a Bluebird Day",
+  "posted": [
+    {
+      "index": 1,
+      "title": "Digging One Small Trench Turned This Creek Into a River",
+      "facebook_video_id": "1718833306260346",
+      "facebook_post_id": "1750714133351718",
+      "facebook_url": "https://www.facebook.com/reel/1718833306260346/",
+      "posted_at": "2026-12-27T18:25:11Z",
+      "drive_whole_file_deleted": true
+    }
+  ],
+  "next_index": 2,
+  "next_title": "We Opened the Creek at Dawn and It Went Crazy",
   "setup": {
     "at_utc": "2026-12-26T20:10:00Z",
     "timer_subscription_id": "sub_25342ce7-dff3-4995-bfdb-67956cba7e33",
     "note": "Recipe, state, and live timer cmo-blair-creek-break-2d registered. To free the 5th timer slot, Skid Kids Spotify was folded into cmo-blair-yt-to-fb-daily. No publish on setup run. First post fires on next 10:00 AM PT slot matching */2 day-of-month."
   },
-  "last_run": null,
-  "updated_at": "2026-12-26T20:05:00Z"
+  "last_run": {
+    "at_utc": "2026-12-27T18:32:00Z",
+    "result": "posted",
+    "index": 1,
+    "title": "Digging One Small Trench Turned This Creek Into a River"
+  },
+  "updated_at": "2026-12-27T18:32:00Z"
 }
