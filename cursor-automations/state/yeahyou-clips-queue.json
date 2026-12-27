@@ -23,7 +23,7 @@
     "no_mac_screen": true
   },
   "audit_date": "2026-12-23",
-  "midforms_on_videos_tab": 13,
+  "midforms_on_videos_tab": 14,
   "posted_facebook": [
     {
       "youtube_id": "znIPUQLgWr4",
@@ -79,12 +79,22 @@
   ],
   "missing_facebook": [
     {
+      "youtube_id": "3lPJRL--vp0",
+      "title": "Why TV Weather Forecasting Is Dying (40-Year Chief Meteorologist)",
+      "seconds": 858
+    },
+    {
       "youtube_id": "e438iB-v4PA",
       "title": "Is This the BEST Wave in the World?",
       "seconds": 446
     }
   ],
   "missing_spotify": [
+    {
+      "youtube_id": "3lPJRL--vp0",
+      "title": "Why TV Weather Forecasting Is Dying (40-Year Chief Meteorologist)",
+      "seconds": 858
+    },
     {
       "youtube_id": "e438iB-v4PA",
       "title": "Is This the BEST Wave in the World?",
@@ -154,7 +164,7 @@
     {
       "youtube_id": "da2MStG-pnU",
       "title": "California's Beaches are GONE! Rising Sea Levels Get WORSE",
-      "spotify_title": "EL NI\u00d1O + KELVIN WAVES: Nature is Warning Us!",
+      "spotify_title": "EL NIÑO + KELVIN WAVES: Nature is Warning Us!",
       "spotify_episode_id": "3NO59dWxMw2JmMs7T1zR9z",
       "public_url": "https://open.spotify.com/episode/3NO59dWxMw2JmMs7T1zR9z",
       "seconds": 762,
@@ -162,26 +172,31 @@
     }
   ],
   "next_backlog": {
-    "youtube_id": "e438iB-v4PA",
-    "title": "Is This the BEST Wave in the World?",
-    "seconds": 446,
-    "needs": ["facebook", "spotify"]
+    "youtube_id": "3lPJRL--vp0",
+    "title": "Why TV Weather Forecasting Is Dying (40-Year Chief Meteorologist)",
+    "seconds": 858,
+    "needs": [
+      "facebook",
+      "spotify"
+    ]
   },
   "drive_staging": {
     "folder_name": "yeahyou-catchup-2026-12-23",
     "folder_id": "1VA2rCvAHrFo-ZXV4TDcSn1MoePYoBok7",
     "parent_transfer": "1ouGmRu46s0VUMZLTSa5Ikp_zcNJSxS_w"
   },
-  "download_status": "2026-12-26: e438iB-v4PA is missing from Facebook and Spotify. RM-Monthly-Queue/YeahYou is empty. Catch-up Drive folder has only older masters. Cloud yt-dlp hit YouTube bot checks. Landscape streams listed, but downloads from this VM and the Composio sandbox returned HTTP 403. Progressive 640x360 was rejected. Posted nothing.",
+  "download_status": "2026-12-27: Why TV Weather Forecasting Is Dying and Is This the BEST Wave in the World are missing from Facebook and Spotify. RM-Monthly-Queue/YeahYou is empty. Catch-up Drive folder has only older masters. Cloud yt-dlp hit the YouTube bot check. TikHub listed 1080p and 720p streams, but downloads from this VM and the Composio sandbox returned HTTP 403. Posted nothing.",
   "last_daily_check": {
-    "at_utc": "2026-12-26T18:10:00Z",
+    "at_utc": "2026-12-27T18:40:00Z",
     "timer": "cmo-yeahyou-daily",
-    "clips_on_videos_tab": 13,
-    "facebook": "12 older midforms already on Page 790379454169159. e438iB-v4PA Is This the BEST Wave in the World? is not on the Page and not in the scheduled queue. Posted nothing.",
-    "spotify_public_show_episodes": 18,
-    "spotify_missing": ["e438iB-v4PA"],
+    "clips_on_videos_tab": 14,
+    "facebook": "12 older midforms already on Page 790379454169159. New clip Why TV Weather Forecasting Is Dying (40-Year Chief Meteorologist) and backlog Is This the BEST Wave in the World are not on the Page. 202 Page videos and reels back through May 2026 had no title or duration match. Scheduled queue empty. Posted nothing.",
     "spotify_result": "posted_nothing",
-    "note": "Public Yeah You show and Podcast Republic still list 18 episodes. Newest remains the meteorologist episode. The new clip title is not on the show. Older rewritten titles stay locked as already posted. Did not publish on Skid Kids. Drive monthly folder has no master. Next run should post this clip only after a landscape file at least 1280x720 with matching duration is in Drive or downloads here."
+    "spotify_missing": [
+      "3lPJRL--vp0",
+      "e438iB-v4PA"
+    ],
+    "note": "Public Yeah You show still leads with the meteorologist episode. Neither missing clip title is on the show. Shorts on the clips channel were skipped. Did not publish on Skid Kids. Drive monthly folder has no master. Next run should post the newest missing clip only after a landscape file at least 1280x720 with matching duration is in Drive or downloads here."
   },
-  "updated_at": "2026-12-26T18:10:00Z"
+  "updated_at": "2026-12-27T18:40:00Z"
 }
