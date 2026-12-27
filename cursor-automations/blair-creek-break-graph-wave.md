@@ -1,57 +1,100 @@
-# Creek Break merged Graph wave (CMO Graph)
+# Blair Creek Break river → Facebook Graph (CMO Graph)
 
-**Status:** Cancelled 2026-12-19 by Garrett. Do not run. Timer `cmo-blair-creek-break-wave` is unsubscribed. Do not restore this timer.  
+**Status:** Live 2026-12-26. Garrett voice-call approval. Drive-manifest monthly queue. Cloud only. Do not open or control Garrett's Mac screen.  
 **Desk:** CMO only. Do not touch CFO / CEO / other desks.  
-**Locked cadence (Garrett 2026-10-30):** one Creek Break post every 2 days at 10:00 AM PT, Nov 1 2026 through Apr 30 2027, no double days, from a merged plan of 91 clips (Batch 1 + Batch 2).  
-**Cloud timer schedule:** Mon and Thu 9:00 AM America/Los_Angeles (window fill / reschedule run). Do not invent a different publish cadence.  
-**Failure:** Email Garrett at info@.  
-**Identity:** Work as info@retmediaagency.com. Facebook Graph via Composio.
+**Timer:** `cmo-blair-creek-break-2d` (live; subscription id assigned 2026-12-26).  
+**Schedule:** Every 2 days at 10:00 AM America/Los_Angeles (`0 18 */2 * *` UTC). One video per fire. Do not publish off-timer. First post is the next scheduled 10:00 AM PT slot after setup (no publish during setup).  
+**Failure:** Email Garrett at info@ using the glance format in [`daily-update-language.md`](daily-update-language.md).  
+**Identity:** Work as info@retmediaagency.com. Facebook Graph via Composio. Drive via Composio as info@.  
+**State:** [`state/blair-creek-break.json`](state/blair-creek-break.json)
+
+## Reporting
+
+Follow [`daily-update-language.md`](daily-update-language.md). Tag: `[Blair Creek Break]`.
+
+- Commit / email subject examples:
+  - `[Blair Creek Break] Posted: <Title>`
+  - `[Blair Creek Break] Blocked: <short reason>`
+  - `[Blair Creek Break] Queue empty: need next 15 videos in Drive`
+- Email body: 2 to 4 short plain-English lines (What / Why if blocked / Next step if needed). No jargon, no stack traces, no em dashes, no raw Drive or Graph ids in the subject.
+- If nothing posted and state did not change, skip a state-only commit. Still append the Notion one-liner.
 
 ## Goal
 
-Each Mon/Thu run: schedule the unlogged, non-held clips whose slot falls in Meta's ~28 day scheduling window, and reschedule already-uploaded posts into their slot once in window. Idempotent. Cap about 30 submits/day. Stop on rate limits.
+Post the next unposted Creek Break river clip from the Drive manifest to Blair's Facebook Page via Meta Graph. Never post twice. Never touch Metricool, TikTok (hard stop), or YouTube (hard stop). Keep completely separate from [`blair-yt-to-fb-daily.md`](blair-yt-to-fb-daily.md) / timer `cmo-blair-yt-to-fb-daily`.
 
-## Hold outs (never post)
+## Source and destination
 
-Three green-tagged Batch 1 clips stay out:
+| Field | Value |
+| --- | --- |
+| Drive folder | `RM-Monthly-Queue/Blair/Creek-Break` id `1P5WR5jP8Q6fJDjkJWUyAdRlxJ9yE1oHK` |
+| Manifest | `manifest.json` Drive file id `1YJ7OfjUOWVLmbRaFusRUlkOpDLnkMDtY` |
+| Queue size | 15 videos in order (`index` 1..15) |
+| Facebook Page | Blair Conklin, id `128821937198419` |
+| Helper | [`scripts/blair_creek_break_assemble.py`](scripts/blair_creek_break_assemble.py) |
 
-- Racing a Bottle Down the Creek Break
-- One Shovel vs the Whole Lagoon
-- The Sand Dam Didn't Stand a Chance
+Each manifest entry has `index`, `filename`, `title` (already clean), `sha256`, `size_bytes`, and `drive_file_ids` (1 whole-file id for index 1, or ordered ~95 MB `.part_aa..` chunk ids for indexes 2..15).
 
-## Caption rules
+## Title rule
 
-Facebook titles and descriptions never carry hashtags or view counts. Never use em dashes anywhere. Always set Graph `title` and `description` on publish; never ship empty title or Meta’s `TikTok video #<id>` placeholder.
+Set Graph `title` and `description` both to the exact `title` from `manifest.json`. No hashtags. No view counts. No em dashes. Skip if empty. Never ship Meta’s `TikTok video #<id>` placeholder.
 
-## Page source of truth (always readable)
+## Hard stops
 
-Facebook Page id `128821937198419`. Use Graph scheduled posts + published reels as the other source of truth even when local plan files are missing.
+- Never Metricool.
+- Never TikTok (Blair TikTok is a hard stop: 3/5 strikes).
+- Never YouTube (do not upload, schedule, or change anything on Blair's YouTube).
+- Never fold into `cmo-blair-yt-to-fb-daily`.
+- Never publish during a setup-only run. First post fires on the next scheduled 10:00 AM PT slot.
 
-## Unblock (required before first clean cloud run)
+## Leftover index-1 parts (delete after index 1 is live)
 
-Today the plan (`merged_plan.tsv`), logs, hold file, and uploader (`up_batch2.py`) live on the Grok Bot box at `~/blair-creek-fb`. Source clips live only on Garrett's Mac at `/Volumes/RM/Blair Conklin/Archive/Raw Footage/<title>.mp4`. This cloud VM cannot reach either.
+Index 1 publishes from whole-file Drive id `1Bv-4RAyEsZ7aKVypi0NjY1-vGfXLZOyk`. After that publish is confirmed live, also permanently delete these leftover chunks still in folder `1P5WR5jP8Q6fJDjkJWUyAdRlxJ9yE1oHK`:
 
-Need all of the following on a path this agent can read (repo under `cursor-automations/blair-creek/` preferred for plan/logs; Dropbox or Drive for mp4s):
+- `01_February Creek Trench on a Bluebird Day.mp4.part_aa` → `1ptD8__CLcgvUGDOYEYwVa5RiHXADQGc_`
+- `01_February Creek Trench on a Bluebird Day.mp4.part_ab` → `1DUeLXl9-5yXh3W6-BBfgHdZK2bA-iYMY`
+- `01_February Creek Trench on a Bluebird Day.mp4.part_ac` → `1xlmefXyhCmZ8TiedJaQtieY9aF798IFq`
 
-1. `merged_plan.tsv` (91-clip merged Batch 1 + Batch 2 plan with slot times)
-2. Run / posted logs used by the box job
-3. Hold file listing the three green-tagged holds (or confirm holds are only the three titles above)
-4. `up_batch2.py` (or a Composio Graph equivalent of that uploader)
-5. Source clips for unlogged titles in the next ~28 day window (Dropbox/Drive mirror of `/Volumes/RM/Blair Conklin/Archive/Raw Footage/`)
+## Runbook (every timer fire)
 
-Do not guess slot order or invent cadence from Page history alone.
+1. Do this job on the cloud machine only. Do not open or control Garrett's Mac screen.
+2. Download `manifest.json` from Drive id `1YJ7OfjUOWVLmbRaFusRUlkOpDLnkMDtY` via Composio `GOOGLEDRIVE_DOWNLOAD_FILE`.
+3. Read [`state/blair-creek-break.json`](state/blair-creek-break.json). Build the set of already-posted `index` values from `posted`.
+4. Pick the lowest `index` in the manifest that is not in `posted`. If every index 1..15 is posted (or the manifest has no remaining unposted rows):
+   - Email info@ with subject `[Blair Creek Break] Queue empty: need next 15 videos in Drive`.
+   - Body: queue is empty; drop the next 15 masters + refreshed `manifest.json` into Drive folder Creek-Break; no Facebook post this run.
+   - Update `last_run` in state, commit only if state notes changed, stop cleanly.
+5. **Live Facebook dedupe (mandatory before download):** list recent Page videos on `128821937198419` via `FACEBOOK_GET_PAGE_VIDEOS` (paginate). If the candidate `title` (normalized: lowercase, strip punctuation/extra spaces) is already live, treat as already posted: record the live Facebook video id in state, do **not** re-upload, email `[Blair Creek Break] Blocked: already live on Facebook` only if this was unexpected, stop for this fire.
+6. Download every id in that entry's `drive_file_ids` **in exact array order** via `GOOGLEDRIVE_DOWNLOAD_FILE`. Keep parts on local disk.
+7. Assemble with the helper:
+   ```bash
+   python3 cursor-automations/scripts/blair_creek_break_assemble.py \
+     --parts /tmp/creek/part_* \
+     --out /tmp/creek/out.mp4 \
+     --expected-size <size_bytes> \
+     --expected-sha256 <sha256>
+   ```
+   The helper concatenates parts in the given order, then verifies exact `size_bytes` and `sha256`. On mismatch: abort, do not upload, email `[Blair Creek Break] Blocked: file check failed`, stop.
+8. Publish to Page `128821937198419` via Meta Graph / Composio `FACEBOOK_PUBLISH_PAGE_REEL` (or Page video publish when Reels reject the file). Pass the assembled local mp4. Set `title` and `description` to the exact manifest `title`. Prefer `video_state=PUBLISHED` for this lane (timer already owns the 10:00 AM PT cadence).
+9. Confirm live: non-error Graph response **and** a live Facebook video/post id readable back from Page videos/reels. If uncertain or timed out: **do not retry** until live preflight proves the first attempt did not land.
+10. Only after confirmed live:
+    - Permanently delete every id in that entry's `drive_file_ids` with `GOOGLEDRIVE_GOOGLE_DRIVE_DELETE_FOLDER_OR_FILE_ACTION` (`supportsAllDrives=true` when needed).
+    - If `index` is 1, also permanently delete the three leftover `.part_aa..ac` ids listed above.
+    - Append to `posted` in [`state/blair-creek-break.json`](state/blair-creek-break.json): `index`, `title`, `facebook_video_id`, `facebook_url` when known, `posted_at` (UTC ISO).
+    - Commit with subject `[Blair Creek Break] Posted: <Title>`.
+    - Email info@ with the same subject and a 2 to 4 line body including the Facebook link when available.
+    - Append a Notion one-liner on page `4380026d2f3481b78a9adb9649c2db2c`.
 
-## Page queue snapshot (2026-12-16 PT)
+## Upload / retry rules
 
-Last Grok box run failed Dec 14. Graph scheduled list on the Page after that:
-
-- Exactly **1** scheduled post: "Early February Creek Break Then Shorebreak Barrels" → Dec 17, 2026 10:00 AM PT (`128821937198419_1707911007632031`, reel https://www.facebook.com/reel/2210279979920849/)
-- Recent published Creek Break example: "Early December Creek Break Trench Session" published Dec 15, 2026 10:00 AM PT
-
-Queue is effectively empty beyond that single Dec 17 slot. Do not refill until the plan and clips are on this agent.
+- One video per timer fire.
+- Write state immediately after a confirmed live publish, before any Drive deletes finish if deletes are slow.
+- Never auto-retry a Graph upload solely because the client timed out.
+- Never delete Drive parts before the Facebook id is confirmed live.
 
 ## Non-goals
 
-- Do not turn on Blair Snapchat, Dylan YT long, Xander, or Trybe (cancelled). Stories and Lucas jobs are separate recipes on this agent.
-- Do not store passwords or tokens in this repo.
-- Do not add new Grok server routines.
+- Do not restore the old Mon/Thu plan/`merged_plan.tsv` / Mac `/Volumes/RM` path.
+- Do not post the three historical hold titles from the cancelled wave unless they appear as new manifest rows with Garrett's explicit go.
+- Do not store passwords, tokens, or cookies in this repo.
+- Do not control Garrett's Mac screen.

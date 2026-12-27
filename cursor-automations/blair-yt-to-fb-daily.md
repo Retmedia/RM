@@ -1,9 +1,9 @@
 # Blair YT to FB 1:1 daily (CMO Graph)
 
-**Status:** Live again 2026-12-19. Drive-first + hard dedupe lock 2026-12-24. Daily check for new public YouTube long-form, then post any missing long to Blair Facebook. Timer `cmo-blair-yt-to-fb-daily`. Spotify stays on its own timer and is not part of this Facebook job. Cloud only. Do not open or control Garrett's Mac screen.  
+**Status:** Live again 2026-12-19. Drive-first + hard dedupe lock 2026-12-24. Daily check for new public YouTube long-form, then post any missing long to Blair Facebook. Timer `cmo-blair-yt-to-fb-daily`. As of 2026-12-26 the same timer also runs Skid Kids Spotify after the Facebook step (agent max 5 timers; frees a slot for Creek Break). Cloud only. Do not open or control Garrett's Mac screen.  
 **Desk:** CMO only. Do not touch CFO / CEO / other desks.  
 **Standing go:** Garrett 2026-11-01.  
-**Schedule:** Daily 9:00 AM America/Los_Angeles.  
+**Schedule:** Daily 9:00 AM America/Los_Angeles (Facebook first, then [`blair-spotify-video-daily.md`](blair-spotify-video-daily.md)).  
 **Failure:** Email Garrett at info@ using the glance format in [`daily-update-language.md`](daily-update-language.md).  
 **Identity:** Work as info@retmediaagency.com. Facebook Graph via Composio. Drive via Composio as info@.  
 **State:** [`state/blair-yt-fb-queue.json`](state/blair-yt-fb-queue.json) — source of truth for already-posted YouTube ids.
@@ -67,7 +67,7 @@ Do these checks in order. If any check says the video is already present, **skip
 
 ## Non-goals
 
-- Do not turn on Blair Snapchat, Dylan YT long, Xander, or Trybe (cancelled). Blair TikTok, Shorts, Stories, and Creek Break stay cancelled.
+- Do not turn on Blair Snapchat, Dylan YT long, Xander, or Trybe (cancelled). Blair TikTok, Shorts, and Stories stay cancelled. Creek Break runs on its own recipe [`blair-creek-break-graph-wave.md`](blair-creek-break-graph-wave.md) / timer `cmo-blair-creek-break-2d`. Do not fold Creek Break into this daily.
 - Do not delete live Facebook videos (including any remaining Dec 23 duplicate) unless Garrett explicitly asks.
 - Do not store passwords, tokens, or cookies in this repo.
-- Spotify runs on [`blair-spotify-video-daily.md`](blair-spotify-video-daily.md) and its own timer. Do not upload or change anything on Blair's YouTube channel.
+- Spotify runs on [`blair-spotify-video-daily.md`](blair-spotify-video-daily.md) after this Facebook step on the same timer. Do not mix Spotify uploads into the Facebook publish path. Do not upload or change anything on Blair's YouTube channel.

@@ -8,6 +8,7 @@ Use this for every GitHub commit and every email to `info@retmediaagency.com` fr
 | --- | --- |
 | Blair YouTube long → Facebook | `[Blair FB]` |
 | Skid Kids long → Spotify | `[Blair Spotify]` |
+| Blair Creek Break river → Facebook | `[Blair Creek Break]` |
 | Lucas TikTok / YT long → Facebook | `[Lucas FB]` |
 | Yeah You clips / main | `[Yeah You]` |
 | Nathan YouTube long → Facebook | `[Nathan FB]` |
@@ -24,6 +25,9 @@ Examples:
 - `[Blair FB] Posted: King Tides and LARGE Waves Slam Northern California`
 - `[Blair Spotify] Blocked: need video in Google Drive`
 - `[Blair Spotify] Posted: A Shovel Made This Wave (12.10.26)`
+- `[Blair Creek Break] Posted: February Creek Trench on a Bluebird Day`
+- `[Blair Creek Break] Blocked: file check failed`
+- `[Blair Creek Break] Queue empty: need next 15 videos in Drive`
 - `[Nathan FB] Posted: PIPELINES SCARIEST DAY OF THE WINTER SO FAR`
 - `[Nathan FB] Nothing new to post`
 - `[Yeah You] Nothing new to post`
