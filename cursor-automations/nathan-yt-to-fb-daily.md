@@ -98,6 +98,14 @@ Set Graph `title` and `description` both to the exact YouTube title. No hashtags
 - Waimea historic reel `1231289372895362` is live. `gH-xW50rhCE` remains on the Page as reel `1180710657729043`.
 - Drive `RM-Monthly-Queue/Nathan` is empty. Cloud download failed, so nothing was posted. Backlog was not attempted. Emailed Garrett at info@.
 
+## Run note (2026-12-27, 11:00 AM PT)
+
+- No new `/videos` long. Newest remains `1Ig5NlLoxYo`.
+- Reel `1866198305078921` is still `video_status` error and is not on the live Page. Do not upload a second copy while that Graph id exists.
+- Live title and duration check found three backlog titles already on the Page: `Pbhvs17DChE` as reel `1091094333945070`, `h0D9lXpFAuI` as reel `1450326908171148`, and `y-fjrICTRXQ` as reel `1925494635131593`. Next missing backlog is `TEAHUPOO PADDLE SESSION WITH JOHN AND NATHAN FLORENCE September 16th, 2026`.
+- Drive `RM-Monthly-Queue/Nathan` is empty. Cloud download failed, so nothing was posted. Backlog was not attempted. Emailed Garrett at info@.
+
+
 ## Non-goals
 
 - Do not invent Nathan TikTok → Facebook posts here.
