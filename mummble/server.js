@@ -1,0 +1,312 @@
+import http from 'node:http';
+import { randomBytes, scrypt, timingSafeEqual, createHash } from 'node:crypto';
+import { promisify } from 'node:util';
+import { createReadStream, createWriteStream, statSync, rmSync, existsSync } from 'node:fs';
+import { pipeline } from 'node:stream/promises';
+import { Transform } from 'node:stream';
+import { join, extname } from 'node:path';
+import * as C from './lib/config.js';
+import { get, all, run } from './lib/db.js';
+import { toMp3, toPhoto, transcribe, makeClip, captionsOn, stopWorker } from './lib/media.js';
+
+const kdf = promisify(scrypt), now = () => Date.now(), sha = s => createHash('sha256').update(s).digest('hex');
+const id = () => randomBytes(8).toString('hex');
+const file = (kind, n) => join(C.DATA, kind, n);
+class Fail extends Error { constructor(status, msg) { super(msg); this.status = status; } }
+const need = (ok, status, msg) => { if (!ok) throw new Fail(status, msg); };
+
+// ---- request helpers ----
+async function json(req) {
+  let s = ''; for await (const d of req) { s += d; need(s.length < 2e4, 413, 'That is too long.'); }
+  try { const v = JSON.parse(s || '{}'); return v && typeof v === 'object' ? v : {}; } catch { throw new Fail(400, 'Bad request.'); }
+}
+async function save(req, max) {
+  const path = file('tmp', id()); let n = 0;
+  const cap = new Transform({ transform(d, _, cb) { n += d.length; cb(n > max ? new Fail(413, 'That file is too big.') : null, d); } });
+  try { await pipeline(req, cap, createWriteStream(path)); } catch (e) { rmSync(path, { force: true }); throw e; }
+  return path;
+}
+const str = (v, max) => (typeof v === 'string' ? v : '').replace(/[\u0000-\u001f\u007f]/g, ' ').trim().slice(0, max);
+const ipOf = req => (C.TRUST_PROXY && req.headers['x-forwarded-for']?.split(',').pop().trim()) || req.socket.remoteAddress;
+const hits = new Map();
+function limit(key, max, ms) {
+  const t = now(), a = (hits.get(key) || []).filter(x => x > t - ms);
+  need(a.length < max, 429, 'Too many tries. Wait a few minutes.');
+  a.push(t); hits.set(key, a);
+}
+setInterval(() => { const t = now() - 864e5; for (const [k, a] of hits) if (a.at(-1) < t) hits.delete(k); run('DELETE FROM sessions WHERE expires<?', now()); }, 36e5).unref();
+
+const cookie = (v, age) => `sid=${v}; Path=/; HttpOnly; SameSite=Lax; Max-Age=${age}${C.PUBLIC_URL.startsWith('https:') ? '; Secure' : ''}`;
+function login(res, user) {
+  const t = randomBytes(32).toString('hex');
+  run('INSERT INTO sessions VALUES(?,?,?)', sha(t), user, now() + 90 * 864e5);
+  res.setHeader('Set-Cookie', cookie(t, 90 * 86400));
+}
+const sid = req => /(?:^|;\s*)sid=([0-9a-f]{64})/.exec(req.headers.cookie || '')?.[1];
+const whoami = req => { const t = sid(req); return t && get('SELECT u.* FROM sessions s JOIN users u ON u.id=s.user WHERE s.token=? AND s.expires>?', sha(t), now()); };
+const hash = async (p, salt = randomBytes(16).toString('hex')) => `${salt}:${(await kdf(p, salt, 64)).toString('hex')}`;
+const DUMMY = await hash('x');
+
+// ---- shapes sent to the client ----
+const person = (u, me) => ({
+  username: u.username, name: u.name, color: C.colorOf(u.username), photo: u.photo ? `/photo/${u.username}.jpg?v=${u.photo}` : null,
+  you: u.id === me.id, following: !!get('SELECT 1 FROM follows WHERE a=? AND b=?', me.id, u.id), followsYou: !!get('SELECT 1 FROM follows WHERE a=? AND b=?', u.id, me.id),
+});
+const NOTE = `SELECT n.*, c.slug cslug, c.name cname,
+ (SELECT count(*) FROM laughs WHERE note=n.id) laughs,
+ EXISTS(SELECT 1 FROM laughs WHERE note=n.id AND user=:me) laughed,
+ EXISTS(SELECT 1 FROM heard WHERE note=n.id AND user=:me) heard,
+ (SELECT count(*) FROM notes r WHERE r.parent=n.id) replies
+ FROM notes n LEFT JOIN communities c ON c.id=n.community
+ WHERE NOT EXISTS(SELECT 1 FROM blocks b WHERE (b.a=:me AND b.b=n.user) OR (b.a=n.user AND b.b=:me))
+ AND NOT EXISTS(SELECT 1 FROM reports p WHERE p.user=:me AND p.note=n.id) `;
+const view = (n, me) => ({
+  id: n.id, by: person(get('SELECT * FROM users WHERE id=?', n.user), me), parent: n.parent, title: n.title, prompt: n.prompt,
+  community: n.cslug ? { slug: n.cslug, name: n.cname } : null, seconds: n.seconds, peaks: JSON.parse(n.peaks), clipPeaks: JSON.parse(n.clip_peaks),
+  words: JSON.parse(n.words), captions: n.captions, created: n.created, laughs: n.laughs, laughed: !!n.laughed, heard: !!n.heard, replies: n.replies,
+  audio: `/audio/${n.id}.mp3`,
+});
+const notes = (me, rest, p = {}) => all(NOTE + rest, { me: me.id, ...p }).map(n => view(n, me));
+const oneNote = (me, nid) => { const [n] = notes(me, 'AND n.id=:nid', { nid }); need(n, 404, 'That memo is gone.'); return n; };
+const findUser = (me, username) => {
+  const u = get('SELECT * FROM users WHERE username=?', String(username).toLowerCase());
+  need(u && !get('SELECT 1 FROM blocks WHERE a=? AND b=?', u.id, me.id), 404, 'Nobody here by that name.'); return u;
+};
+const community = (c, me) => ({ slug: c.slug, name: c.name, about: c.about, members: get('SELECT count(*) n FROM members WHERE community=?', c.id).n, joined: !!get('SELECT 1 FROM members WHERE community=? AND user=?', c.id, me.id) });
+const findCommunity = slug => { const c = get('SELECT * FROM communities WHERE slug=?', slug); need(c, 404, 'No such community.'); return c; };
+const meView = u => ({ ...person(u, u), podcast: !!u.podcast, email: u.email, admin: !!C.ADMIN && u.username === C.ADMIN, feedUrl: `${C.PUBLIC_URL}/feed/${u.username}.xml` });
+const toggle = (table, cols, a, b, on) => on ? run(`INSERT OR IGNORE INTO ${table}(${cols}) VALUES(?,?)`, a, b) : run(`DELETE FROM ${table} WHERE ${cols.split(',').map(c => c + '=?').join(' AND ')}`, a, b);
+const like = q => '%' + q.replace(/[\\%_]/g, '\\$&') + '%';
+const dropFiles = n => { rmSync(file('audio', n + '.mp3'), { force: true }); rmSync(file('clips', n + '.mp4'), { force: true }); };
+function dropNote(nid) {
+  for (const r of all('WITH RECURSIVE t(id) AS (SELECT ? UNION SELECT n.id FROM notes n JOIN t ON n.parent=t.id) SELECT id FROM t', nid)) dropFiles(r.id);
+  run('DELETE FROM notes WHERE id=?', nid);
+}
+
+// ---- captions run after posting, so posting never waits ----
+async function caption(nid) {
+  try {
+    const words = await transcribe(nid, file('audio', nid + '.mp3'));
+    run("UPDATE notes SET words=?, caption=?, captions='ready' WHERE id=?", JSON.stringify(words), words.map(w => w[0]).join(' '), nid);
+  } catch (e) { console.error('captions failed', nid, e.message); run("UPDATE notes SET captions='failed' WHERE id=?", nid); }
+}
+const clipping = new Map();
+
+// ---- API ----
+const routes = [];
+const on = (method, path, fn, open) => routes.push({ method, re: new RegExp('^' + path.replace(/:\w+/g, '([\\w-]+)') + '$'), fn, open });
+
+on('POST', '/api/signup', async ({ req, res }) => {
+  limit('auth' + ipOf(req), 20, 6e5);
+  const b = await json(req), username = str(b.username, 40).toLowerCase(), name = str(b.name, 40);
+  need(/^[a-z0-9]{2,20}$/.test(username), 400, 'Usernames are 2 to 20 letters and numbers.');
+  need(name, 400, 'Add your name so friends recognise you.');
+  need(typeof b.password === 'string' && b.password.length >= 8 && b.password.length <= 200, 400, 'Use a password of at least 8 characters.');
+  const pass = await hash(b.password);
+  need(!get('SELECT 1 FROM users WHERE username=?', username), 409, 'That username is taken.');
+  login(res, run('INSERT INTO users(username,name,pass,created) VALUES(?,?,?,?)', username, name, pass, now()).lastInsertRowid);
+  return { me: meView(get('SELECT * FROM users WHERE username=?', username)) };
+}, true);
+on('POST', '/api/login', async ({ req, res }) => {
+  const b = await json(req), u = get('SELECT * FROM users WHERE username=?', str(b.username, 40).toLowerCase());
+  limit('auth' + ipOf(req), 20, 6e5);
+  const [salt, want] = (u?.pass || DUMMY).split(':'), got = (await hash(String(b.password || '').slice(0, 200), salt)).split(':')[1];
+  need(timingSafeEqual(Buffer.from(want), Buffer.from(got)) && u, 401, 'That username and password do not match.');
+  login(res, u.id); return { me: meView(u) };
+}, true);
+on('POST', '/api/logout', ({ req, res }) => { const t = sid(req); if (t) run('DELETE FROM sessions WHERE token=?', sha(t)); res.setHeader('Set-Cookie', cookie('', 0)); return {}; }, true);
+on('GET', '/api/me', ({ me }) => ({ app: C.APP_NAME, me: me ? meView(me) : null, prompt: C.promptFor() }), true);
+on('POST', '/api/me', async ({ req, me }) => {
+  const b = await json(req), name = b.name === undefined ? me.name : str(b.name, 40), email = b.email === undefined ? me.email : str(b.email, 120);
+  const podcast = b.podcast === undefined ? me.podcast : +!!b.podcast;
+  need(name, 400, 'Your name cannot be empty.');
+  need(!podcast || /^\S+@\S+\.\S+$/.test(email), 400, 'Spotify and Apple email you a code to confirm the show, so add an email.');
+  run('UPDATE users SET name=?, email=?, podcast=? WHERE id=?', name, email, podcast, me.id);
+  return { me: meView(get('SELECT * FROM users WHERE id=?', me.id)) };
+});
+on('POST', '/api/me/photo', async ({ req, me }) => {
+  const src = await save(req, 15e6);
+  try { await toPhoto(src, file('photos', me.id + '.jpg')); } catch { throw new Fail(400, 'That photo could not be read. Try a JPG or PNG.'); } finally { rmSync(src, { force: true }); }
+  run('UPDATE users SET photo=? WHERE id=?', now(), me.id);
+  for (const n of all('SELECT id FROM notes WHERE user=?', me.id)) rmSync(file('clips', n.id + '.mp4'), { force: true });
+  return { me: meView(get('SELECT * FROM users WHERE id=?', me.id)) };
+});
+on('DELETE', '/api/me', async ({ req, res, me }) => {
+  const b = await json(req), [salt, want] = me.pass.split(':');
+  limit('del' + me.id, 10, 6e5);
+  need((await hash(String(b.password || '').slice(0, 200), salt)).split(':')[1] === want, 401, 'That password is not right.');
+  for (const n of all('SELECT id FROM notes WHERE user=?', me.id)) dropNote(n.id);
+  rmSync(file('photos', me.id + '.jpg'), { force: true });
+  run('DELETE FROM users WHERE id=?', me.id); res.setHeader('Set-Cookie', cookie('', 0)); return {};
+});
+
+// Home: people you follow plus replies to you, unheard, oldest first. Nothing is ever added to fill it.
+on('GET', '/api/home', ({ me }) => ({
+  following: get('SELECT count(*) n FROM follows WHERE a=?', me.id).n,
+  notes: notes(me, `AND n.created>:since AND n.user<>:me AND NOT EXISTS(SELECT 1 FROM heard h WHERE h.user=:me AND h.note=n.id)
+   AND ((n.parent IS NULL AND n.user IN (SELECT b FROM follows WHERE a=:me)) OR n.parent IN (SELECT id FROM notes WHERE user=:me)) ORDER BY n.created`, { since: now() - C.HOME_DAYS * 864e5 }),
+}));
+// Everyone: the last day in time order, capped. No ranking.
+on('GET', '/api/everyone', ({ me }) => ({
+  notes: notes(me, `AND n.created>:since AND n.parent IS NULL AND n.user<>:me AND NOT EXISTS(SELECT 1 FROM heard h WHERE h.user=:me AND h.note=n.id) ORDER BY n.created DESC LIMIT ${C.EVERYONE_LIMIT}`, { since: now() - C.EVERYONE_HOURS * 36e5 }),
+}));
+on('GET', '/api/search', ({ me, url }) => {
+  const q = str(url.searchParams.get('q'), 60);
+  const P = 'SELECT * FROM users u WHERE NOT EXISTS(SELECT 1 FROM blocks b WHERE b.a=u.id AND b.b=:me) AND u.id<>:me AND ';
+  const people = q ? all(P + "(username LIKE :q ESCAPE '\\' OR name LIKE :q ESCAPE '\\') ORDER BY name LIMIT 30", { me: me.id, q: like(q) })
+    : all(P + '(u.id IN (SELECT b FROM follows WHERE a=:me) OR u.id IN (SELECT a FROM follows WHERE b=:me)) ORDER BY name LIMIT 200', { me: me.id });
+  return { people: people.map(u => person(u, me)), notes: q.length > 1 ? notes(me, "AND (n.caption LIKE :q ESCAPE '\\' OR n.title LIKE :q ESCAPE '\\') ORDER BY n.created DESC LIMIT 20", { q: like(q) }) : [] };
+});
+on('GET', '/api/u/:name', ({ me, p }) => {
+  const u = findUser(me, p[0]);
+  return { person: { ...person(u, me), blocked: !!get('SELECT 1 FROM blocks WHERE a=? AND b=?', me.id, u.id), followers: get('SELECT count(*) n FROM follows WHERE b=?', u.id).n, feedUrl: u.podcast ? meView(u).feedUrl : null },
+    notes: notes(me, 'AND n.user=:u AND n.parent IS NULL ORDER BY n.created DESC LIMIT 100', { u: u.id }) };
+});
+on('POST', '/api/u/:name/follow', async ({ req, me, p }) => {
+  const u = findUser(me, p[0]), b = await json(req); need(u.id !== me.id, 400, 'That is you.');
+  need(!b.on || !get('SELECT 1 FROM blocks WHERE a=? AND b=?', me.id, u.id), 400, 'Unblock them first.');
+  toggle('follows', 'a,b', me.id, u.id, b.on); return { person: person(u, me) };
+});
+on('POST', '/api/u/:name/block', async ({ req, me, p }) => {
+  const u = findUser(me, p[0]), b = await json(req); need(u.id !== me.id, 400, 'That is you.');
+  toggle('blocks', 'a,b', me.id, u.id, b.on);
+  if (b.on) run('DELETE FROM follows WHERE (a=? AND b=?) OR (a=? AND b=?)', me.id, u.id, u.id, me.id);
+  return {};
+});
+on('GET', '/api/communities', ({ me }) => ({ communities: all('SELECT * FROM communities ORDER BY name LIMIT 500').map(c => community(c, me)) }));
+on('POST', '/api/communities', async ({ req, me }) => {
+  const b = await json(req), name = str(b.name, 40), about = str(b.about, 140), slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  need(slug.length > 1, 400, 'Give it a name with letters or numbers.');
+  limit('community' + me.id, 5, 864e5);
+  need(!get('SELECT 1 FROM communities WHERE slug=?', slug), 409, 'There is already a community with that name.');
+  const c = run('INSERT INTO communities(slug,name,about,owner,created) VALUES(?,?,?,?,?)', slug, name, about, me.id, now()).lastInsertRowid;
+  toggle('members', 'community,user', c, me.id, true); return { community: community(findCommunity(slug), me) };
+});
+on('GET', '/api/c/:slug', ({ me, p }) => { const c = findCommunity(p[0]); return { community: community(c, me), notes: notes(me, 'AND n.community=:c ORDER BY n.created DESC LIMIT 100', { c: c.id }) }; });
+on('POST', '/api/c/:slug/join', async ({ req, me, p }) => { const c = findCommunity(p[0]); toggle('members', 'community,user', c.id, me.id, (await json(req)).on); return { community: community(c, me) }; });
+
+on('POST', '/api/notes', async ({ req, me, url }) => {
+  const q = url.searchParams, title = str(q.get('title'), 80), parent = q.get('parent') || null, slug = q.get('community');
+  limit('post' + me.id, 100, 864e5);
+  if (parent) { const n = oneNote(me, parent); need(!n.parent, 400, 'Reply to the first memo in the thread.'); }
+  let c = null;
+  if (slug) { c = findCommunity(slug); need(get('SELECT 1 FROM members WHERE community=? AND user=?', c.id, me.id), 403, 'Join the community before posting in it.'); }
+  const src = await save(req, 80e6), nid = id(), mp3 = file('audio', nid + '.mp3');
+  try {
+    let a; try { a = await toMp3(src, mp3); } catch (e) { console.error(e.message); throw new Fail(400, 'That audio could not be read.'); }
+    need(a.seconds >= C.MIN - 0.25, 400, `Memos start at ${C.MIN} seconds.`);
+    need(!parent || a.seconds <= C.FEED + 1.5, 400, `Replies stop at ${C.FEED} seconds.`);
+    run('INSERT INTO notes(id,user,parent,community,title,prompt,seconds,bytes,peaks,clip_peaks,captions,created) VALUES(?,?,?,?,?,?,?,?,?,?,?,?)',
+      nid, me.id, parent, c?.id ?? null, title, !parent && q.get('prompt') === '1' ? C.promptFor() : '', a.seconds, statSync(mp3).size, JSON.stringify(a.peaks), JSON.stringify(a.clipPeaks), captionsOn ? 'pending' : 'off', now());
+  } catch (e) { dropFiles(nid); throw e; } finally { rmSync(src, { force: true }); }
+  if (captionsOn) caption(nid);
+  return { note: oneNote(me, nid) };
+});
+on('GET', '/api/notes/:id', ({ me, p }) => ({ note: oneNote(me, p[0]), replies: notes(me, 'AND n.parent=:p ORDER BY n.created', { p: p[0] }) }));
+on('DELETE', '/api/notes/:id', ({ me, p }) => {
+  const n = get('SELECT * FROM notes WHERE id=?', p[0]); need(n, 404, 'That memo is gone.');
+  need(n.user === me.id || meView(me).admin, 403, 'You can only delete your own memos.'); dropNote(n.id); return {};
+});
+on('POST', '/api/notes/:id/heard', ({ me, p }) => { oneNote(me, p[0]); toggle('heard', 'user,note', me.id, p[0], true); return {}; });
+on('POST', '/api/notes/:id/laugh', async ({ req, me, p }) => { oneNote(me, p[0]); toggle('laughs', 'note,user', p[0], me.id, (await json(req)).on); const n = oneNote(me, p[0]); return { laughs: n.laughs, laughed: n.laughed }; });
+on('POST', '/api/notes/:id/report', async ({ req, me, p }) => { oneNote(me, p[0]); run('INSERT OR IGNORE INTO reports VALUES(?,?,?,?)', me.id, p[0], str((await json(req)).reason, 200), now()); return {}; });
+on('GET', '/api/reports', ({ me }) => { need(meView(me).admin, 403, 'Admins only.');
+  return { reports: all('SELECT n.id, n.caption, u.username, count(*) n, group_concat(r.reason, char(10)) reasons FROM reports r JOIN notes n ON n.id=r.note JOIN users u ON u.id=n.user GROUP BY n.id ORDER BY n DESC LIMIT 200') }; });
+// Fix a misheard caption. Timings are kept by spreading the new words over the old ones.
+on('POST', '/api/notes/:id/caption', async ({ req, me, p }) => {
+  const n = get('SELECT * FROM notes WHERE id=? AND user=?', p[0], me.id); need(n, 404, 'You can only edit your own captions.');
+  need(n.captions !== 'pending', 409, 'Captions are still being written. Try again in a moment.');
+  need(n.bytes < 5e6, 400, 'This memo is too long to edit here.');
+  const text = str((await json(req)).text, 18000).split(/\s+/).filter(Boolean), old = JSON.parse(n.words);
+  const at = i => old.length ? old[Math.min(old.length - 1, Math.floor(i * old.length / text.length))][1] : +(i * n.seconds / text.length).toFixed(2);
+  run("UPDATE notes SET words=?, caption=?, captions='ready' WHERE id=?", JSON.stringify(text.map((w, i) => [w, at(i)])), text.join(' '), n.id);
+  rmSync(file('clips', n.id + '.mp4'), { force: true });
+  return { note: oneNote(me, n.id) };
+});
+on('POST', '/api/notes/:id/clip', async ({ me, p }) => {
+  const n = get('SELECT * FROM notes WHERE id=? AND user=?', p[0], me.id); need(n, 404, 'You can only make clips of your own memos.');
+  need(n.captions !== 'pending', 409, 'Captions are still being written. Try again in a moment.');
+  const dst = file('clips', n.id + '.mp4'), photo = file('photos', me.id + '.jpg');
+  if (!existsSync(dst)) {
+    if (!clipping.has(n.id)) clipping.set(n.id, makeClip({ mp3: file('audio', n.id + '.mp3'), dst, username: me.username, name: me.name, words: JSON.parse(n.words), seconds: n.seconds, photo: me.photo && photo }).finally(() => clipping.delete(n.id)));
+    await clipping.get(n.id);
+  }
+  return { url: `/clip/${n.id}.mp4` };
+});
+
+// ---- podcast feed: memos over ten minutes, only for people who switched it on ----
+const x = s => String(s).replace(/[<>&"']/g, c => `&#${c.charCodeAt(0)};`);
+function rss(u) {
+  const eps = all('SELECT * FROM notes WHERE user=? AND parent IS NULL AND seconds>=? ORDER BY created DESC LIMIT 300', u.id, C.PODCAST), U = C.PUBLIC_URL;
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>${x(u.name)}</title><link>${U}/</link><language>en</language><description>${x(`Longer voice memos from ${u.name} on ${C.APP_NAME}.`)}</description>
+<atom:link href="${U}/feed/${u.username}.xml" rel="self" type="application/rss+xml"/><itunes:author>${x(u.name)}</itunes:author><itunes:owner><itunes:name>${x(u.name)}</itunes:name><itunes:email>${x(u.email)}</itunes:email></itunes:owner>
+<itunes:image href="${U}/cover.png"/><itunes:category text="Society &amp; Culture"><itunes:category text="Personal Journals"/></itunes:category><itunes:explicit>true</itunes:explicit>
+${eps.map(n => `<item><title>${x(n.title || 'Memo from ' + new Date(n.created).toUTCString().slice(5, 16))}</title><description>${x(n.caption.slice(0, 3000) || n.title || u.name)}</description><guid isPermaLink="false">${n.id}</guid><pubDate>${new Date(n.created).toUTCString()}</pubDate><enclosure url="${U}/audio/${n.id}.mp3" length="${n.bytes}" type="audio/mpeg"/><itunes:duration>${Math.round(n.seconds)}</itunes:duration></item>`).join('\n')}
+</channel></rss>`;
+}
+
+// ---- files ----
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.png': 'image/png', '.ttf': 'font/ttf', '.jpg': 'image/jpeg', '.mp3': 'audio/mpeg', '.mp4': 'video/mp4', '.txt': 'text/plain' };
+const PAGES = { '/': 'index.html', '/app.js': 'app.js', '/app.css': 'app.css', '/cover.png': 'cover.png', '/fonts/Gabarito.ttf': 'fonts/Gabarito.ttf' };
+function send(req, res, path, headers = {}) {
+  let s; try { s = statSync(path); } catch { throw new Fail(404, 'Not found.'); }
+  const h = { 'Content-Type': TYPES[extname(path)], 'Accept-Ranges': 'bytes', ...headers };
+  const m = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || '');
+  let a = 0, b = s.size - 1, code = 200;
+  if (m && (m[1] || m[2])) {
+    if (m[1]) { a = +m[1]; if (m[2]) b = Math.min(b, +m[2]); } else a = Math.max(0, s.size - m[2]);
+    if (a > b) { res.writeHead(416, { 'Content-Range': `bytes */${s.size}` }); return res.end(); }
+    code = 206; h['Content-Range'] = `bytes ${a}-${b}/${s.size}`;
+  }
+  h['Content-Length'] = b - a + 1; res.writeHead(code, h);
+  if (req.method === 'HEAD') return res.end();
+  createReadStream(path, { start: a, end: b }).on('error', () => res.destroy()).pipe(res);
+}
+
+async function handle(req, res) {
+  const url = new URL(req.url, 'http://x'), path = url.pathname, read = req.method === 'GET' || req.method === 'HEAD';
+  res.setHeader('X-Content-Type-Options', 'nosniff'); res.setHeader('Referrer-Policy', 'same-origin'); res.setHeader('X-Frame-Options', 'DENY');
+  res.setHeader('Content-Security-Policy', "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'");
+  if (path.startsWith('/api/')) {
+    for (const r of routes) {
+      const m = r.method === req.method && r.re.exec(path); if (!m) continue;
+      if (!read) need(req.headers['x-app'] === '1', 403, 'Bad request.'); // other sites cannot send this header
+      const me = whoami(req); need(me || r.open, 401, 'Log in first.');
+      const body = JSON.stringify(await r.fn({ req, res, me, url, p: m.slice(1) }));
+      res.writeHead(200, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }); return res.end(body);
+    }
+    throw new Fail(404, 'Not found.');
+  }
+  need(read, 405, 'Not allowed.');
+  if (PAGES[path]) return send(req, res, join(C.ROOT, 'public', PAGES[path]), { 'Cache-Control': 'no-cache' });
+  let m;
+  if ((m = /^\/feed\/([a-z0-9]{2,20})\.xml$/.exec(path))) {
+    const u = get('SELECT * FROM users WHERE username=? AND podcast=1', m[1]); need(u, 404, 'No podcast here.');
+    res.writeHead(200, { 'Content-Type': 'application/rss+xml; charset=utf-8' }); return res.end(req.method === 'HEAD' ? '' : rss(u));
+  }
+  if ((m = /^\/audio\/([0-9a-f]{16})\.mp3$/.exec(path))) {
+    const open = get('SELECT 1 FROM notes n JOIN users u ON u.id=n.user WHERE n.id=? AND n.parent IS NULL AND n.seconds>=? AND u.podcast=1', m[1], C.PODCAST);
+    if (!open) { const me = whoami(req); need(me, 401, 'Log in first.'); oneNote(me, m[1]); }
+    return send(req, res, file('audio', m[1] + '.mp3'), { 'Cache-Control': 'private, max-age=86400' });
+  }
+  const me = whoami(req); need(me, 401, 'Log in first.');
+  if ((m = /^\/photo\/([a-z0-9]{2,20})\.jpg$/.exec(path))) return send(req, res, file('photos', findUser(me, m[1]).id + '.jpg'), { 'Cache-Control': 'private, max-age=86400' });
+  if ((m = /^\/clip\/([0-9a-f]{16})\.mp4$/.exec(path))) {
+    need(get('SELECT 1 FROM notes WHERE id=? AND user=?', m[1], me.id), 404, 'Not found.');
+    return send(req, res, file('clips', m[1] + '.mp4'), { 'Cache-Control': 'private, no-cache', ...(url.searchParams.has('save') && { 'Content-Disposition': `attachment; filename="${me.username}-memo.mp4"` }) });
+  }
+  throw new Fail(404, 'Not found.');
+}
+
+const server = http.createServer((req, res) => handle(req, res).catch(e => {
+  if (!e.status) console.error(e);
+  if (res.headersSent) return res.destroy();
+  res.writeHead(e.status || 500, { 'Content-Type': 'application/json', ...(req.complete ? {} : { Connection: 'close' }) });
+  res.end(JSON.stringify({ error: e.status ? e.message : 'Something broke on our side.' }));
+}));
+server.requestTimeout = 6e5;
+server.listen(C.PORT, () => console.log(`${C.APP_NAME} is on ${C.PUBLIC_URL} (captions ${captionsOn ? 'on' : 'off: run npm run model'})`));
+if (captionsOn) for (const n of all("SELECT id FROM notes WHERE captions='pending'")) caption(n.id);
+for (const s of ['SIGINT', 'SIGTERM']) process.on(s, () => { stopWorker(); server.close(); server.closeAllConnections(); process.exit(0); });

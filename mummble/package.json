@@ -1,0 +1,17 @@
+{
+  "name": "mummble",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "model": "sh scripts/get-model.sh",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "sherpa-onnx-node": "^2.0.4"
+  }
+}
