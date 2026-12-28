@@ -28,7 +28,7 @@
     "seconds": 63.088,
     "facebook_video_id": "1486826219752210",
     "facebook_url": "https://www.facebook.com/reel/1486826219752210/",
-    "status": "uploaded, verification pending"
+    "status": "ready and published"
   },
   "already_on_facebook_checked_this_run": [
     {
@@ -64,9 +64,14 @@
   },
   "youtube_long_check": {
     "newest_long_id": "tj2id5I19g8",
-    "title": "ONDAS GIGANTES EM NAZARÉ (quebrei a clavícula)",
-    "seconds": 1359,
-    "result": "blocked",
-    "note": "New long is not on Lucas Facebook. Drive folder RM-Monthly-Queue/Lucas is empty. Cloud yt-dlp hit the bot check. Playable 1080p and 720p streams returned HTTP 403 from this cloud machine. Do not fall back to the Mac. Next run should post this long only after the file is in Drive or a cloud download succeeds."
+    "title": "Quebrei a clavícula no primeiro swell da temporada em Nazaré",
+    "previous_title": "ONDAS GIGANTES EM NAZARÉ (quebrei a clavícula)",
+    "seconds": 1358.2,
+    "result": "posted",
+    "facebook_video_id": "2034347050566515",
+    "facebook_url": "https://www.facebook.com/reel/2034347050566515/",
+    "status": "uploaded, verification pending",
+    "drive_file_id": "1oFLIzeioLllSsNCvDLjaHfNNsphXi97m",
+    "note": "Posted from the Drive file in RM-Monthly-Queue/Lucas at native 1920x1080. Do not post tj2id5I19g8 again."
   }
 }
