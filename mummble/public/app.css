@@ -15,7 +15,7 @@
   --sheet:rgb(255 255 255/.86);--field:rgb(255 255 255/.7);
 }
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
-html,body{height:100%}
+html,body{height:100%;overflow:hidden}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.45 Gabarito,ui-rounded,system-ui,sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased;letter-spacing:-.005em}
 
 /* ---- living background: a slow aurora that leans toward whoever is talking, plus film grain ---- */
@@ -79,7 +79,7 @@ svg{width:22px;height:22px;fill:currentColor;flex:none}
 /* ---- app frame with a floating dock ---- */
 #app{height:100%}
 .shell{height:100%;position:relative}
-main{overflow-y:auto;height:100%;overscroll-behavior:contain;scrollbar-width:thin}
+main{overflow-y:auto;overflow-x:hidden;height:100%;overscroll-behavior:contain;scrollbar-width:thin}
 .brand{position:fixed;top:max(16px,env(safe-area-inset-top));left:20px;z-index:6;display:none}
 .dock{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:8;display:flex;align-items:center;gap:2px;padding:7px;border-radius:30px;background:var(--sheet);border:1px solid var(--edge);backdrop-filter:blur(28px) saturate(1.6);-webkit-backdrop-filter:blur(28px) saturate(1.6);box-shadow:0 20px 50px -12px rgb(0 0 0/.6),inset 0 1px 0 rgb(255 255 255/.06);width:min(calc(100% - 24px),440px);justify-content:space-between}
 .dock a{flex:1;display:grid;justify-items:center;gap:2px;padding:7px 4px 6px;font-size:11px;font-weight:650;text-decoration:none;color:var(--mute);border-radius:22px;transition:color .2s,background .2s;position:relative}
@@ -116,12 +116,13 @@ main{overflow-y:auto;height:100%;overscroll-behavior:contain;scrollbar-width:thi
 .lock{display:inline-flex;vertical-align:-2px;color:var(--mute)}.lock svg{width:16px;height:16px}
 
 /* ---- the feed: one person per screen ---- */
-.feed{height:100%;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none;position:relative}
+.feed{height:100%;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none;position:relative}
 .feed::-webkit-scrollbar{display:none}
-.card{height:100%;scroll-snap-align:start;scroll-snap-stop:always;position:relative;display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;gap:clamp(12px,2.4vh,24px);padding:calc(clamp(22px,3.4vh,38px) + env(safe-area-inset-top)) clamp(18px,6vw,72px) calc(var(--dock) + clamp(20px,3vh,32px));overflow:hidden;isolation:isolate}
+.card{height:100%;scroll-snap-align:start;scroll-snap-stop:always;position:relative;display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;gap:clamp(12px,2.4vh,24px);padding:calc(clamp(22px,3.4vh,38px) + env(safe-area-inset-top)) clamp(18px,6vw,72px) calc(var(--dock) + clamp(20px,3vh,32px));overflow:clip;isolation:isolate}
 .card::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(90% 60% at 15% 10%,color-mix(in oklab,var(--c) 34%,transparent),transparent 70%),radial-gradient(70% 50% at 95% 95%,color-mix(in oklab,var(--c) 18%,transparent),transparent 70%)}
 .shell.d .card{padding-top:calc(clamp(22px,3.4vh,38px) + 30px)}
 .card>*{width:100%;max-width:820px;margin-inline:auto}
+.card>.bars{width:auto}
 .bars{display:flex;gap:4px;position:absolute;top:calc(12px + env(safe-area-inset-top));left:clamp(18px,6vw,72px);right:clamp(18px,6vw,72px);max-width:820px;margin:auto}
 .shell.d .bars{top:40px}
 .bars i{flex:1;height:3px;border-radius:3px;background:var(--glass3);overflow:hidden}.bars i.done{background:var(--ink)}
@@ -145,8 +146,14 @@ main{overflow-y:auto;height:100%;overscroll-behavior:contain;scrollbar-width:thi
 .said{overflow-y:auto;font-weight:700;line-height:1.16;font-size:clamp(26px,min(7.4vw,5.2vh),54px);letter-spacing:-.03em;text-wrap:pretty;scrollbar-width:none}
 .said.mid{font-size:clamp(22px,min(6.2vw,4.2vh),42px)}.said.long{font-size:clamp(18px,min(4vw,2.8vh),28px);letter-spacing:-.015em}
 .said span{border-radius:8px;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:color .25s,background .25s}
-.card.playing .said span{color:var(--mute)}.card.playing .said span.past{color:var(--ink)}
-.said span.now{background:var(--c);color:#130c18!important;box-shadow:0 0 0 .1em var(--c),0 0 30px 2px color-mix(in oklab,var(--c) 60%,transparent)}
+/* while someone talks, each word fills from dim to bright at the pace they say it */
+.playing .said span{background:linear-gradient(90deg,var(--ink) 0 50%,color-mix(in oklab,var(--ink) 30%,transparent) 50% 100%);background-size:200.5% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;color:transparent;transition:background-position var(--d,.25s) linear,filter .4s}
+.playing .said span.past,.playing .said span.now{background-position:0 0}
+.playing .said span.now{filter:drop-shadow(0 0 12px color-mix(in oklab,var(--c) 75%,transparent))}
+.said.lines{display:grid;align-content:start;overflow:visible;font-size:clamp(30px,min(8.6vw,6vh),60px);line-height:1.12}
+.chunk{grid-area:1/1;margin:0;opacity:0;transform:translateY(16px);filter:blur(8px);transition:opacity .45s var(--ease),transform .6s var(--ease),filter .5s var(--ease);pointer-events:none}
+.chunk.on{opacity:1;transform:none;filter:none;pointer-events:auto}
+.chunk.more::after{content:"…";color:var(--mute)}
 .said p.note{font-size:18px;font-weight:500;color:var(--soft);letter-spacing:0}
 .ask{font-size:15px;font-weight:650;margin-bottom:10px;color:var(--soft);display:flex;gap:8px;align-items:center}
 .ask::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c);flex:none;box-shadow:0 0 10px var(--c)}
@@ -172,6 +179,19 @@ main{overflow-y:auto;height:100%;overscroll-behavior:contain;scrollbar-width:thi
 .row .said,.row .said.mid,.row .said.long{font-size:17px;font-weight:500;line-height:1.45;letter-spacing:0;max-height:4.4em;overflow:hidden}.row.open .said{max-height:none}
 .row .more{justify-self:start;min-height:36px;background:none;border:0;padding:0;color:var(--soft);text-decoration:underline}
 .flagged{font-size:13px;font-weight:650;color:var(--warn)}
+.text{display:flex;gap:12px;align-items:flex-start;animation:rise .4s var(--ease) both}.text .face{--s:40px}
+.bubble{background:var(--glass2);border:1px solid var(--edge);border-radius:6px 22px 22px 22px;padding:10px 14px;display:grid;gap:4px;max-width:min(100%,460px)}
+.bubble .meta{font-size:13px;color:var(--soft)}.bubble .meta a{font-weight:700;color:var(--ink);text-decoration:none}
+.bubble p{overflow-wrap:anywhere}.text.fresh .bubble{animation:pop .5s var(--spring)}
+.gif{display:block;width:100%;max-width:260px;border-radius:14px;margin-top:2px}
+.text .ic{width:36px;min-height:36px;margin-left:auto;flex:none}
+.ic{width:46px;padding:0;flex:none}
+.composer{position:sticky;bottom:calc(var(--dock) + 22px);display:flex;gap:8px;align-items:center;padding:8px;border-radius:30px;background:var(--sheet);border:1px solid var(--edge);backdrop-filter:blur(24px) saturate(1.4);-webkit-backdrop-filter:blur(24px) saturate(1.4);box-shadow:0 18px 40px -16px rgb(0 0 0/.6);flex-wrap:wrap}
+.composer input{flex:1;min-height:46px;border-radius:99px;background:var(--glass);width:auto}
+.composer .err{flex-basis:100%;padding:0 12px}
+.gifbtn{font-size:13px;font-weight:800;letter-spacing:.04em}
+.gifgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:52vh;overflow-y:auto;place-items:center}
+.gifpick{padding:0;min-height:0;border-radius:14px;overflow:hidden;width:100%;aspect-ratio:4/3;background:var(--glass)}.gifpick img{width:100%;height:100%;object-fit:cover;display:block}
 
 /* ---- profile ---- */
 .hero{display:grid;gap:16px;padding:24px;border-radius:30px;background:linear-gradient(160deg,color-mix(in oklab,var(--c) 30%,transparent),var(--glass) 60%);border:1px solid var(--edge)}

@@ -14,6 +14,7 @@ export const LEGAL_REVIEWED = process.env.LEGAL_REVIEWED === '1'; // hides the "
 export const MIN_AGE = +(process.env.MIN_AGE || 13);
 export const AUTO_HIDE = 3; // reports from different people before a memo is hidden until a moderator looks
 export const RESET_MINUTES = 60;
+export const GIPHY_KEY = process.env.GIPHY_API_KEY || ''; // a GIPHY key is meant to be used from the browser, so it is sent to logged-in people
 export const MIN = 3, FEED = 60, PODCAST = 600, MAX = 3600; // seconds
 export const HOME_DAYS = 7, EVERYONE_HOURS = 24, EVERYONE_LIMIT = 30;
 export const COLORS = ['#ff7f5c', '#ffcb3d', '#8ed2ff', '#c8b1ff', '#ff9fca', '#7bdcb5', '#ffb071'];

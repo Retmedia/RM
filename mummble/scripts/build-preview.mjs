@@ -7,7 +7,7 @@ const R = join(dirname(fileURLToPath(import.meta.url)), '..'), out = process.arg
 const b64 = (f, type) => `data:${type};base64,${readFileSync(f).toString('base64')}`;
 const css = readFileSync(join(R, 'public/app.css'), 'utf8').replace('url(fonts/Gabarito.ttf)', `url(${b64(join(R, 'public/fonts/Gabarito.ttf'), 'font/ttf')})`);
 const audio = Object.fromEntries(readdirSync(join(R, 'demo/audio')).filter(f => f.endsWith('.mp3')).map(f => [f.slice(0, -4), b64(join(R, 'demo/audio', f), 'audio/mpeg')]));
-const data = { notes: JSON.parse(readFileSync(join(R, 'demo/notes.json'), 'utf8')), audio, clip: b64(join(R, 'demo/clip.mp4'), 'video/mp4') };
+const data = { notes: JSON.parse(readFileSync(join(R, 'demo/notes.json'), 'utf8')), audio, clip: b64(join(R, 'demo/clip.mp4'), 'video/mp4'), gifs: readdirSync(join(R, 'demo/gifs')).sort().map(f => b64(join(R, 'demo/gifs', f), 'image/gif')) };
 const js = s => s.replace(/<\/script/gi, '<\\/script');
 writeFileSync(out, `<!DOCTYPE html>
 <html lang="en" data-theme="dark"><head><meta charset="utf-8">

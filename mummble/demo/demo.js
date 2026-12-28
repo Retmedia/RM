@@ -11,7 +11,7 @@ const C = [{ slug: 'mma', name: 'MMA', about: 'Fight talk, before and after the 
 const META = { dana: ['dana', 5], marcus: ['marcus', 3.2], theo: ['theo', 2, { title: 'Something I changed my mind about' }], priya: ['priya', .6], jo: ['jo', 7, { community: C[0] }], sam: ['sam', 9], you: ['you', 20], reply: ['priya', 1, { parent: 'theo' }] };
 let notes = [], me = null, loaded;
 const load = () => loaded ||= (D.notes ? Promise.resolve(D.notes) : fetch('notes.json').then(r => r.json())).then(d => { notes = d.map(n => ({ id: n.key, by: U[META[n.key][0]], parent: null, title: '', prompt: '', community: null, captions: 'ready', heard: false, laughs: { dana: 4, theo: 6, you: 2 }[n.key] || 0, laughed: false, audio: D.audio?.[n.key] || `audio/${n.key}.mp3`, created: now - META[n.key][1] * H, seconds: n.seconds, peaks: n.peaks, clipPeaks: n.clipPeaks, words: n.words, ...META[n.key][2] })); });
-const out = n => ({ ...n, by: { ...n.by }, replies: notes.filter(r => r.parent === n.id).length });
+const out = n => ({ ...n, by: { ...n.by }, replies: notes.filter(r => r.parent === n.id).length + texts.filter(t => t.note === n.id).length });
 const fail = m => { throw new Error(m); }, get = id => notes.find(n => n.id === id) || fail('That memo is gone.');
 const newest = l => [...l].sort((a, b) => b.created - a.created).map(out), oldest = l => [...l].sort((a, b) => a.created - b.created).map(out);
 const visible = () => notes.filter(n => !n.by.blocked && !n.reported && !n.removed && (!n.by.private || n.by.following || n.by.you));
@@ -21,7 +21,10 @@ async function peaks(blob) {
   const bars = end => { const o = []; for (let i = 0; i < 56; i++) { let s = 0; const f = Math.floor(end * i / 56), t = Math.floor(end * (i + 1) / 56); for (let j = f; j < t; j += 8) s += d[j] ** 2; o.push(Math.sqrt(s / Math.max(1, (t - f) / 8))); } const m = Math.max(...o, .001); return o.map(v => Math.max(6, Math.round(v / m * 100))); };
   return { seconds: a.duration, peaks: bars(d.length), clipPeaks: bars(Math.min(d.length, 60 * a.sampleRate)) };
 }
+const GIFS = (D.gifs || ['g1', 'g2', 'g3', 'g4', 'g5', 'g6'].map(k => `gifs/${k}.gif`)).map((url, i) => ({ id: 'demo' + (i + 1) + 'gif', url, tags: ['lol funny laugh', 'same mood relatable', 'no way shock wow', 'yes win hype', 'big mood vibe', 'haha funny lol'][i] }));
+let texts = [];
 window.DEMO = {
+  gifs: q => GIFS.filter(g => !q || g.tags.includes(q.toLowerCase()) || q.toLowerCase().split(/\s+/).some(w => g.tags.includes(w))),
   note: 'Demo · sample people with computer voices · nothing leaves this tab',
   async api(method, path, b) {
     await load(); const url = new URL(path, 'http://x'), p = url.pathname.slice(5).split('/'), q = url.searchParams, V = visible();
@@ -31,6 +34,7 @@ window.DEMO = {
     if (p[0] === 'signup') { if (!b.terms) fail('Confirm you are 13 or older and agree to the terms.'); if (!/@/.test(b.email || '')) fail('Add your email. It is how you get back in if you forget your password.'); me = U.you; Object.assign(me, { name: b.name || me.name, onboarded: false }); return { me }; }
     if (p[0] === 'login') { me = U.you; me.onboarded = true; return { me }; }
     if (p[0] === 'password') { if (p[1] === 'forgot') return { sent: true }; if (p[1] === 'reset') fail('In the hosted app, the reset link arrives by email.'); return {}; }
+    if (p[0] === 'texts') { texts = texts.filter(t => t.id !== p[1]); return {}; }
     if (p[0] === 'suggest') return { people: Object.values(U).filter(u => !u.you && !u.following && !u.private && !u.blocked).map(u => ({ ...u })) };
     if (p[0] === 'requests') return method === 'GET' ? { people: [] } : { requests: 0 };
     if (p[0] === 'admin') { if (p[1] === 'queue') return { items: queue(), banned: [] }; const n = get(p[2]); if (b.action === 'dismiss') n.cleared = true; else if (b.action === 'remove') n.removed = true; else n.by.blocked = true; return {}; }
@@ -48,7 +52,8 @@ window.DEMO = {
       const n = { id: 'n' + notes.length + Date.now().toString(36), by: U.you, parent: q.get('parent') || null, title: q.get('title'), prompt: q.get('prompt') ? prompt : '', community: C.find(c => c.slug === q.get('community')) || null, captions: 'demo', words: [], heard: false, laughs: 0, laughed: false, audio: URL.createObjectURL(b), created: Date.now(), ...a }; notes.push(n); return { note: out(n) }; }
     const n = get(p[1]);
     if (method === 'DELETE') { notes = notes.filter(x => x !== n && x.parent !== n.id); return {}; }
-    if (!p[2]) return { note: out(n), replies: oldest(V.filter(r => r.parent === n.id)) };
+    if (!p[2]) return { note: out(n), replies: oldest(V.filter(r => r.parent === n.id)), texts: texts.filter(t => t.note === n.id) };
+    if (p[2] === 'texts') { if (!b.body && !b.gif) fail('Type something or pick a GIF.'); const g = GIFS.find(x => x.id === b.gif); const t = { id: 't' + texts.length, note: n.id, by: { ...me }, body: b.body || '', gif: g ? { id: g.id, url: g.url } : null, created: Date.now(), mine: true }; texts.push(t); return { text: t }; }
     if (p[2] === 'heard') { n.heard = true; return {}; }
     if (p[2] === 'report') { n.reported = true; return {}; }
     if (p[2] === 'laugh') { n.laughed = b.on; n.laughs += b.on ? 1 : -1; return { laughs: n.laughs, laughed: n.laughed }; }

@@ -61,6 +61,7 @@ const person = (u, me) => ({
 // Private accounts: only approved followers hear them, plus anyone they reply to.
 const CAN_HEAR = `au.banned=0 AND (au.private=0 OR au.id=:me OR EXISTS(SELECT 1 FROM follows f WHERE f.a=:me AND f.b=au.id) OR n.parent IN (SELECT id FROM notes WHERE user=:me))`;
 const NOTE = `SELECT n.*, c.slug cslug, c.name cname,
+ (SELECT count(*) FROM texts x WHERE x.note=n.id AND x.hidden=0) texts,
  (SELECT count(*) FROM laughs WHERE note=n.id) laughs,
  EXISTS(SELECT 1 FROM laughs WHERE note=n.id AND user=:me) laughed,
  EXISTS(SELECT 1 FROM heard WHERE note=n.id AND user=:me) heard,
@@ -71,7 +72,7 @@ const NOTE = `SELECT n.*, c.slug cslug, c.name cname,
 const view = (n, me) => ({
   id: n.id, by: person(get('SELECT * FROM users WHERE id=?', n.user), me), parent: n.parent, title: n.title, prompt: n.prompt,
   community: n.cslug ? { slug: n.cslug, name: n.cname } : null, seconds: n.seconds, peaks: JSON.parse(n.peaks), clipPeaks: JSON.parse(n.clip_peaks),
-  words: JSON.parse(n.words), captions: n.captions, created: n.created, laughs: n.laughs, laughed: !!n.laughed, heard: !!n.heard, replies: n.replies,
+  words: JSON.parse(n.words), captions: n.captions, created: n.created, laughs: n.laughs, laughed: !!n.laughed, heard: !!n.heard, replies: n.replies + (n.texts || 0),
   audio: `/audio/${n.id}.mp3`, ...(n.hidden && { hidden: true }),
 });
 const notes = (me, rest, p = {}) => all(NOTE + rest, { me: me.id, ...p }).map(n => view(n, me));
@@ -132,7 +133,7 @@ on('POST', '/api/login', async ({ req, res }) => {
   login(res, u.id); return { me: meView(u) };
 }, true);
 on('POST', '/api/logout', ({ req, res }) => { const t = sid(req); if (t) run('DELETE FROM sessions WHERE token=?', sha(t)); res.setHeader('Set-Cookie', cookie('', 0)); return {}; }, true);
-on('GET', '/api/me', ({ me }) => ({ app: C.APP_NAME, me: me ? meView(me) : null, prompt: C.promptFor(), minAge: C.MIN_AGE, mail: mailOn }), true);
+on('GET', '/api/me', ({ me }) => ({ app: C.APP_NAME, me: me ? meView(me) : null, prompt: C.promptFor(), minAge: C.MIN_AGE, mail: mailOn, giphy: me ? C.GIPHY_KEY : '' }), true);
 on('POST', '/api/me', async ({ req, me }) => {
   const b = await json(req), name = b.name === undefined ? me.name : str(b.name, 40), email = b.email === undefined ? me.email : str(b.email, 120).toLowerCase();
   const podcast = b.podcast === undefined ? me.podcast : +!!b.podcast, priv = b.private === undefined ? me.private : +!!b.private;
@@ -203,6 +204,7 @@ on('GET', '/api/me/export', ({ res, me }) => {
     following: all('SELECT u.username FROM follows f JOIN users u ON u.id=f.b WHERE f.a=?', me.id).map(r => r.username),
     followers: all('SELECT u.username FROM follows f JOIN users u ON u.id=f.a WHERE f.b=?', me.id).map(r => r.username),
     blocked: all('SELECT u.username FROM blocks b JOIN users u ON u.id=b.b WHERE b.a=?', me.id).map(r => r.username),
+    replies: all('SELECT id, note, body, gif, created FROM texts WHERE user=? ORDER BY created', me.id).map(t => ({ ...t, created: new Date(t.created).toISOString() })),
     memos: all('SELECT id, parent, title, prompt, seconds, caption, created FROM notes WHERE user=? ORDER BY created', me.id).map(n => ({ ...n, created: new Date(n.created).toISOString(), audio: `${C.PUBLIC_URL}/audio/${n.id}.mp3` })) };
 });
 
@@ -287,7 +289,39 @@ on('POST', '/api/notes', async ({ req, me, url }) => {
   if (captionsOn) caption(nid);
   return { note: oneNote(me, nid) };
 });
-on('GET', '/api/notes/:id', ({ me, p }) => ({ note: oneNote(me, p[0]), replies: notes(me, 'AND n.parent=:p ORDER BY n.created', { p: p[0] }) }));
+on('GET', '/api/notes/:id', ({ me, p }) => ({ note: oneNote(me, p[0]), replies: notes(me, 'AND n.parent=:p ORDER BY n.created', { p: p[0] }), texts: texts(me, p[0]) }));
+
+// ---- typed and GIF replies, next to voice replies ----
+const gifUrl = g => g ? `https://i.giphy.com/${g}.gif` : null;
+const textView = (t, me) => ({ id: t.id, by: person({ id: t.user, username: t.username, name: t.name, photo: t.photo, private: t.private }, me), body: t.body, gif: t.gif ? { id: t.gif, url: gifUrl(t.gif) } : null, created: t.created, mine: t.user === me.id, ...(t.hidden && { hidden: true }) });
+const texts = (me, nid) => all(`SELECT t.*, u.username, u.name, u.photo, u.private FROM texts t JOIN users u ON u.id=t.user
+  WHERE t.note=:nid AND u.banned=0 AND (t.hidden=0 OR t.user=:me)
+  AND NOT EXISTS(SELECT 1 FROM blocks b WHERE (b.a=:me AND b.b=t.user) OR (b.a=t.user AND b.b=:me))
+  AND NOT EXISTS(SELECT 1 FROM text_reports r WHERE r.user=:me AND r.text=t.id)
+  AND (u.private=0 OR u.id=:me OR EXISTS(SELECT 1 FROM follows f WHERE f.a=:me AND f.b=u.id) OR (SELECT user FROM notes WHERE id=:nid)=:me)
+  ORDER BY t.created LIMIT 500`, { me: me.id, nid }).map(t => textView(t, me));
+on('POST', '/api/notes/:id/texts', async ({ req, me, p }) => {
+  const n = oneNote(me, p[0]); need(!n.parent, 400, 'Reply to the first memo in the thread.');
+  limit('text' + me.id, 300, 864e5); limit('text-burst' + me.id, 20, 6e4);
+  const b = await json(req), body = str(b.body, 500), gif = typeof b.gif === 'string' ? b.gif : '';
+  need(body || gif, 400, 'Type something or pick a GIF.');
+  need(!gif || /^[A-Za-z0-9]{5,40}$/.test(gif), 400, 'That GIF could not be used.');
+  clean(body, 'reply');
+  const tid = id(); run('INSERT INTO texts(id,user,note,body,gif,created) VALUES(?,?,?,?,?,?)', tid, me.id, n.id, body, gif, now());
+  return { text: texts(me, n.id).find(t => t.id === tid) };
+});
+on('DELETE', '/api/texts/:id', ({ me, p }) => {
+  const t = get('SELECT t.*, n.user owner FROM texts t JOIN notes n ON n.id=t.note WHERE t.id=?', p[0]); need(t, 404, 'That reply is gone.');
+  need(t.user === me.id || t.owner === me.id || isAdmin(me), 403, 'You can only delete your own replies, or replies on your memo.'); // you control your own thread
+  run('DELETE FROM texts WHERE id=?', t.id); return {};
+});
+on('POST', '/api/texts/:id/report', async ({ req, me, p }) => {
+  const t = get('SELECT * FROM texts WHERE id=?', p[0]); need(t, 404, 'That reply is gone.'); need(t.user !== me.id, 400, 'That is your own reply.');
+  oneNote(me, t.note); limit('report' + me.id, 30, 864e5);
+  run('INSERT OR IGNORE INTO text_reports VALUES(?,?,?,?)', me.id, t.id, str((await json(req)).reason, 200), now());
+  if (get('SELECT count(*) n FROM text_reports WHERE text=?', t.id).n >= C.AUTO_HIDE) run('UPDATE texts SET hidden=1 WHERE id=?', t.id);
+  return {};
+});
 on('DELETE', '/api/notes/:id', ({ me, p }) => {
   const n = get('SELECT * FROM notes WHERE id=?', p[0]); need(n, 404, 'That memo is gone.');
   need(n.user === me.id || isAdmin(me), 403, 'You can only delete your own memos.'); dropNote(n.id); return {};
@@ -309,7 +343,18 @@ on('GET', '/api/admin/queue', ({ me }) => { admin(me);
     (SELECT count(*) FROM reports r WHERE r.note=n.id) reports, (SELECT group_concat(reason, char(10)) FROM reports r WHERE r.note=n.id) reasons
     FROM notes n JOIN users u ON u.id=n.user WHERE u.banned=0 AND (n.flag<>'' OR n.hidden=1 OR EXISTS(SELECT 1 FROM reports r WHERE r.note=n.id))
     ORDER BY n.hidden DESC, reports DESC, n.created DESC LIMIT 200`).map(r => ({ ...r, hidden: !!r.hidden, audio: `/audio/${r.id}.mp3` })),
+    texts: all(`SELECT t.id, t.body, t.gif, t.hidden, t.created, u.username, u.name, (SELECT count(*) FROM text_reports r WHERE r.text=t.id) reports,
+      (SELECT group_concat(reason, char(10)) FROM text_reports r WHERE r.text=t.id) reasons FROM texts t JOIN users u ON u.id=t.user
+      WHERE u.banned=0 AND (t.hidden=1 OR EXISTS(SELECT 1 FROM text_reports r WHERE r.text=t.id)) ORDER BY t.hidden DESC, reports DESC LIMIT 200`).map(t => ({ ...t, hidden: !!t.hidden, gif: gifUrl(t.gif) })),
     banned: all('SELECT username, name FROM users WHERE banned=1 ORDER BY username LIMIT 200') }; });
+on('POST', '/api/admin/texts/:id', async ({ req, me, p }) => { admin(me);
+  const t = get('SELECT * FROM texts WHERE id=?', p[0]); need(t, 404, 'That reply is gone.'); const a = (await json(req)).action;
+  if (a === 'dismiss') { run('DELETE FROM text_reports WHERE text=?', t.id); run('UPDATE texts SET hidden=0 WHERE id=?', t.id); }
+  else if (a === 'remove') run('DELETE FROM texts WHERE id=?', t.id);
+  else if (a === 'ban') ban(t.user);
+  else throw new Fail(400, 'Pick dismiss, remove or ban.');
+  return {};
+});
 // dismiss: it is fine, clear reports and show it again. remove: delete it. ban: suspend the author.
 on('POST', '/api/admin/notes/:id', async ({ req, me, p }) => { admin(me);
   const n = get('SELECT * FROM notes WHERE id=?', p[0]); need(n, 404, 'That memo is gone.'); const a = (await json(req)).action;
@@ -382,7 +427,7 @@ function send(req, res, path, headers = {}) {
 async function handle(req, res) {
   const url = new URL(req.url, 'http://x'), path = url.pathname, read = req.method === 'GET' || req.method === 'HEAD';
   res.setHeader('X-Content-Type-Options', 'nosniff'); res.setHeader('Referrer-Policy', 'same-origin'); res.setHeader('X-Frame-Options', 'DENY');
-  res.setHeader('Content-Security-Policy', "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'");
+  res.setHeader('Content-Security-Policy', "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.giphy.com; connect-src 'self' https://api.giphy.com; media-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'");
   res.setHeader('Permissions-Policy', 'microphone=(self), camera=(), geolocation=()');
   if (C.PUBLIC_URL.startsWith('https:')) res.setHeader('Strict-Transport-Security', 'max-age=31536000');
   if (path.startsWith('/api/')) {

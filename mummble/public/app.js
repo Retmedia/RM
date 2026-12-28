@@ -2,7 +2,7 @@
 const FEED = 60, MIN = 3, $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const app = $('#app'), audio = $('#player'), demo = window.DEMO, root = document.documentElement;
-let APP = 'Mummble', me = null, prompt = '', minAge = 13, store = new Map(), draw = 0;
+let APP = 'Mummble', me = null, prompt = '', minAge = 13, giphy = '', store = new Map(), draw = 0;
 
 // ---- look and feel ----
 const theme = localStorage.getItem('theme') || 'dark';
@@ -21,7 +21,7 @@ const ICON = {
   shield: 'M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5zm-1 14-4-4 1.4-1.4 2.6 2.6 5.6-5.6L18 9z',
   search: 'M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2m0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12',
   wave: 'M3 10h2v4H3zm4-3h2v10H7zm4-4h2v18h-2zm4 4h2v10h-2zm4 3h2v4h-2z',
-  moon: 'M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9', spark: 'M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z',
+  moon: 'M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9', spark: 'M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z', send: 'M3 20.5 21 12 3 3.5v6.6l12 1.9-12 1.9z',
 };
 const icon = n => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICON[n]}"/></svg>`;
 const logo = () => `<span class="logo"><span class="orb" aria-hidden="true"><i></i><i></i><i></i></span>${esc(APP)}</span>`;
@@ -51,9 +51,19 @@ const face = (p, link = true) => { const t = p.photo ? `<img src="${esc(p.photo)
 const locked = p => p.private ? `<span class="lock" title="Private account">${icon('lock')}</span>` : '';
 const wave = pk => `<div class="wave" data-a="seek">${pk.map((h, i) => `<i style="height:${h}%;--i:${i}"></i>`).join('')}</div>`;
 const playBar = (n, clip) => `<div class="play"><button data-a="play" aria-label="Play ${esc(n.by.name)}">${icon('play')}</button>${wave(clip ? n.clipPeaks : n.peaks)}<span class="time">${mmss(clip ? Math.min(FEED, n.seconds) : n.seconds)}</span></div>`;
+// In the feed, captions show a few words at a time, like subtitles, so a card never opens on a wall of text.
+const CHUNK = 10;
+function chunks(w) {
+  const out = []; let c = [];
+  for (const x of w) { c.push(x); if (c.length >= CHUNK || (c.length >= 4 && /[.?!]$/.test(x[0]))) { out.push(c); c = []; } }
+  if (c.length) out.push(c);
+  return out;
+}
+const spans = w => w.map(x => `<span data-t="${+x[1]}">${esc(x[0])}</span>`).join(' ');
 function said(n, clip) {
   const w = clip ? n.words.filter(x => x[1] < FEED) : n.words, len = w.reduce((s, x) => s + x[0].length + 1, 0);
-  const text = w.length ? w.map(x => `<span data-t="${+x[1]}">${esc(x[0])}</span>`).join(' ')
+  if (clip && w.length) return `<div class="said lines">${chunks(w).map((c, i, a) => `<p class="chunk${i ? '' : ' on'}${i < a.length - 1 && !/[.?!,]$/.test(c.at(-1)[0]) ? ' more' : ''}">${spans(c)}</p>`).join('')}</div>`;
+  const text = w.length ? spans(w)
     : `<p class="note">${{ pending: 'Writing the captions…', ready: 'No words in this one. Just listen.' }[n.captions] || (demo ? 'The hosted app writes captions here. The demo can’t.' : 'No captions for this memo.')}</p>`;
   return `<div class="said ${len > 420 ? 'long' : len > 190 ? 'mid' : ''}">${text}</div>`;
 }
@@ -75,6 +85,7 @@ const row = n => `<article class="row" style="--c:${n.by.color}" data-note="${n.
   ${n.hidden ? '<p class="flagged">Hidden from others while a moderator reviews it.</p>' : ''}
   ${n.title || n.prompt ? `<p class="ask" style="margin:0">${esc(n.title || n.prompt)}</p>` : ''}${playBar(n)}${said(n)}${n.words.length > 45 ? '<button class="more" data-a="open">Read it all</button>' : ''}${acts(n)}</article>`;
 const personLine = p => `<div class="line" data-user="${p.username}">${face(p)}<div><h3><a href="#u-${p.username}">${esc(p.name)}</a> ${locked(p)}</h3><p>@${p.username}${p.followsYou ? ' · follows you' : ''}</p></div>${followBtn(p)}</div>`;
+const textLine = (t, note) => `<div class="text${t.gif ? ' has-gif' : ''}" data-text="${t.id}" data-user="${t.by.username}">${face(t.by)}<div class="bubble"><p class="meta"><a href="#u-${t.by.username}">${esc(t.by.name)}</a> · ${ago(t.created)}</p>${t.hidden ? '<p class="flagged">Hidden while a moderator reviews it.</p>' : ''}${t.body ? `<p>${esc(t.body)}</p>` : ''}${t.gif ? `<img class="gif" src="${esc(t.gif.url)}" alt="GIF" loading="lazy">` : ''}</div><button class="quiet ic" data-a="tmore" data-mine="${t.mine ? 1 : ''}" data-owner="${note?.by.you ? 1 : ''}" aria-label="More options">•••</button></div>`;
 const empty = (glyph, h, p, b = '') => `<div class="locked">${glyph ? `<div class="glyph">${icon(glyph)}</div>` : ''}<h2>${h}</h2><p class="soft">${p}</p>${b ? `<div class="btns" style="justify-content:center">${b}</div>` : ''}</div>`;
 
 function shell(html, tab) {
@@ -99,14 +110,16 @@ const paint = () => {
   const old = $('.said .now', box);
   if (old !== w[k]) {
     old?.classList.remove('now'); w.forEach((x, i) => x.classList.toggle('past', i < k));
-    if (w[k]) { w[k].classList.add('now'); const s = $('.said', box); if (s.scrollHeight > s.clientHeight) s.scrollTo({ top: w[k].offsetTop - s.offsetTop - s.clientHeight / 2, behavior: 'smooth' }); }
+    if (w[k]) { w[k].style.setProperty('--d', Math.min(.9, Math.max(.12, (w[k + 1] ? +w[k + 1].dataset.t : +w[k].dataset.t + .4) - +w[k].dataset.t)).toFixed(2) + 's'); w[k].classList.add('now'); const s = $('.said', box); if (!s.classList.contains('lines') && s.scrollHeight > s.clientHeight) s.scrollTo({ top: w[k].offsetTop - s.offsetTop - s.clientHeight / 2, behavior: 'smooth' }); }
+    const show = (w[Math.max(k, 0)] || w[0])?.closest('.chunk'); // swap to the group of words being said
+    if (show && !show.classList.contains('on')) { $$('.chunk', box).forEach(c => c.classList.toggle('on', c === show)); }
   }
 };
 const heard = id => { const n = store.get(id); if (n && !n.heard && !n.by.you) { n.heard = true; POST(`/api/notes/${id}/heard`).catch(() => { n.heard = false; }); } };
 function tick() { paint(); if (box?.dataset.clip && audio.currentTime >= FEED && !audio.paused) { audio.pause(); heard(cur); paint(); } if (!audio.paused) draw = requestAnimationFrame(tick); }
 async function play(el, at) {
   const id = el.dataset.note, n = store.get(id);
-  if (box && box !== el) { const o = box; audio.pause(); if (o.dataset.clip && el.dataset.clip) heard(cur); /* swiping past counts, or the feed would never end */ box = o; paint(); o.classList.remove('playing'); $$('.now,.past', $('.said', o) || o).forEach(x => x.classList.remove('now', 'past')); }
+  if (box && box !== el) { const o = box; audio.pause(); if (o.dataset.clip && el.dataset.clip) heard(cur); /* swiping past counts, or the feed would never end */ box = o; paint(); o.classList.remove('playing'); $$('.now,.past', $('.said', o) || o).forEach(x => x.classList.remove('now', 'past')); $$('.chunk', o).forEach((c, i) => c.classList.toggle('on', !i)); }
   box = el; started = true; tint(n.by.color);
   if (cur !== id) { cur = id; audio.src = n.audio; }
   if (at !== undefined) { if (audio.readyState < 1) await new Promise(r => audio.addEventListener('loadedmetadata', r, { once: true })); audio.currentTime = at; }
@@ -172,7 +185,10 @@ const screens = {
   },
   async t(id) {
     const d = await GET('/api/notes/' + id); keep([d.note, ...d.replies]);
-    return () => { page(`<div class="head"><span class="eyebrow">Thread</span><h1>${d.note.by.you ? 'Your memo' : esc(d.note.by.name.split(' ')[0]) + '’s memo'}</h1></div>${row(d.note)}<div class="btns"><button class="hot" data-a="reply" data-id="${d.note.id}">${icon('mic')}Reply with your voice</button></div><div class="list">${d.replies.map(row).join('') || '<p class="soft">No replies yet. Be the first voice.</p>'}</div>`, 'home'); tint(d.note.by.color); };
+    const all = [...d.replies.map(n => [n.created, row(n)]), ...(d.texts || []).map(t => [t.created, textLine(t, d.note)])].sort((a, b) => a[0] - b[0]).map(x => x[1]);
+    return () => { page(`<div class="head"><span class="eyebrow">Thread</span><h1>${d.note.by.you ? 'Your memo' : esc(d.note.by.name.split(' ')[0]) + '’s memo'}</h1></div>${row(d.note)}
+      <div class="list" id="replies" data-note="${d.note.id}">${all.join('') || '<p class="soft" id="noreplies">No replies yet. Say something back with your voice, words or a GIF.</p>'}</div>
+      <form id="say" class="composer" data-note="${d.note.id}"><button type="button" class="ic hot" data-a="reply" data-id="${d.note.id}" aria-label="Reply with your voice">${icon('mic')}</button><input id="say-text" maxlength="500" autocomplete="off" placeholder="Reply…" enterkeyhint="send" aria-label="Type a reply"><button type="button" class="ic gifbtn" data-a="gifs" aria-label="Reply with a GIF">GIF</button><button class="ic main" aria-label="Send">${icon('send')}</button><p class="err" role="alert"></p></form>`, 'home'); tint(d.note.by.color); };
   },
   async you() {
     const d = await GET('/api/u/' + me.username); keep(d.notes); me = { ...me, ...d.person, requests: me.requests };
@@ -335,6 +351,14 @@ const act = {
     } finally { el.disabled = false; el.textContent = 'Make a video'; }
   },
   async share(el) { try { await navigator.share({ files: [el.closest('dialog').file] }); } catch (e) { if (e.name !== 'AbortError') toast('Sharing didn’t work. Save the video instead.'); } },
+  async gifs(el) {
+    const d = dialog(`<h2>Pick a GIF</h2><input id="gif-q" type="search" placeholder="Search GIFs" autocomplete="off" enterkeyhint="search"><div class="gifgrid" id="gif-grid"><div class="spin"></div></div><p class="mute" style="font-size:12px;text-align:center">${demo ? 'Sample GIFs for the demo' : 'Powered by GIPHY'}</p>`);
+    d.dataset.note = el.closest('form').dataset.note; findGifs('');
+  },
+  async pickgif(el) { const nid = $('dialog').dataset.note; $('dialog').close(); await sendText(nid, { gif: el.dataset.id }, el.dataset.url); },
+  tmore(el) { const l = el.closest('[data-text]'), d = dialog(`<h2>Reply</h2>${el.dataset.mine || el.dataset.owner || me.admin ? '<button data-a="tdelete" class="danger">Delete reply</button>' : ''}${el.dataset.mine ? '' : '<button data-a="treport">Report it</button>'}<button data-a="close" class="quiet">Never mind</button>`); d.dataset.text = l.dataset.text; },
+  async tdelete(el) { const id = el.closest('dialog').dataset.text; await api('DELETE', '/api/texts/' + id); $('dialog').close(); $(`[data-text="${id}"]`)?.remove(); toast('Reply deleted.'); },
+  async treport(el) { const id = el.closest('dialog').dataset.text; await POST(`/api/texts/${id}/report`, { reason: 'Reported from a thread' }); $('dialog').close(); $(`[data-text="${id}"]`)?.remove(); toast('Reported. You won’t see it again.'); },
   rec: startRec, stop() { rec?.stop(); }, again() { route(); }, retry() { route(); }, mode(el) { location.hash = ''; welcome(el.dataset.to); },
   photo() { $('#photo').click(); },
   'ob-next'() { onboarding(2); },
@@ -367,6 +391,7 @@ const forms = {
       : await POST(mode === 'signup' ? '/api/signup' : '/api/login', { username: $('#a-user').value, password: $('#a-pass').value, name: $('#a-name')?.value, email: $('#a-email')?.value, terms: $('#a-terms')?.checked });
     me = d.me; buzz(12); history.replaceState(null, '', location.pathname); route();
   },
+  async say(f) { const i = $('#say-text'), body = i.value.trim(); if (!body) return; await sendText(f.dataset.note, { body }); i.value = ''; },
   async newgroup() { const d = await POST('/api/communities', { name: $('#g-name').value, about: $('#g-about').value.replace(/\.$/, '') }); location.hash = 'c-' + d.community.slug; },
   async post() {
     const q = new URLSearchParams({ title: $('#p-title')?.value || '', community: $('#p-group')?.value || '', parent: target.reply?.id || '', prompt: $('#p-prompt')?.checked ? '1' : '' });
@@ -379,12 +404,30 @@ const forms = {
   async bye() { await api('DELETE', '/api/me', { password: $('#b-pass').value }); me = null; location.hash = ''; route(); },
 };
 document.addEventListener('submit', async e => { e.preventDefault(); const f = e.target, b = $('button:not([type=button])', f), err = $('.err', f), t = b.innerHTML; b.disabled = true; b.textContent = 'One moment…'; err.textContent = ''; try { await forms[f.id](f); } catch (x) { err.textContent = x.message; } b.disabled = false; b.innerHTML = t; });
+async function sendText(nid, body, url) {
+  const { text } = await POST(`/api/notes/${nid}/texts`, body); buzz();
+  if (url && !text.gif?.url) text.gif = { url };
+  $('#noreplies')?.remove(); const L = $('#replies'); if (!L) return;
+  L.insertAdjacentHTML('beforeend', textLine(text)); L.lastElementChild.classList.add('fresh'); L.lastElementChild.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+let gifSeq = 0;
+async function findGifs(q) {
+  const my = ++gifSeq, grid = $('#gif-grid'); if (!grid) return;
+  let list = [];
+  try {
+    if (demo) list = demo.gifs(q);
+    else if (giphy) { const r = await fetch(`https://api.giphy.com/v1/gifs/${q ? 'search' : 'trending'}?api_key=${encodeURIComponent(giphy)}&limit=24&rating=pg-13${q ? '&q=' + encodeURIComponent(q.slice(0, 50)) : ''}`); const j = await r.json(); list = (j.data || []).map(g => ({ id: g.id, url: g.images?.fixed_width?.url || g.images?.downsized?.url })).filter(g => g.url); }
+    else { grid.innerHTML = '<p class="soft">GIFs need a GIPHY key on the server (GIPHY_API_KEY).</p>'; return; }
+  } catch { if (my === gifSeq) grid.innerHTML = '<p class="soft">GIFs didn’t load. Try again.</p>'; return; }
+  if (my !== gifSeq || !$('#gif-grid')) return;
+  grid.innerHTML = list.map(g => `<button class="gifpick" data-a="pickgif" data-id="${esc(g.id)}" data-url="${esc(g.url)}" aria-label="Send this GIF"><img src="${esc(g.url)}" alt="" loading="lazy"></button>`).join('') || '<p class="soft">No GIFs match that.</p>';
+}
 async function waitCaptions(id) {
   for (let i = 0; i < 40; i++) { await new Promise(r => setTimeout(r, 1500)); let n; try { n = (await GET('/api/notes/' + id)).note; } catch { return; }
     if (n.captions !== 'pending') { store.set(id, n); const el = $(`.row[data-note="${id}"]`); if (el && box !== el) el.outerHTML = row(n); return; } }
 }
 let typing;
-document.addEventListener('input', e => { if (e.target.id === 'q') { clearTimeout(typing); const q = e.target.value.trim(); typing = setTimeout(async () => { try { const d = await GET('/api/search?q=' + encodeURIComponent(q)); if ($('#q')?.value.trim() === q) hits(d, q); } catch (x) { toast(x.message); } }, 200); } });
+document.addEventListener('input', e => { if (e.target.id === 'gif-q') { clearTimeout(typing); const q = e.target.value.trim(); typing = setTimeout(() => findGifs(q), 300); return; } if (e.target.id === 'q') { clearTimeout(typing); const q = e.target.value.trim(); typing = setTimeout(async () => { try { const d = await GET('/api/search?q=' + encodeURIComponent(q)); if ($('#q')?.value.trim() === q) hits(d, q); } catch (x) { toast(x.message); } }, 200); } });
 document.addEventListener('change', async e => {
   const f = e.target.files?.[0]; if (!f) return;
   if (e.target.id === 'file') { const a = new Audio(URL.createObjectURL(f)); a.onloadedmetadata = () => { if (a.duration < MIN) $('#recerr').textContent = 'Memos start at 3 seconds.'; else if (target.reply && a.duration > 61) $('#recerr').textContent = 'Replies stop at 60 seconds.'; else review(f, a.duration); }; a.onerror = () => $('#recerr').textContent = 'That file isn’t audio this browser can read.'; }
@@ -395,5 +438,5 @@ document.addEventListener('keydown', e => { if (!$('.feed') || $('dialog') || e.
 addEventListener('hashchange', route);
 matchMedia('(prefers-color-scheme: light)').addEventListener?.('change', () => { if ((localStorage.getItem('theme') || 'dark') === 'system') setTheme('system'); });
 app.innerHTML = '<div class="boot"><span class="logo" style="font-size:28px"><span class="orb" style="width:44px;height:44px"><i></i><i></i><i></i></span></span></div>';
-(async () => { try { const d = await GET('/api/me'); APP = d.app; me = d.me; prompt = d.prompt; minAge = d.minAge || 13; if (!demo) document.title = APP; route(); } catch (e) { app.innerHTML = `<p class="boot">${esc(e.message)}</p>`; } })();
+(async () => { try { const d = await GET('/api/me'); APP = d.app; me = d.me; prompt = d.prompt; minAge = d.minAge || 13; giphy = d.giphy || ''; if (!demo) document.title = APP; route(); } catch (e) { app.innerHTML = `<p class="boot">${esc(e.message)}</p>`; } })();
 }

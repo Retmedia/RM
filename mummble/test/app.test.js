@@ -207,3 +207,21 @@ test('new people get suggestions, onboarding flag, data export, legal pages and 
   for (const p of ['/terms', '/privacy', '/guidelines']) assert.match(await (await fetch(U + p)).text(), /Mummble/);
   assert.equal(await (await fetch(U + '/healthz')).text(), 'ok');
 });
+test('typed and GIF replies: filtered, counted, owner can clear their thread, reports hide them', async () => {
+  const zoe = await join_('zoe'), n = await post(zoe);
+  assert.equal((await call(ann, 'POST', `/api/notes/${n.id}/texts`, {})).status, 400);
+  assert.equal((await call(ann, 'POST', `/api/notes/${n.id}/texts`, { body: 'kys' })).status, 400);
+  assert.equal((await call(ann, 'POST', `/api/notes/${n.id}/texts`, { gif: '../evil' })).status, 400);
+  const t = (await call(ann, 'POST', `/api/notes/${n.id}/texts`, { body: 'Ha, same thing happened to me' })).d.text;
+  const g = (await call(bob, 'POST', `/api/notes/${n.id}/texts`, { gif: 'abc123XYZ' })).d.text;
+  assert.equal(t.body, 'Ha, same thing happened to me'); assert.equal(g.gif.url, 'https://i.giphy.com/abc123XYZ.gif');
+  const d = (await call(cat, 'GET', '/api/notes/' + n.id)).d;
+  assert.deepEqual(d.texts.map(x => x.id), [t.id, g.id]); assert.equal(d.note.replies, 2);
+  assert.equal((await call(bob, 'DELETE', '/api/texts/' + t.id)).status, 403);
+  assert.equal((await call(zoe, 'DELETE', '/api/texts/' + g.id)).status, 200); // the memo's owner can clear their thread
+  for (const w of [bob, cat, zoe]) await call(w, 'POST', `/api/texts/${t.id}/report`, { reason: 'Spam' });
+  assert.deepEqual((await call(bob, 'GET', '/api/notes/' + n.id)).d.texts, []);
+  assert.ok((await call(cat, 'GET', '/api/admin/queue')).d.texts.some(x => x.id === t.id && x.hidden));
+  await call(cat, 'POST', `/api/admin/texts/${t.id}`, { action: 'dismiss' });
+  assert.equal((await call(bob, 'GET', '/api/notes/' + n.id)).d.texts.length, 1);
+});

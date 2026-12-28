@@ -33,7 +33,10 @@ db.exec(`CREATE TABLE IF NOT EXISTS requests(a INTEGER NOT NULL REFERENCES users
 CREATE INDEX IF NOT EXISTS requests_b ON requests(b);
 CREATE TABLE IF NOT EXISTS resets(token TEXT PRIMARY KEY, user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, expires INTEGER NOT NULL);
 CREATE INDEX IF NOT EXISTS users_email ON users(email COLLATE NOCASE);
-CREATE INDEX IF NOT EXISTS notes_flag ON notes(flag) WHERE flag<>'' OR hidden=1;`);
+CREATE INDEX IF NOT EXISTS notes_flag ON notes(flag) WHERE flag<>'' OR hidden=1;
+CREATE TABLE IF NOT EXISTS texts(id TEXT PRIMARY KEY, user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, note TEXT NOT NULL REFERENCES notes ON DELETE CASCADE, body TEXT NOT NULL, gif TEXT NOT NULL DEFAULT '', hidden INTEGER NOT NULL DEFAULT 0, created INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS texts_note ON texts(note, created);
+CREATE TABLE IF NOT EXISTS text_reports(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, text TEXT NOT NULL REFERENCES texts ON DELETE CASCADE, reason TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY(user,text)) WITHOUT ROWID;`);
 const cache = new Map();
 const st = q => cache.get(q) || (cache.set(q, db.prepare(q)), cache.get(q));
 export const get = (q, ...a) => st(q).get(...a), all = (q, ...a) => st(q).all(...a), run = (q, ...a) => st(q).run(...a);
