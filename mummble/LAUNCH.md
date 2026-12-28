@@ -1,0 +1,21 @@
+# Launch checklist: the steps only you can do
+
+In the order I'd do them. Prices were checked on December 28, 2026 unless marked as an estimate.
+
+| # | Step | Cost | Why this order |
+|---|---|---|---|
+| 1 | **Pick the final name and check the trademark.** "Mumble" is a well-known voice chat app, so Mummble is risky. Search USPTO (tmsearch.uspto.gov) for the new name in classes 9 (apps) and 42 (online services), then have a trademark lawyer do a clearance search. | USPTO filing: $350 per class, so about $700 for classes 9 and 42. Lawyer search: estimate, ask for a quote. | Everything below (domain, email, store listings, legal pages) carries the name. Renaming later costs more. In the code it is one setting, `APP_NAME`. |
+| 2 | **Buy the domain** for the final name. | Estimate: $10 to $20 a year for a .com. | Needed for https, email and the podcast feed links. |
+| 3 | **Decide which company runs it.** RET Media LLC, or a new LLC for the app. | Your call; a new LLC has state filing fees. | The terms and privacy pages name the operator, and app store accounts need the legal entity. |
+| 4 | **Open a hosting account** with a server that has a disk that survives restarts. I'd use Fly.io: shared-cpu-1x with 1 GB RAM plus a 10 GB volume. The Dockerfile is ready but untested. | $6.70 a month for the server, $1.50 for 10 GB of disk, $0.02 per GB of traffic in North America. Captions used about 650 MB in my test, so if it runs out of memory, the 2 GB option is $13.39. | You need a live https address before email, phone testing or anything public. |
+| 5 | **Set up email** for password resets with Resend, and verify your domain there. | Free for 3,000 emails a month (100 a day). Pro is $20 a month for 50,000. | Without it, reset links only go to the server log. |
+| 6 | **Configure the server**: `PUBLIC_URL`, `RESEND_API_KEY`, `MAIL_FROM`, `OPERATOR`, `SUPPORT_EMAIL`. Make your own account first, then set `ADMIN` to that username so you get the Moderation screen. Turn on daily backups of the data disk. | Included above. | The README lists every setting. |
+| 7 | **Finish the legal pages.** Fill in the [brackets] in `lib/legal.js` (company, address, state, hosting and email providers), have a lawyer review the terms, privacy policy and community rules, then set `LEGAL_REVIEWED=1`. Ask them about: arbitration, California privacy law, and the legal duty to report child sexual abuse material to NCMEC if you ever find it. | Lawyer review: estimate, ask for a flat-fee quote. | They are drafts I wrote, not legal advice. |
+| 8 | **Register a DMCA agent** with the US Copyright Office (copyright.gov/dmca-directory) and put the name in the terms. | Small Copyright Office fee; I couldn't confirm the current amount. Renew every 3 years. | Protects you from liability for copyrighted music people upload. |
+| 9 | **Check the captions model license** (NVIDIA Parakeet TDT 110M) for commercial use. | Free to check. | The README flags this; I haven't confirmed the terms. |
+| 10 | **Test on real phones**: iPhone Safari and Android Chrome, over https. Record, play, swipe, reset a password. | Free. | I tested in a headless browser at iPhone size with a simulated mic, never on a physical phone. |
+| 11 | **Plan moderation.** Decide who checks the review queue every day and who answers the support email. | Your time. | Three reports hide a memo automatically, but someone has to decide what happens next. |
+| 12 | **Seed the first users.** Start with one friend group of 10 to 20 people who will each post every day for two weeks. | Free. | An empty feed kills a social app. Everyone will feel empty at first. |
+| 13 | **App Store and Google Play, only if going native.** Today it is a web app people can add to their home screen. Native apps need more work from me (a wrapper like Capacitor plus push notifications). | Apple: $99 a year (a company needs a free D-U-N-S number). Google: $25 once; new personal accounts must run a testing period before publishing. | Do this after the web version has real daily users. Apple requires report, block and a content filter for apps with user posts, and those are now built. |
+
+**Rough monthly running cost at launch:** about $8 to $15 (hosting) plus $0 (email), plus the domain. One-time: trademark filing (about $700 for two classes) and lawyer fees.

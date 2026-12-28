@@ -11,6 +11,7 @@ Needs Node 22.13+, `ffmpeg` and `curl`.
     npm start         # http://localhost:3000
 
 `npm test` runs the server tests. Without the model everything works except captions.
+`npm run preview` packs the clickable demo into one `preview.html` file.
 
 ## Rules built in
 
@@ -31,13 +32,30 @@ Spotify and Apple read podcast feeds. Each person submits their feed address onc
 - `DATA_DIR`: database, audio, photos and videos. Put it on a disk that survives restarts and back it up.
 - `ADMIN`: username that can review reports. Create that account before you set this.
 - `TRUST_PROXY=1`: set only behind a host that adds `X-Forwarded-For`.
+- `RESEND_API_KEY` and `MAIL_FROM` (for example `Mummble <hello@yourdomain.com>`): sends password reset emails through Resend. Without a key, reset links are printed in the server log.
+- `OPERATOR`, `SUPPORT_EMAIL`: your company name and contact email, shown in the terms and privacy pages.
+- `LEGAL_REVIEWED=1`: hides the "draft" banner on /terms, /privacy and /guidelines once a lawyer has checked them.
+- `MIN_AGE` (default 13), `BLOCKLIST` (extra comma-separated words for the filter), `BLOCKLIST_FILE`
 - `PORT`, `CAPTIONS=off`, `MODEL_DIR`
 
 Microphones only work over https (or on localhost).
 
-## Before strangers use it
+## Safety and accounts
 
-Not built: password reset, email verification, push notifications, private accounts, automatic moderation, terms and privacy pages. It runs on one machine with SQLite. That is fine for a first group, not for a big launch.
+| What | How it works |
+|---|---|
+| Sign up | Name, username, email, password, and a box confirming age (13+) and the terms. Then a two-step welcome: follow a few people, record a first memo. |
+| Password reset | "Forgot your password?" emails a one-use link that works for 60 minutes and logs out every other device. It answers the same way whether or not the account exists. |
+| Private accounts | Following becomes a request. Only approved followers hear you, your memos leave Everyone, and podcast feeds are off. Going public lets everyone waiting in. |
+| Reports | Six reasons. Three reports from different people hide a memo until a moderator looks. |
+| Word filter | `lib/filter.js` refuses slurs and threats in usernames, names, titles and group names (including spellings like n1gg3r or "k y s"), and flags captions for review. |
+| Moderation | The `ADMIN` account gets a Moderation screen: listen, then clear, remove, or suspend the author. Suspended people can't log in and their memos disappear. |
+| Rate limits | Sign ups, logins, resets, posts, follows, reports, laughs, searches, clips and photos are all capped per person or per IP. |
+| Privacy | Download my data (JSON), delete account, one login cookie, no trackers. |
+| Pages | `/terms`, `/privacy`, `/guidelines` are drafts in `lib/legal.js`. Fill the [brackets] and have a lawyer review them. |
+| Hosting | `/healthz` answers `ok` for uptime checks. |
+
+Still not built: email verification, push notifications, appeals inside the app, and native iPhone and Android apps (the web app can be added to a home screen). It runs on one machine with SQLite. That is fine for a first few thousand people, not for a big launch.
 
 ## Demo
 

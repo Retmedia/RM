@@ -9,7 +9,8 @@
   "scripts": {
     "start": "node server.js",
     "model": "sh scripts/get-model.sh",
-    "test": "node --test test/*.test.js"
+    "test": "node --test test/*.test.js",
+    "preview": "node scripts/build-preview.mjs"
   },
   "dependencies": {
     "sherpa-onnx-node": "^2.0.4"

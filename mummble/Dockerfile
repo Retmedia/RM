@@ -10,4 +10,5 @@ RUN mkdir -p /data && chown node:node /data
 ENV DATA_DIR=/data NODE_ENV=production
 USER node
 VOLUME /data
+HEALTHCHECK --interval=30s --timeout=5s CMD curl -fsS http://localhost:${PORT:-3000}/healthz || exit 1
 CMD ["node", "server.js"]
