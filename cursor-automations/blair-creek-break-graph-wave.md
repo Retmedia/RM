@@ -4,7 +4,7 @@
 **Desk:** CMO only. Do not touch CFO / CEO / other desks.  
 **Timer:** `cmo-blair-creek-break-2d` (live; subscription id assigned 2026-12-26).  
 **Schedule:** Every 2 days at 10:00 AM America/Los_Angeles (`0 18 */2 * *` UTC). One video per fire. Do not publish off-timer. First post is the next scheduled 10:00 AM PT slot after setup (no publish during setup).  
-**Failure:** Email Garrett at info@ using the glance format in [`daily-update-language.md`](daily-update-language.md).  
+**Failure:** Append a lane line to [`state/cmo-garrett-digest.json`](state/cmo-garrett-digest.json) and follow the one-digest / notified rules in [`daily-update-language.md`](daily-update-language.md).  
 **Identity:** Work as info@retmediaagency.com. Facebook Graph via Composio. Drive via Composio as info@.  
 **State:** [`state/blair-creek-break.json`](state/blair-creek-break.json)
 
@@ -12,11 +12,10 @@
 
 Follow [`daily-update-language.md`](daily-update-language.md). Tag: `[Blair Creek Break]`.
 
-- Commit / email subject examples:
+- Commit subject examples:
   - `[Blair Creek Break] Posted: <Title>`
-  - `[Blair Creek Break] Blocked: <short reason>`
   - `[Blair Creek Break] Queue empty: need next 15 videos in Drive`
-- Email body: 2 to 4 short plain-English lines (What / Why if blocked / Next step if needed). No jargon, no stack traces, no em dashes, no raw Drive or Graph ids in the subject.
+- Email: one Pacific-day digest only. Append one plain line for a post, a file-check failure, or a queue-empty need. Do not repeat the same Blocked reason every fire while it stays on the notified list.
 - If nothing posted and state did not change, skip a state-only commit. Still append the Notion one-liner.
 
 ## Goal
@@ -64,7 +63,7 @@ Index 1 publishes from whole-file Drive id `1Bv-4RAyEsZ7aKVypi0NjY1-vGfXLZOyk`. 
    - Email info@ with subject `[Blair Creek Break] Queue empty: need next 15 videos in Drive`.
    - Body: queue is empty; drop the next 15 masters + refreshed `manifest.json` into Drive folder Creek-Break; no Facebook post this run.
    - Update `last_run` in state, commit only if state notes changed, stop cleanly.
-5. **Live Facebook dedupe (mandatory before download):** list recent Page videos on `128821937198419` via `FACEBOOK_GET_PAGE_VIDEOS` (paginate). If the candidate `title` (normalized: lowercase, strip punctuation/extra spaces) is already live, treat as already posted: record the live Facebook video id in state, do **not** re-upload, email `[Blair Creek Break] Blocked: already live on Facebook` only if this was unexpected, stop for this fire.
+5. **Live Facebook dedupe (mandatory before download):** list recent Page videos on `128821937198419` via `FACEBOOK_GET_PAGE_VIDEOS` (paginate). If the candidate `title` (normalized: lowercase, strip punctuation/extra spaces) is already live, treat as already posted: record the live Facebook video id in state, do **not** re-upload, add a digest line only if this was unexpected and not already notified, stop for this fire.
 6. Download every id in that entry's `drive_file_ids` **in exact array order** via `GOOGLEDRIVE_DOWNLOAD_FILE`. Keep parts on local disk.
 7. Assemble with the helper:
    ```bash
@@ -74,7 +73,7 @@ Index 1 publishes from whole-file Drive id `1Bv-4RAyEsZ7aKVypi0NjY1-vGfXLZOyk`. 
      --expected-size <size_bytes> \
      --expected-sha256 <sha256>
    ```
-   The helper concatenates parts in the given order, then verifies exact `size_bytes` and `sha256`. On mismatch: abort, do not upload, email `[Blair Creek Break] Blocked: file check failed`, stop.
+   The helper concatenates parts in the given order, then verifies exact `size_bytes` and `sha256`. On mismatch: abort, do not upload, append a digest line for the file-check failure (once via the notified list), stop.
 8. Publish to Page `128821937198419` via Meta Graph / Composio `FACEBOOK_PUBLISH_PAGE_REEL` (or Page video publish when Reels reject the file). Pass the assembled local mp4. Set `title` and `description` to the exact manifest `title`. Prefer `video_state=PUBLISHED` for this lane (timer already owns the 10:00 AM PT cadence).
 9. Confirm live: non-error Graph response **and** a live Facebook video/post id readable back from Page videos/reels. If uncertain or timed out: **do not retry** until live preflight proves the first attempt did not land.
 10. Only after confirmed live:

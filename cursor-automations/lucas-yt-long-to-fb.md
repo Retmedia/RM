@@ -3,15 +3,15 @@
 **Status:** Cursor cloud timer on this Grok Build agent.  
 **Desk:** CMO only.  
 **Schedule:** Daily 8:00 AM America/Los_Angeles (check for new long uploads; post only when one exists).  
-**Failure:** Email Garrett at info@ using the glance format in [`daily-update-language.md`](daily-update-language.md).  
+**Failure:** Append a lane line to [`state/cmo-garrett-digest.json`](state/cmo-garrett-digest.json) and follow the one-digest / notified rules in [`daily-update-language.md`](daily-update-language.md).  
 **Identity:** Work as info@retmediaagency.com. Facebook Graph via Composio.
 
 ## Reporting
 
 Follow [`daily-update-language.md`](daily-update-language.md). Tag: `[Lucas FB]`.
 
-- Commit subject examples: `[Lucas FB] Nothing new to post`, `[Lucas FB] Posted: <Short Video Title>`, `[Lucas FB] Blocked: need video in Google Drive`.
-- Email subject matches the commit subject. Body: 2 to 4 short plain-English lines. No jargon, no em dashes, no raw YouTube ids in the subject.
+- Commit subject examples: `[Lucas FB] Nothing new to post`, `[Lucas FB] Posted: <Short Video Title>`.
+- Email: one Pacific-day digest only. Drive-first from `RM-Monthly-Queue/Lucas`. No paid proxy. No YouTube cookies. One yt-dlp attempt per run, then stop if blocked without a repeat email.
 - If nothing posted and state did not change, skip a state-only commit. Still append the Notion one-liner.
 
 ## Goal
@@ -29,7 +29,7 @@ When Lucas publishes a **new long YouTube video**, post that video to his Facebo
 1. List recent uploads (YouTube Data API preferred; yt-dlp flat playlist as fallback).
 2. Filter to new longs not already on Lucas Facebook (match title / video id in caption when present).
 3. If none, exit clean with Notion note "no new long".
-4. Do this job on the cloud machine only. Do not open or control Garrett's Mac screen. Download the public YouTube video with yt-dlp (best mp4). Keep native aspect for long-form Page video (do not force 1:1). Never sign into YouTube and never store cookies. If this cloud machine's yt-dlp is blocked by YouTube's bot check, use the cloud stream path and confirm a landscape file at least 1280x720 whose duration matches the YouTube video actually downloads here. If that cloud download fails, stop and email Garrett. Do not fall back to the Mac.
+4. Do this job on the cloud machine only. Do not open or control Garrett's Mac screen. Prefer Drive `RM-Monthly-Queue/Lucas`. Keep native aspect for long-form Page video (do not force 1:1). Never sign into YouTube and never store cookies. No paid proxy. If Drive has no master, try current yt-dlp with default clients **once**. If that hits the bot check or HTTP 403, stop for this run, record the block on the notified list, and do not fall back to the Mac.
 5. Upload as Facebook video/reel per Graph capability for long form. Set Graph `title` to the YouTube title and `description` to title + first paragraph (hashtags/view counts stripped). No em dashes. Never publish with empty title or Meta’s `TikTok video #<id>` placeholder.
 6. Verify published, capture link, Notion one-liner.
 

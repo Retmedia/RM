@@ -96,7 +96,9 @@
       "youtube_published_pt": "2026-12-23",
       "thumbnail_rule": "same YouTube/Drive sidecar thumbnail",
       "public_url": "https://open.spotify.com/episode/6t9Uvrzx60E0QRYvmf6HqH",
-      "facebook_video_ids": ["1883520912796654"],
+      "facebook_video_ids": [
+        "1883520912796654"
+      ],
       "drive_file_ids": {
         "mp4": "1I6RLjbvX0hs9kk9Rll9z7INCsYllEPM3",
         "thumb": "153kE3OFUwSqo6In86gWyjUl2gc4Y5-Iz"
@@ -115,7 +117,9 @@
       "youtube_published_pt": "2026-12-24",
       "thumbnail_rule": "same YouTube/Drive sidecar thumbnail",
       "public_url": "https://open.spotify.com/episode/3y7eIWIJgjnt93vEwlJkhR",
-      "facebook_video_ids": ["1941705440578509"],
+      "facebook_video_ids": [
+        "1941705440578509"
+      ],
       "drive_file_ids": {
         "mp4": "1UgOn14my5yXetPPh8sE8ICPIHO5-u_4u",
         "thumb": "1czuO3H0WT9ty4XGfMCoQLE0EsTXIyScS"
@@ -633,7 +637,9 @@
   "last_youtube_check": "oXW29iKz83k",
   "last_youtube_check_note": "2026-12-26 9:00 AM PT daily: no newer public long than oXW29iKz83k. oXW29iKz83k and backlog a4uvOhw7oU4 are still not on Skid Kids Spotify. Drive Blair monthly folder is empty. Staging folder has a4uv thumb and description only, no MP4. Cloud yt-dlp hit the bot check. TikHub listed 1280x720 and 1920x1080 streams, but downloads from this VM returned HTTP 403 because the URLs are IP locked. Progressive itag 18 is 640x360 and was rejected. Posted nothing. Next backlog stays a4uvOhw7oU4. Pending new long stays oXW29iKz83k. Did not post to Blair Facebook. Emailed info@.",
   "pending_new_long": {
-    "youtube_ids": ["oXW29iKz83k"],
+    "youtube_ids": [
+      "oXW29iKz83k"
+    ],
     "title": "King Tides and LARGE Waves Slam Northern California",
     "seconds": 1563,
     "youtube_published_pt": "2026-12-25",
@@ -713,5 +719,6 @@
     "wait_for_public_page": [],
     "files": {},
     "note": "YdW82RbOyas Drive master, thumbnail, and manifest deleted 2026-12-25 after public episode page returned 200."
-  }
+  },
+  "digest_note": "oXW29iKz83k and a4uvOhw7oU4 are already on the CMO notified list. Do not re-email the same Drive block until a master arrives or the reason changes."
 }

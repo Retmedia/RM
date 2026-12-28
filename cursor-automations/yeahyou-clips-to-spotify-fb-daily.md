@@ -3,15 +3,15 @@
 **Status:** Live recipe as of 2026-12-23. Cloud only. Do not open or control Garrett's Mac screen.  
 **Desk:** CMO only.  
 **Schedule:** Daily on timer `cmo-yeahyou-daily` (folded with the main-channel Facebook check).  
-**Failure:** Email Garrett at info@ using the glance format in [`daily-update-language.md`](daily-update-language.md).  
+**Failure:** Append a lane line to [`state/cmo-garrett-digest.json`](state/cmo-garrett-digest.json) and follow the one-digest / notified rules in [`daily-update-language.md`](daily-update-language.md). Do not send a separate Blocked email every day for the same missing clip.  
 **Identity:** Work as info@retmediaagency.com. Facebook Graph via Composio. Spotify for Creators as the **Yeah You Podcast** account (not Skid Kids / Ret Media Skid Kids show).
 
 ## Reporting
 
 Follow [`daily-update-language.md`](daily-update-language.md). Tag: `[Yeah You]`.
 
-- Commit subject examples: `[Yeah You] Nothing new to post`, `[Yeah You] Posted: <Short Video Title>`, `[Yeah You] Blocked: need video in Google Drive`.
-- Email subject matches the commit subject. Body: 2 to 4 short plain-English lines (What / Why if blocked / Next step if needed). No jargon, no raw stack traces, no em dashes, no raw YouTube ids in the subject.
+- Commit subject examples: `[Yeah You] Nothing new to post`, `[Yeah You] Posted: <Short Video Title>`.
+- Email: one Pacific-day digest only. Append one plain line when something posted or a **new** missing clip needs Drive. Do not re-email clips already on the notified list.
 - If nothing posted and state did not change, skip a state-only commit. Still append the Notion one-liner.
 
 ## Goal
@@ -49,7 +49,7 @@ Use the exact YouTube title and the same YouTube thumbnail (`maxresdefault` / `h
 3. List Spotify episode titles on show `6PSxU4X3JkRJu1qCAvvexg`. List Facebook Page videos/reels on `790379454169159`. Match by title (and length when titles were rewritten).
 4. Daily check first: any new midform missing from Spotify or Facebook posts on this run, newest first.
 5. Then post the next backlog item from `next_backlog` in the state file (one backlog midform per destination need, newest first). Prefer finishing both destinations for the same video before moving older.
-6. Download a landscape file at least 1280x720 with matching duration. Never sign into YouTube and never store cookies. If cloud yt-dlp is bot-blocked, use the cloud stream path (TikHub playable streams) and confirm the file actually downloads here before posting. Do not use a Facebook source copy. If the cloud download cannot produce that file, stop, email Garrett, and do not fall back to the Mac.
+6. Drive-first from `RM-Monthly-Queue/YeahYou`. Download a landscape file at least 1280x720 with matching duration. Never sign into YouTube and never store cookies. No paid proxy. If Drive has no master, try current yt-dlp with default clients **once**. If that hits the bot check or HTTP 403, stop for this run, record the block on the notified list, and do not fall back to the Mac.
 7. Spotify: upload as a video episode with the YouTube thumbnail. Facebook: publish as a Reel/video with Graph title and description = YouTube title.
 8. Verify both destinations when both were required. Append a Notion one-liner. Update the state queue.
 
