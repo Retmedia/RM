@@ -20,6 +20,20 @@ CREATE INDEX IF NOT EXISTS notes_community ON notes(community, created);
 CREATE TABLE IF NOT EXISTS heard(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, note TEXT NOT NULL REFERENCES notes ON DELETE CASCADE, PRIMARY KEY(user,note)) WITHOUT ROWID;
 CREATE TABLE IF NOT EXISTS laughs(note TEXT NOT NULL REFERENCES notes ON DELETE CASCADE, user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, PRIMARY KEY(note,user)) WITHOUT ROWID;
 CREATE TABLE IF NOT EXISTS reports(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, note TEXT NOT NULL REFERENCES notes ON DELETE CASCADE, reason TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY(user,note)) WITHOUT ROWID;`);
+// Columns and tables added after the first release. Safe to run on every start.
+const has = (t, c) => db.prepare(`PRAGMA table_info(${t})`).all().some(r => r.name === c);
+const add = (t, c, def) => { if (!has(t, c)) db.exec(`ALTER TABLE ${t} ADD COLUMN ${c} ${def}`); };
+add('users', 'private', 'INTEGER NOT NULL DEFAULT 0');
+add('users', 'banned', 'INTEGER NOT NULL DEFAULT 0');
+add('users', 'terms', 'INTEGER NOT NULL DEFAULT 0'); // when they agreed to the terms
+add('users', 'onboarded', 'INTEGER NOT NULL DEFAULT 1'); // accounts made before onboarding existed skip it
+add('notes', 'hidden', 'INTEGER NOT NULL DEFAULT 0'); // hidden by reports or a moderator, kept for review
+add('notes', 'flag', "TEXT NOT NULL DEFAULT ''"); // why the automatic filter wants a human to look
+db.exec(`CREATE TABLE IF NOT EXISTS requests(a INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, b INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, created INTEGER NOT NULL, PRIMARY KEY(a,b)) WITHOUT ROWID;
+CREATE INDEX IF NOT EXISTS requests_b ON requests(b);
+CREATE TABLE IF NOT EXISTS resets(token TEXT PRIMARY KEY, user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, expires INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS users_email ON users(email COLLATE NOCASE);
+CREATE INDEX IF NOT EXISTS notes_flag ON notes(flag) WHERE flag<>'' OR hidden=1;`);
 const cache = new Map();
 const st = q => cache.get(q) || (cache.set(q, db.prepare(q)), cache.get(q));
 export const get = (q, ...a) => st(q).get(...a), all = (q, ...a) => st(q).all(...a), run = (q, ...a) => st(q).run(...a);

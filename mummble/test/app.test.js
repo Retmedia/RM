@@ -11,12 +11,13 @@ const call = async (who, method, path, body, headers = { 'x-app': '1' }) => {
   const r = await fetch(U + path, { method, headers: { ...headers, ...(who && { cookie: who }) }, body: body instanceof Uint8Array ? body : body && JSON.stringify(body) });
   return { status: r.status, cookie: r.headers.get('set-cookie')?.split(';')[0], headers: r.headers, d: await r.json().catch(() => null) };
 };
-const join_ = async n => (await call('', 'POST', '/api/signup', { username: n, name: n, password: 'password1' })).cookie;
+let ip = 1;
+const join_ = async n => (await call('', 'POST', '/api/signup', { username: n, name: n, email: n + '@example.com', password: 'password1', terms: true }, { 'x-app': '1', 'x-forwarded-for': '10.0.0.' + ip++ })).cookie;
 const post = async (who, s = 4, q = '') => { const r = await call(who, 'POST', '/api/notes?' + q, tone(s)); assert.equal(r.status, 200, JSON.stringify(r.d)); return r.d.note; };
 const home = async w => (await call(w, 'GET', '/api/home')).d.notes.map(n => n.id);
 let ann, bob, cat;
 before(async () => {
-  srv = spawn('node', ['server.js'], { env: { ...process.env, DATA_DIR: join(dir, 'data'), PORT, PUBLIC_URL: U, ADMIN: 'cat' }, stdio: ['ignore', 'pipe', 'inherit'] });
+  srv = spawn('node', ['server.js'], { env: { ...process.env, DATA_DIR: join(dir, 'data'), MAIL_DIR: join(dir, 'mail'), TRUST_PROXY: '1', PORT, PUBLIC_URL: U, ADMIN: 'cat' }, stdio: ['ignore', 'pipe', 'inherit'] });
   await new Promise(r => srv.stdout.once('data', r));
   [ann, bob, cat] = [await join_('ann'), await join_('bob'), await join_('cat')];
 });
@@ -26,7 +27,11 @@ test('accounts: wrong password, duplicate, no session, cross-site post', async (
   assert.equal((await call('', 'POST', '/api/login', { username: 'ann', password: 'nope' })).status, 401);
   assert.equal((await call('', 'POST', '/api/login', { username: 'ghost', password: 'nope' })).status, 401);
   assert.equal((await call('', 'POST', '/api/login', { username: 'ANN', password: 'password1' })).status, 200);
-  assert.equal((await call('', 'POST', '/api/signup', { username: 'ann', name: 'x', password: 'password1' })).status, 409);
+  assert.equal((await call('', 'POST', '/api/signup', { username: 'ann', name: 'x', email: 'new@example.com', password: 'password1', terms: true })).status, 409);
+  assert.equal((await call('', 'POST', '/api/signup', { username: 'zed', name: 'x', email: 'ann@example.com', password: 'password1', terms: true })).status, 409);
+  assert.equal((await call('', 'POST', '/api/signup', { username: 'zed', name: 'x', password: 'password1', terms: true })).status, 400);
+  assert.equal((await call('', 'POST', '/api/signup', { username: 'zed', name: 'x', email: 'zed@example.com', password: 'password1' })).status, 400);
+  assert.equal((await call('', 'POST', '/api/login', { username: 'Ann@Example.com', password: 'password1' })).status, 200);
   assert.equal((await call('', 'GET', '/api/home')).status, 401);
   assert.equal((await call(ann, 'POST', '/api/logout', {}, {})).status, 403);
 });
@@ -62,8 +67,8 @@ test('groups need joining before posting', async () => {
 test('blocking hides both ways, including the audio file; reports reach the admin', async () => {
   const n = await post(ann);
   assert.equal((await call(cat, 'POST', `/api/notes/${n.id}/report`, { reason: 'Spam' })).status, 200);
-  assert.equal((await call(cat, 'GET', '/api/reports')).d.reports[0].id, n.id);
-  assert.equal((await call(bob, 'GET', '/api/reports')).status, 403);
+  assert.ok((await call(cat, 'GET', '/api/admin/queue')).d.items.some(i => i.id === n.id));
+  assert.equal((await call(bob, 'GET', '/api/admin/queue')).status, 403);
   await call(ann, 'POST', '/api/u/bob/block', { on: true });
   assert.equal((await fetch(U + n.audio, { headers: { cookie: bob } })).status, 404);
   assert.equal((await call(bob, 'GET', '/api/u/ann')).status, 404);
@@ -85,7 +90,7 @@ test('only 10+ minute memos go to the podcast feed, and only once switched on', 
   const short = await post(cat, 5), long = await post(cat, 605, 'title=Long%20%26%20loud');
   assert.equal((await fetch(U + '/feed/cat.xml')).status, 404);
   assert.equal((await fetch(U + long.audio)).status, 401);
-  assert.equal((await call(cat, 'POST', '/api/me', { podcast: true })).status, 400);
+  assert.equal((await call(cat, 'POST', '/api/me', { email: '' })).status, 400); // an account keeps its email
   await call(cat, 'POST', '/api/me', { podcast: true, email: 'cat@example.com' });
   const xml = await (await fetch(U + '/feed/cat.xml')).text();
   assert.ok(xml.includes(long.id) && !xml.includes(short.id) && xml.includes('Long &#38; loud'));
@@ -115,4 +120,90 @@ test('deleting an account removes its memos', async () => {
   assert.equal((await call(dan, 'DELETE', '/api/me', { password: 'password1' })).status, 200);
   assert.equal((await call(ann, 'GET', '/api/notes/' + n.id)).status, 404);
   assert.ok(!existsSync(join(dir, 'data/audio', n.id + '.mp3')));
+});
+
+const mails = () => readdirSync(join(dir, 'mail')).sort().map(f => JSON.parse(readFileSync(join(dir, 'mail', f))));
+const wait = ms => new Promise(r => setTimeout(r, ms));
+test('password reset by email: one use, logs out other devices, same answer for strangers', async () => {
+  const eve = await join_('eve');
+  assert.deepEqual((await call('', 'POST', '/api/password/forgot', { who: 'nobody' })).d, { sent: true });
+  assert.deepEqual((await call('', 'POST', '/api/password/forgot', { who: 'EVE@example.com' })).d, { sent: true });
+  await wait(100);
+  const m = mails().at(-1); assert.equal(m.to, 'eve@example.com');
+  const token = /#reset-([0-9a-f]{64})/.exec(m.text)[1];
+  assert.equal((await call('', 'POST', '/api/password/reset', { token, password: 'short' })).status, 400);
+  const r = await call('', 'POST', '/api/password/reset', { token, password: 'brandnew99' }); assert.equal(r.status, 200);
+  assert.equal((await call('', 'POST', '/api/password/reset', { token, password: 'again12345' })).status, 400);
+  assert.equal((await call(eve, 'GET', '/api/home')).status, 401); // old session is gone
+  assert.equal((await call('', 'POST', '/api/login', { username: 'eve', password: 'password1' })).status, 401);
+  assert.equal((await call('', 'POST', '/api/login', { username: 'eve', password: 'brandnew99' })).status, 200);
+  assert.equal((await call(r.cookie, 'POST', '/api/password/change', { old: 'wrong', password: 'another123' })).status, 401);
+  assert.equal((await call(r.cookie, 'POST', '/api/password/change', { old: 'brandnew99', password: 'another123' })).status, 200);
+});
+test('private accounts: followers ask first, strangers hear nothing, going public lets them in', async () => {
+  const pia = await join_('pia'), ray = await join_('ray'), sue = await join_('sue');
+  await call(pia, 'POST', '/api/me', { private: true });
+  const n = await post(pia);
+  assert.equal((await call(ray, 'GET', '/api/u/pia')).d.person.locked, true);
+  assert.deepEqual((await call(ray, 'GET', '/api/u/pia')).d.notes, []);
+  assert.ok(!(await call(ray, 'GET', '/api/everyone')).d.notes.some(x => x.id === n.id));
+  assert.equal((await fetch(U + n.audio, { headers: { cookie: ray } })).status, 404);
+  const f = await call(ray, 'POST', '/api/u/pia/follow', { on: true });
+  assert.equal(f.d.person.requested, true); assert.equal(f.d.person.following, false);
+  assert.deepEqual(await home(ray), []);
+  assert.equal((await call(pia, 'GET', '/api/me')).d.me.requests, 1);
+  assert.equal((await call(pia, 'GET', '/api/requests')).d.people[0].username, 'ray');
+  await call(pia, 'POST', '/api/requests/ray', { approve: true });
+  assert.deepEqual(await home(ray), [n.id]);
+  assert.ok(!(await call(ray, 'GET', '/api/everyone')).d.notes.some(x => x.id === n.id)); // still not public
+  await call(sue, 'POST', '/api/u/pia/follow', { on: true });
+  assert.equal((await call(pia, 'POST', '/api/me', { podcast: true })).status, 400);
+  await call(pia, 'POST', '/api/me', { private: false });
+  assert.deepEqual(await home(sue), [n.id]);
+});
+test('moderation: slurs refused, three reports hide a memo, moderator dismisses, removes and bans', async () => {
+  assert.equal((await call('', 'POST', '/api/signup', { username: 'n1gg3r', name: 'x', email: 'x@example.com', password: 'password1', terms: true }, { 'x-app': '1', 'x-forwarded-for': '10.0.1.1' })).status, 400);
+  const tom = await join_('tom'), uma = await join_('uma'), vic = await join_('vic');
+  assert.equal((await call(tom, 'POST', '/api/notes?title=' + encodeURIComponent('k y s'), tone(4))).status, 400);
+  const n = await post(tom);
+  for (const w of [uma, vic]) await call(w, 'POST', `/api/notes/${n.id}/report`, { reason: 'Spam' });
+  assert.ok((await call(ann, 'GET', '/api/everyone')).d.notes.some(x => x.id === n.id));
+  assert.equal((await call(tom, 'POST', `/api/notes/${n.id}/report`, { reason: 'Spam' })).status, 400); // not your own
+  await call(bob, 'POST', `/api/notes/${n.id}/report`, { reason: 'Spam' });
+  assert.ok(!(await call(ann, 'GET', '/api/everyone')).d.notes.some(x => x.id === n.id)); // hidden after 3
+  assert.equal((await call(tom, 'GET', '/api/notes/' + n.id)).d.note.hidden, true); // the author still sees it, marked
+  const q = (await call(cat, 'GET', '/api/admin/queue')).d.items.find(i => i.id === n.id);
+  assert.equal(q.hidden, true); assert.equal(q.reports, 3);
+  assert.equal((await fetch(U + n.audio, { headers: { cookie: cat } })).status, 200); // moderator can listen
+  await call(cat, 'POST', `/api/admin/notes/${n.id}`, { action: 'dismiss' });
+  assert.ok((await call(ann, 'GET', '/api/everyone')).d.notes.some(x => x.id === n.id));
+  const m = await post(tom);
+  await call(cat, 'POST', `/api/admin/notes/${m.id}`, { action: 'remove' });
+  assert.equal((await call(tom, 'GET', '/api/notes/' + m.id)).status, 404);
+  assert.equal((await call(cat, 'POST', '/api/admin/users/cat', { action: 'ban' })).status, 404);
+  await call(cat, 'POST', `/api/admin/notes/${n.id}`, { action: 'ban' });
+  assert.equal((await call(tom, 'GET', '/api/home')).status, 401);
+  assert.equal((await call('', 'POST', '/api/login', { username: 'tom', password: 'password1' })).status, 403);
+  assert.equal((await call(ann, 'GET', '/api/notes/' + n.id)).status, 404);
+  assert.equal((await call(ann, 'GET', '/api/u/tom')).status, 404);
+  await call(cat, 'POST', '/api/admin/users/tom', { action: 'unban' });
+  assert.equal((await call('', 'POST', '/api/login', { username: 'tom', password: 'password1' })).status, 200);
+});
+test('rate limits stop floods', async () => {
+  const wes = await join_('wes');
+  let last; for (let i = 0; i < 31; i++) last = await call(wes, 'POST', '/api/u/ann/follow', { on: i % 2 === 0 });
+  assert.equal(last.status, 200);
+  for (let i = 0; i < 6; i++) last = await call('', 'POST', '/api/password/forgot', { who: 'nobody' + i }, { 'x-app': '1', 'x-forwarded-for': '10.9.9.9' });
+  assert.equal(last.status, 429);
+});
+test('new people get suggestions, onboarding flag, data export, legal pages and health check', async () => {
+  const yan = await join_('yan');
+  const me = (await call(yan, 'GET', '/api/me')).d.me; assert.equal(me.onboarded, false);
+  assert.ok((await call(yan, 'GET', '/api/suggest')).d.people.length > 0);
+  assert.ok(!(await call(yan, 'GET', '/api/suggest')).d.people.some(p => p.private));
+  assert.equal((await call(yan, 'POST', '/api/me', { onboarded: true })).d.me.onboarded, true);
+  const n = await post(yan), ex = await call(yan, 'GET', '/api/me/export');
+  assert.equal(ex.d.account.email, 'yan@example.com'); assert.equal(ex.d.memos[0].id, n.id);
+  for (const p of ['/terms', '/privacy', '/guidelines']) assert.match(await (await fetch(U + p)).text(), /Mummble/);
+  assert.equal(await (await fetch(U + '/healthz')).text(), 'ok');
 });

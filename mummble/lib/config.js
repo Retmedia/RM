@@ -8,6 +8,12 @@ export const PORT = +(process.env.PORT || 3000);
 export const PUBLIC_URL = (process.env.PUBLIC_URL || `http://localhost:${PORT}`).replace(/\/$/, '');
 export const ADMIN = (process.env.ADMIN || '').toLowerCase(); // username that can review reports
 export const TRUST_PROXY = process.env.TRUST_PROXY === '1';
+export const OPERATOR = process.env.OPERATOR || '[Company legal name]'; // who runs the app, shown in the terms and privacy pages
+export const SUPPORT_EMAIL = process.env.SUPPORT_EMAIL || '[support email]';
+export const LEGAL_REVIEWED = process.env.LEGAL_REVIEWED === '1'; // hides the "draft" banner on the legal pages
+export const MIN_AGE = +(process.env.MIN_AGE || 13);
+export const AUTO_HIDE = 3; // reports from different people before a memo is hidden until a moderator looks
+export const RESET_MINUTES = 60;
 export const MIN = 3, FEED = 60, PODCAST = 600, MAX = 3600; // seconds
 export const HOME_DAYS = 7, EVERYONE_HOURS = 24, EVERYONE_LIMIT = 30;
 export const COLORS = ['#ff7f5c', '#ffcb3d', '#8ed2ff', '#c8b1ff', '#ff9fca', '#7bdcb5', '#ffb071'];
