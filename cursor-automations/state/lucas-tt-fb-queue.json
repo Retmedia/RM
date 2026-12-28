@@ -20,45 +20,47 @@
     "cloud_only": true,
     "no_mac_screen": true
   },
-  "run_date": "2026-12-27",
-  "run_note": "Daily timer 6:00 AM PT. Posted one clip. TikTok 7702233569346850049 Front flip training for big waves was missing from live reels, page videos, and the full scheduled queue. Duration-near reels, including 1121674500670692 and 2245728729315016, are different scenes. Do not post 7702233569346850049 again. New YouTube long ONDAS GIGANTES EM NAZARÉ (quebrei a clavícula) is not on Facebook. Cloud download failed and the Lucas Drive folder is empty, so the long was not posted.",
+  "run_date": "2026-12-28",
+  "run_note": "Daily timer 6:00 AM PT. Posted one clip. TikTok 7702549857927449862 and 7703324970058910982 were already on Facebook under different captions. TikTok 7703724177244638470 What’s your favorite wave? was missing from live reels, page videos, and the full scheduled queue. Do not post 7703724177244638470 again.",
   "posted_this_run": {
-    "tiktok_id": "7702233569346850049",
-    "caption": "Front flip training for big waves 😂",
-    "seconds": 15.023,
-    "facebook_video_id": "1165273923016698",
-    "facebook_url": "https://www.facebook.com/reel/1165273923016698/",
-    "status": "ready and published"
+    "tiktok_id": "7703724177244638470",
+    "caption": "What’s your favorite wave?",
+    "seconds": 63.088,
+    "facebook_video_id": "1486826219752210",
+    "facebook_url": "https://www.facebook.com/reel/1486826219752210/",
+    "status": "uploaded, verification pending"
   },
   "already_on_facebook_checked_this_run": [
     {
-      "tiktok_id": "7701110402481917236",
-      "facebook_video_id": "1901188040881596",
-      "seconds": 14.28,
-      "note": "Posted on 2026-12-26. Do not post again."
+      "tiktok_id": "7702233569346850049",
+      "facebook_video_id": "1165273923016698",
+      "seconds": 15.023,
+      "note": "Posted on 2026-12-27. Do not post again."
     },
     {
-      "facebook_video_id": "1121674500670692",
-      "seconds": 14.535,
-      "note": "I couldn't miss the flip training is a different clip from the Front flip TikTok."
+      "tiktok_id": "7702549857927449862",
+      "facebook_video_id": "1109837701831909",
+      "seconds": 12.792,
+      "note": "Sliding far for this one is already live as How far can I slide for a wave. Same footage. Do not post again."
     },
     {
-      "facebook_video_id": "2245728729315016",
-      "seconds": 16.533,
-      "note": "When you're late for the waves is a different clip from the Front flip TikTok."
+      "tiktok_id": "7703324970058910982",
+      "facebook_video_id": "2375013273234750",
+      "seconds": 22.035,
+      "note": "A small day in Nazaré could be a big day anywhere else is already live as Super fun session today with the @redbullsurfing crew. Same footage. Do not post again."
     }
   ],
   "dedupe_this_run": {
-    "reels_checked": 800,
-    "scheduled_posts_checked": 256,
-    "page_videos_checked": 1040,
+    "reels_checked": 750,
+    "scheduled_posts_checked": 240,
+    "page_videos_checked": 1100,
     "caption_hits_for_posted_clip": 0
   },
   "next_candidate_needs_same_video_check": {
-    "tiktok_id": "7702549857927449862",
-    "caption": "Sliding far for this one",
-    "seconds": 12,
-    "note": "Next newer TikTok after 7702233569346850049. Do not post until a fresh same-video check against live reels, page videos, and the full scheduled queue. Newer clips, including Christmas this year was different and Can't choose my favorite color, stay behind older unchecked clips."
+    "tiktok_id": "7704072105402453300",
+    "caption": "When you know the waves are firing!",
+    "seconds": 18.018,
+    "note": "Next newer TikTok after 7703724177244638470. Do not post until a fresh same-video check against live reels, page videos, and the full scheduled queue. Facebook often reuses Lucas clips under a different caption, so compare duration and footage. Newer clips stay behind older unchecked clips."
   },
   "youtube_long_check": {
     "newest_long_id": "tj2id5I19g8",
