@@ -55,7 +55,8 @@ Rules:
 3. **Body:** one plain-English line per lane that needs Garrett, or that posted. No jargon. No em dashes. No raw YouTube / Graph ids in the line (title words only).
 4. **If nothing posted and nothing new needs Garrett:** send **no email**. Still append the Notion one-liner for each lane that ran.
 5. **Who sends the digest:** the last CMO timer fire of that Pacific day that has something to say should send it (usually Nathan at 11:00 AM PT). Earlier lanes only append lines into `cmo-garrett-digest.json` for that day. If an earlier lane is the only one with news and later lanes have already finished with nothing to add, that earlier lane may send the digest once.
-6. Creek Break (every 2 days) uses the same digest file. If it posts or needs Garrett on a day with no other news, it may send the single digest for that day.
+6. **New day:** if `today_pacific` is an earlier date and `today_email_sent` is true, set `today_pacific` to today, clear `today_lines`, reset the counts to 0, and set `today_email_sent` to false before adding lines. If an earlier day still has unsent lines, carry them into today's digest.
+7. Creek Break (every 2 days) uses the same digest file. If it posts or needs Garrett on a day with no other news, it may send the single digest for that day.
 
 ## Notified list (no repeat Blocked emails)
 

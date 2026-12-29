@@ -119,19 +119,39 @@
       "title": "PUERTO ESCONDIDO BIGGEST SWELL IN 10 YEARS!",
       "facebook_video_id": "1477994707098112",
       "seconds": 2027.751
-    }
-  ],
-  "missing_facebook_newest_first": [
+    },
     {
       "youtube_id": "Pbhvs17DChE",
       "title": "THE STORM CLEARED AND THE WAVES ARRIVED!",
-      "seconds": 804
+      "facebook_video_id": "1091094333945070",
+      "facebook_url": "https://www.facebook.com/reel/1091094333945070/",
+      "seconds": 803.875,
+      "status": "published",
+      "published_at": "2026-12-09T04:01:45Z",
+      "note": "Already live on the Page. Do not post again."
     },
     {
       "youtube_id": "h0D9lXpFAuI",
       "title": "SURFING THE MENTAWAI ISLANDS NO CROWDS",
-      "seconds": 786
+      "facebook_video_id": "1450326908171148",
+      "facebook_url": "https://www.facebook.com/reel/1450326908171148/",
+      "seconds": 785.438,
+      "status": "published",
+      "published_at": "2026-12-10T04:01:42Z",
+      "note": "Already live on the Page. Do not post again."
     },
+    {
+      "youtube_id": "y-fjrICTRXQ",
+      "title": "SOLO SURFING A NEW WAVE ON A REMOTE ISLAND!",
+      "facebook_video_id": "1925494635131593",
+      "facebook_url": "https://www.facebook.com/reel/1925494635131593/",
+      "seconds": 1450.062,
+      "status": "published",
+      "published_at": "2026-12-13T15:06:57Z",
+      "note": "Already live on the Page. Do not post again."
+    }
+  ],
+  "missing_facebook_newest_first": [
     {
       "youtube_id": "-Cgm9_YHiH4",
       "title": "TEAHUPOO PADDLE SESSION WITH JOHN AND NATHAN FLORENCE September 16th, 2026",
@@ -146,11 +166,6 @@
       "youtube_id": "5pRGPsorknQ",
       "title": "TRYING WAVES IN THE QUIET CORNERS OF THE MENTAWAI",
       "seconds": 1467
-    },
-    {
-      "youtube_id": "y-fjrICTRXQ",
-      "title": "SOLO SURFING A NEW WAVE ON A REMOTE ISLAND!",
-      "seconds": 1450
     },
     {
       "youtube_id": "dGfUSHFPFeY",
@@ -168,23 +183,23 @@
       "seconds": 791
     }
   ],
-  "missing_count_sample": 9,
+  "missing_count_sample": 6,
   "next_backlog": {
-    "youtube_id": "Pbhvs17DChE",
-    "title": "THE STORM CLEARED AND THE WAVES ARRIVED!",
-    "note": "Do not post this until 1Ig5NlLoxYo is either live on the Page or the failed reel 1866198305078921 is resolved. Nearby 799s Hossegor reel is a different video."
+    "youtube_id": "-Cgm9_YHiH4",
+    "title": "TEAHUPOO PADDLE SESSION WITH JOHN AND NATHAN FLORENCE September 16th, 2026",
+    "note": "Do not post this until 1Ig5NlLoxYo is either live on the Page or the failed reel 1866198305078921 is resolved. Three older backlog titles were confirmed already live on 2026-12-27 and must not be posted again."
   },
-  "download_status": "2026-12-26 11:00 AM PT: Drive Nathan folder empty. yt-dlp bot wall. Landscape mp4 streams returned HTTP 403 here. HLS playlists were not a usable file. Progressive 640x360 was rejected. No landscape file downloaded. Posted nothing.",
+  "download_status": "cloud_download_blocked: Drive Nathan folder empty. yt-dlp hit the bot check on 2026-12-28. Not retried on 2026-12-29 because the only candidate is the stuck upload and backlog is on hold.",
   "last_run": {
-    "at": "2026-12-26T19:05:00Z",
+    "at": "2026-12-29T19:00:41Z",
     "action": "daily_check",
     "posted": [],
     "result": "posted_nothing",
     "newest_long": "1Ig5NlLoxYo",
     "pOi_published": "1231289372895362",
-    "notes": "No new /videos long. Newest long 1Ig5 is still not on the live Page. Failed reel 1866198305078921 still exists with video_status error, so a second copy was not uploaded. Waimea historic reel is live. Backlog was not attempted because 1Ig5 is unresolved and the download failed."
+    "notes": "No new /videos long. Failed reel 1866198305078921 still exists with video_status error, so a second copy was not uploaded. Reported once in the 2026-12-29 digest as needing a decision. Backlog stays on hold."
   },
-  "updated_at": "2026-12-28T23:20:00Z",
+  "updated_at": "2026-12-29T19:00:41Z",
   "posted": [
     {
       "youtube_id": "pOi--4-Rpz0",
@@ -234,8 +249,7 @@
     "facebook_url": "https://www.facebook.com/reel/1866198305078921/",
     "video_status": "error",
     "publishing_phase": "not_started",
-    "checked_at": "2026-12-26T19:01:08Z",
-    "note": "Still not on the live Page inventory. Graph still returns video_status error and publishing_phase not_started. Public reel page was not found. Drive master was already deleted. Do not upload a second copy while this Graph id exists.",
-    "digest_note": "Report once in the CMO daily digest as needing a decision. Do not upload a second copy while facebook_video_id exists with video_status error. Already on notified list key nathan:1Ig5NlLoxYo:stuck-upload."
+    "checked_at": "2026-12-29T19:00:41Z",
+    "note": "Still not on the live Page inventory. Graph still returns video_status error and publishing_phase not_started. Public reel page has no title. Drive master was already deleted. Do not upload a second copy while this Graph id exists."
   }
 }

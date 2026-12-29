@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T18:20:36Z",
+  "updated_at": "2026-12-29T19:00:41Z",
   "rules": {
     "one_email_per_pacific_day": true,
     "subject_prefix": "[CMO Graph] Daily:",
@@ -14,9 +14,10 @@
   "today_lines": [
     "Lucas FB: Posted \"The fastest way to get a wave!\" to Facebook. https://www.facebook.com/reel/3530286887150751/",
     "Yeah You: New clip \"Most TV Weather Reporters AREN'T Meteorologists | Bill Martin\" is waiting on Drive. Please add the video file to RM-Monthly-Queue/YeahYou so it can go to Facebook and Spotify.",
-    "Blair Creek Break: Posted \"We Opened the Creek at Dawn and It Went Crazy\" to Facebook. https://www.facebook.com/reel/1896444955030974/"
+    "Blair Creek Break: Posted \"We Opened the Creek at Dawn and It Went Crazy\" to Facebook. https://www.facebook.com/reel/1896444955030974/",
+    "Nathan FB: Needs a decision on \"PIPELINES SCARIEST DAY OF THE WINTER SO FAR\". The Facebook upload has been stuck in an error since Dec 25, so I have not posted a second copy and older catch-up videos are on hold. Should I remove the failed upload and post it again (the video file would need to go back in RM-Monthly-Queue/Nathan), or skip it?"
   ],
-  "today_email_sent": false,
+  "today_email_sent": true,
   "today_posted_count": 2,
   "today_waiting_count": 1,
   "notified": [
@@ -27,8 +28,9 @@
       "reason": "stuck_facebook_upload_needs_decision",
       "facebook_video_id": "1866198305078921",
       "first_emailed_at": "2026-12-25",
-      "last_emailed_at": "2026-12-28",
-      "note": "Graph reel exists with video_status error since Dec 25. Do not upload a second copy. Mention once in digest until Garrett decides or it becomes live."
+      "last_emailed_at": "2026-12-29",
+      "note": "Graph reel exists with video_status error since Dec 25. Do not upload a second copy. Reported once in the 2026-12-29 digest as needing a decision. Do not report again until Garrett decides, it becomes live, or the reason changes.",
+      "digest_reported_at": "2026-12-29"
     },
     {
       "key": "nathan:1Ig5NlLoxYo:need-drive",
