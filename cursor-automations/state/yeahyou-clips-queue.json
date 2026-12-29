@@ -23,7 +23,7 @@
     "no_mac_screen": true
   },
   "audit_date": "2026-12-23",
-  "midforms_on_videos_tab": 13,
+  "midforms_on_videos_tab": 15,
   "posted_facebook": [
     {
       "youtube_id": "znIPUQLgWr4",
@@ -79,12 +79,32 @@
   ],
   "missing_facebook": [
     {
+      "youtube_id": "hOZ9mP37CIc",
+      "title": "Most TV Weather Reporters AREN'T Meteorologists | Bill Martin",
+      "seconds": 505
+    },
+    {
+      "youtube_id": "3lPJRL--vp0",
+      "title": "Why TV Weather Forecasting Is Dying (40-Year Chief Meteorologist)",
+      "seconds": 858
+    },
+    {
       "youtube_id": "e438iB-v4PA",
       "title": "Is This the BEST Wave in the World?",
       "seconds": 446
     }
   ],
   "missing_spotify": [
+    {
+      "youtube_id": "hOZ9mP37CIc",
+      "title": "Most TV Weather Reporters AREN'T Meteorologists | Bill Martin",
+      "seconds": 505
+    },
+    {
+      "youtube_id": "3lPJRL--vp0",
+      "title": "Why TV Weather Forecasting Is Dying (40-Year Chief Meteorologist)",
+      "seconds": 858
+    },
     {
       "youtube_id": "e438iB-v4PA",
       "title": "Is This the BEST Wave in the World?",
@@ -162,9 +182,9 @@
     }
   ],
   "next_backlog": {
-    "youtube_id": "e438iB-v4PA",
-    "title": "Is This the BEST Wave in the World?",
-    "seconds": 446,
+    "youtube_id": "hOZ9mP37CIc",
+    "title": "Most TV Weather Reporters AREN'T Meteorologists | Bill Martin",
+    "seconds": 505,
     "needs": [
       "facebook",
       "spotify"
@@ -175,19 +195,20 @@
     "folder_id": "1VA2rCvAHrFo-ZXV4TDcSn1MoePYoBok7",
     "parent_transfer": "1ouGmRu46s0VUMZLTSa5Ikp_zcNJSxS_w"
   },
-  "download_status": "2026-12-26: e438iB-v4PA is missing from Facebook and Spotify. RM-Monthly-Queue/YeahYou is empty. Catch-up Drive folder has only older masters. Cloud yt-dlp hit YouTube bot checks. Landscape streams listed, but downloads from this VM and the Composio sandbox returned HTTP 403. Progressive 640x360 was rejected. Posted nothing.",
+  "download_status": "2026-12-29: cloud_download_blocked. RM-Monthly-Queue/YeahYou is empty. One default yt-dlp attempt on hOZ9mP37CIc failed with HTTP 403. Stopped for this run. Posted nothing.",
   "last_daily_check": {
-    "at_utc": "2026-12-26T18:10:00Z",
+    "at_utc": "2026-12-29T18:04:54Z",
     "timer": "cmo-yeahyou-daily",
-    "clips_on_videos_tab": 13,
-    "facebook": "12 older midforms already on Page 790379454169159. e438iB-v4PA Is This the BEST Wave in the World? is not on the Page and not in the scheduled queue. Posted nothing.",
-    "spotify_public_show_episodes": 18,
+    "clips_on_videos_tab": 15,
+    "facebook": "New clip hOZ9mP37CIc and the two older missing clips are not on Page 790379454169159. All 206 Page videos and reels checked by title and duration. The 18s short 'Most TV weather anchors are not meteorologists' is a different video. Scheduled queue empty. Posted nothing.",
+    "spotify_result": "posted_nothing",
     "spotify_missing": [
+      "hOZ9mP37CIc",
+      "3lPJRL--vp0",
       "e438iB-v4PA"
     ],
-    "spotify_result": "posted_nothing",
-    "note": "Public Yeah You show and Podcast Republic still list 18 episodes. Newest remains the meteorologist episode. The new clip title is not on the show. Older rewritten titles stay locked as already posted. Did not publish on Skid Kids. Drive monthly folder has no master. Next run should post this clip only after a landscape file at least 1280x720 with matching duration is in Drive or downloads here."
+    "note": "Public Yeah You show still leads with the full meteorologist episode. None of the three missing clips is on the show. Did not publish on Skid Kids."
   },
-  "updated_at": "2026-12-26T18:10:00Z",
-  "digest_note": "3lPJRL--vp0 and e438iB-v4PA are already on the CMO notified list. Do not re-email the same Drive block until a master arrives or the reason changes."
+  "updated_at": "2026-12-29T18:04:54Z",
+  "digest_note": "hOZ9mP37CIc, 3lPJRL--vp0 and e438iB-v4PA are on the CMO notified list. Do not re-email the same Drive block until a master arrives or the reason changes."
 }

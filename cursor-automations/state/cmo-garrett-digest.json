@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T14:10:31Z",
+  "updated_at": "2026-12-29T18:04:54Z",
   "rules": {
     "one_email_per_pacific_day": true,
     "subject_prefix": "[CMO Graph] Daily:",
@@ -12,11 +12,12 @@
   },
   "today_pacific": "2026-12-29",
   "today_lines": [
-    "Lucas FB: Posted \"The fastest way to get a wave!\" to Facebook. https://www.facebook.com/reel/3530286887150751/"
+    "Lucas FB: Posted \"The fastest way to get a wave!\" to Facebook. https://www.facebook.com/reel/3530286887150751/",
+    "Yeah You: New clip \"Most TV Weather Reporters AREN'T Meteorologists | Bill Martin\" is waiting on Drive. Please add the video file to RM-Monthly-Queue/YeahYou so it can go to Facebook and Spotify."
   ],
   "today_email_sent": false,
   "today_posted_count": 1,
-  "today_waiting_count": 0,
+  "today_waiting_count": 1,
   "notified": [
     {
       "key": "nathan:1Ig5NlLoxYo:stuck-upload",
@@ -72,6 +73,15 @@
       "first_emailed_at": "2026-12-26",
       "last_emailed_at": "2026-12-28",
       "note": "Next Spotify backlog. Staging folder has thumb and description only. Cloud download blocked."
+    },
+    {
+      "key": "yeahyou:hOZ9mP37CIc:need-drive",
+      "lane": "Yeah You",
+      "title": "Most TV Weather Reporters AREN'T Meteorologists | Bill Martin",
+      "reason": "need_video_in_google_drive",
+      "first_emailed_at": "2026-12-29",
+      "last_emailed_at": "2026-12-29",
+      "note": "Queued in the 2026-12-29 digest. Missing from Facebook and Spotify. Drive empty. cloud_download_blocked (HTTP 403)."
     }
   ]
 }
