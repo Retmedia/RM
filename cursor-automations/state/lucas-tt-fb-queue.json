@@ -1,0 +1,92 @@
+{
+  "source": {
+    "handle": "@lucasfinkrj",
+    "reject_handle": "@lucasfink",
+    "youtube_channel_id": "UCtEW8Gt7SXPg9mEHm5G-Pzw",
+    "reject_youtube_channel_id": "UCXQ_nUdfsQ7l66cOf_R6xcg"
+  },
+  "destination": {
+    "facebook_page_id": "946028488753049",
+    "facebook_page_name": "Lucas Fink"
+  },
+  "rules": {
+    "order": "oldest_first_among_not_yet_posted",
+    "default_posts_per_morning": 1,
+    "encode": "1080x1080 H.264 yuv420p AAC, scale-to-fill center-crop",
+    "facebook_caption": "exact TikTok caption with hashtags and view counts stripped, on both title and description",
+    "no_hashtags": true,
+    "no_view_counts": true,
+    "no_em_dashes": true,
+    "cloud_only": true,
+    "no_mac_screen": true
+  },
+  "run_date": "2026-12-29",
+  "run_note": "Daily timer 6:00 AM PT. Posted one clip. TikTok 7704072105402453300 was already on Facebook under a different caption. TikTok 7704471449699978497 The fastest way to get a wave! was missing from live reels, page videos, and the full scheduled queue. Do not post 7704471449699978497 again. No new YouTube long.",
+  "posted_this_run": {
+    "tiktok_id": "7704471449699978497",
+    "caption": "The fastest way to get a wave!",
+    "seconds": 10.845,
+    "facebook_video_id": "3530286887150751",
+    "facebook_url": "https://www.facebook.com/reel/3530286887150751/",
+    "status": "ready and published"
+  },
+  "already_on_facebook_checked_this_run": [
+    {
+      "tiktok_id": "7702233569346850049",
+      "facebook_video_id": "1165273923016698",
+      "seconds": 15.023,
+      "note": "Posted on 2026-12-27. Do not post again."
+    },
+    {
+      "tiktok_id": "7702549857927449862",
+      "facebook_video_id": "1109837701831909",
+      "seconds": 12.792,
+      "note": "Sliding far for this one is already live as How far can I slide for a wave. Same footage. Do not post again."
+    },
+    {
+      "tiktok_id": "7703324970058910982",
+      "facebook_video_id": "2375013273234750",
+      "seconds": 22.035,
+      "note": "A small day in Nazaré could be a big day anywhere else is already live as Super fun session today with the @redbullsurfing crew. Same footage. Do not post again."
+    },
+    {
+      "tiktok_id": "7703724177244638470",
+      "facebook_video_id": "1486826219752210",
+      "seconds": 63.088,
+      "note": "Posted on 2026-12-28. Do not post again."
+    },
+    {
+      "tiktok_id": "7704072105402453300",
+      "facebook_video_id": "2245728729315016",
+      "seconds": 18.018,
+      "note": "When you know the waves are firing! is already live as When you’re late for the waves. Same footage. Do not post again."
+    }
+  ],
+  "dedupe_this_run": {
+    "reels_checked": 500,
+    "scheduled_posts_checked": 224,
+    "page_videos_checked": 894,
+    "footage_compared": 661,
+    "caption_hits_for_posted_clip": 0,
+    "note": "Facebook 1437975134510552 and 1116456107884015 were filmed at the same spot but show a different ride."
+  },
+  "next_candidate_needs_same_video_check": {
+    "tiktok_id": "7704838175855742260",
+    "caption": "6th season here we go 🫡",
+    "seconds": 19.77,
+    "note": "Next newer TikTok after 7704471449699978497. Footage looked like Facebook 1441341614644629 (They said it would be impossible but here we are for our 6th season). Confirm with a fresh same-video check against live reels, page videos, and the full scheduled queue. Newer clips stay behind older unchecked clips."
+  },
+  "youtube_long_check": {
+    "newest_long_id": "tj2id5I19g8",
+    "title": "Quebrei a clavícula no primeiro swell da temporada em Nazaré",
+    "previous_title": "ONDAS GIGANTES EM NAZARÉ (quebrei a clavícula)",
+    "seconds": 1358.2,
+    "result": "no new long",
+    "facebook_video_id": "2034347050566515",
+    "facebook_url": "https://www.facebook.com/reel/2034347050566515/",
+    "status": "ready and published",
+    "drive_file_id": "1oFLIzeioLllSsNCvDLjaHfNNsphXi97m",
+    "note": "Posted on 2026-12-28 from the Drive file in RM-Monthly-Queue/Lucas at native 1920x1080. Still the newest long on 2026-12-29. Do not post tj2id5I19g8 again.",
+    "drive_file_deleted": true
+  }
+}

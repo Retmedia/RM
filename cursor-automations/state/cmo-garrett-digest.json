@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T23:15:00Z",
+  "updated_at": "2026-12-29T14:10:31Z",
   "rules": {
     "one_email_per_pacific_day": true,
     "subject_prefix": "[CMO Graph] Daily:",
@@ -10,10 +10,12 @@
     "no_youtube_cookies": true,
     "cloud_ytdlp_once_then_stop": true
   },
-  "today_pacific": null,
-  "today_lines": [],
+  "today_pacific": "2026-12-29",
+  "today_lines": [
+    "Lucas FB: Posted \"The fastest way to get a wave!\" to Facebook. https://www.facebook.com/reel/3530286887150751/"
+  ],
   "today_email_sent": false,
-  "today_posted_count": 0,
+  "today_posted_count": 1,
   "today_waiting_count": 0,
   "notified": [
     {
