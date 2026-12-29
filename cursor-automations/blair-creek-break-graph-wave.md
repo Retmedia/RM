@@ -60,8 +60,7 @@ Index 1 publishes from whole-file Drive id `1Bv-4RAyEsZ7aKVypi0NjY1-vGfXLZOyk`. 
 2. Download `manifest.json` from Drive id `1YJ7OfjUOWVLmbRaFusRUlkOpDLnkMDtY` via Composio `GOOGLEDRIVE_DOWNLOAD_FILE`.
 3. Read [`state/blair-creek-break.json`](state/blair-creek-break.json). Build the set of already-posted `index` values from `posted`.
 4. Pick the lowest `index` in the manifest that is not in `posted`. If every index 1..15 is posted (or the manifest has no remaining unposted rows):
-   - Email info@ with subject `[Blair Creek Break] Queue empty: need next 15 videos in Drive`.
-   - Body: queue is empty; drop the next 15 masters + refreshed `manifest.json` into Drive folder Creek-Break; no Facebook post this run.
+   - Add one digest line (once, via the notified list) saying the queue is empty and asking for the next 15 masters and a refreshed `manifest.json` in the Drive folder Creek-Break. No Facebook post this run.
    - Update `last_run` in state, commit only if state notes changed, stop cleanly.
 5. **Live Facebook dedupe (mandatory before download):** list recent Page videos on `128821937198419` via `FACEBOOK_GET_PAGE_VIDEOS` (paginate). If the candidate `title` (normalized: lowercase, strip punctuation/extra spaces) is already live, treat as already posted: record the live Facebook video id in state, do **not** re-upload, add a digest line only if this was unexpected and not already notified, stop for this fire.
 6. Download every id in that entry's `drive_file_ids` **in exact array order** via `GOOGLEDRIVE_DOWNLOAD_FILE`. Keep parts on local disk.
@@ -81,7 +80,7 @@ Index 1 publishes from whole-file Drive id `1Bv-4RAyEsZ7aKVypi0NjY1-vGfXLZOyk`. 
     - If `index` is 1, also permanently delete the three leftover `.part_aa..ac` ids listed above.
     - Append to `posted` in [`state/blair-creek-break.json`](state/blair-creek-break.json): `index`, `title`, `facebook_video_id`, `facebook_url` when known, `posted_at` (UTC ISO).
     - Commit with subject `[Blair Creek Break] Posted: <Title>`.
-    - Email info@ with the same subject and a 2 to 4 line body including the Facebook link when available.
+    - Add one plain line with the title and Facebook link to [`state/cmo-garrett-digest.json`](state/cmo-garrett-digest.json) for the daily digest. Do not send a separate email.
     - Append a Notion one-liner on page `4380026d2f3481b78a9adb9649c2db2c`.
 
 ## Upload / retry rules

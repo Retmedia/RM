@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T18:04:54Z",
+  "updated_at": "2026-12-29T18:20:36Z",
   "rules": {
     "one_email_per_pacific_day": true,
     "subject_prefix": "[CMO Graph] Daily:",
@@ -13,10 +13,11 @@
   "today_pacific": "2026-12-29",
   "today_lines": [
     "Lucas FB: Posted \"The fastest way to get a wave!\" to Facebook. https://www.facebook.com/reel/3530286887150751/",
-    "Yeah You: New clip \"Most TV Weather Reporters AREN'T Meteorologists | Bill Martin\" is waiting on Drive. Please add the video file to RM-Monthly-Queue/YeahYou so it can go to Facebook and Spotify."
+    "Yeah You: New clip \"Most TV Weather Reporters AREN'T Meteorologists | Bill Martin\" is waiting on Drive. Please add the video file to RM-Monthly-Queue/YeahYou so it can go to Facebook and Spotify.",
+    "Blair Creek Break: Posted \"We Opened the Creek at Dawn and It Went Crazy\" to Facebook. https://www.facebook.com/reel/1896444955030974/"
   ],
   "today_email_sent": false,
-  "today_posted_count": 1,
+  "today_posted_count": 2,
   "today_waiting_count": 1,
   "notified": [
     {
