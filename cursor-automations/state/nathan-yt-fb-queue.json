@@ -35,11 +35,13 @@
     {
       "youtube_id": "1Ig5NlLoxYo",
       "title": "PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!",
-      "facebook_video_id": "1866198305078921",
-      "facebook_url": "https://www.facebook.com/reel/1866198305078921/",
+      "facebook_video_id": "1825270299609552",
+      "facebook_url": "https://www.facebook.com/reel/1825270299609552/",
       "seconds": 1254,
       "posted_at": "2026-12-25T04:47:15Z",
-      "status": "published"
+      "status": "published",
+      "published_at": "2026-12-30T16:39:06Z",
+      "note": "Reposted 2026-12-30 after Garrett approved removing errored reel 1866198305078921."
     },
     {
       "youtube_id": "tY3BFsGJ-5w",
@@ -187,19 +189,24 @@
   "next_backlog": {
     "youtube_id": "-Cgm9_YHiH4",
     "title": "TEAHUPOO PADDLE SESSION WITH JOHN AND NATHAN FLORENCE September 16th, 2026",
-    "note": "Do not post this until 1Ig5NlLoxYo is either live on the Page or the failed reel 1866198305078921 is resolved. Three older backlog titles were confirmed already live on 2026-12-27 and must not be posted again."
+    "note": "1Ig5NlLoxYo is live again as reel 1825270299609552. Older catch-up stays on hold until Garrett bumps backlog."
   },
-  "download_status": "cloud_download_blocked: Drive Nathan folder empty. yt-dlp hit the bot check on 2026-12-28. Not retried on 2026-12-29 because the only candidate is the stuck upload and backlog is on hold.",
+  "download_status": "2026-12-30 repost: Drive Nathan folder still empty. Reused bytes from the deleted failed Graph object CDN source (1280x720, 1254s).",
   "last_run": {
-    "at": "2026-12-29T19:00:41Z",
-    "action": "daily_check",
-    "posted": [],
-    "result": "posted_nothing",
+    "at": "2026-12-30T16:44:52Z",
+    "action": "garrett_approved_repost",
+    "posted": [
+      {
+        "youtube_id": "1Ig5NlLoxYo",
+        "facebook_video_id": "1825270299609552",
+        "facebook_url": "https://www.facebook.com/reel/1825270299609552/"
+      }
+    ],
+    "result": "posted",
     "newest_long": "1Ig5NlLoxYo",
-    "pOi_published": "1231289372895362",
-    "notes": "No new /videos long. Failed reel 1866198305078921 still exists with video_status error, so a second copy was not uploaded. Reported once in the 2026-12-29 digest as needing a decision. Backlog stays on hold."
+    "notes": "Deleted errored reel 1866198305078921 (not live/playable). Republished same title/description as reel 1825270299609552. Live and ready. Older catch-up still on hold."
   },
-  "updated_at": "2026-12-29T19:00:41Z",
+  "updated_at": "2026-12-30T16:44:52Z",
   "posted": [
     {
       "youtube_id": "pOi--4-Rpz0",
@@ -219,15 +226,17 @@
     {
       "youtube_id": "1Ig5NlLoxYo",
       "title": "PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!",
-      "facebook_video_id": "1866198305078921",
-      "facebook_url": "https://www.facebook.com/reel/1866198305078921/",
-      "mode": "publish_failed",
-      "at": "2026-12-25T04:47:15Z",
+      "facebook_video_id": "1825270299609552",
+      "facebook_url": "https://www.facebook.com/reel/1825270299609552/",
+      "mode": "published",
+      "at": "2026-12-30T16:44:52Z",
       "drive_mp4": "1abnnteHN5_ydAMYr2ITqctBXb39I7dYw",
       "drive_thumb": "14kqRpVF7kxHGuyzPMuSkSG-eZ6npfJ9l",
       "drive_deleted": true,
       "drive_deleted_at": "2026-12-25T05:05:00Z",
-      "facebook_status_note": "Graph id exists but video_status error, publishing_phase not_started, absent from Page videos and recent reels, public reel page has no title. Do not upload a second copy while this id exists."
+      "facebook_status_note": "ready and published after Garrett-approved repost; old errored id 1866198305078921 deleted",
+      "published_at": "2026-12-30T16:39:06Z",
+      "previous_failed_facebook_video_id": "1866198305078921"
     }
   ],
   "drive_cleanup": {
@@ -242,14 +251,13 @@
     "manifest_deleted": true,
     "at": "2026-12-25T05:05:00Z"
   },
-  "publish_failed": {
+  "repost": {
     "youtube_id": "1Ig5NlLoxYo",
-    "title": "PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!",
-    "facebook_video_id": "1866198305078921",
-    "facebook_url": "https://www.facebook.com/reel/1866198305078921/",
-    "video_status": "error",
-    "publishing_phase": "not_started",
-    "checked_at": "2026-12-29T19:00:41Z",
-    "note": "Still not on the live Page inventory. Graph still returns video_status error and publishing_phase not_started. Public reel page has no title. Drive master was already deleted. Do not upload a second copy while this Graph id exists."
+    "removed_facebook_video_id": "1866198305078921",
+    "new_facebook_video_id": "1825270299609552",
+    "new_facebook_post_id": "1723207895839349",
+    "facebook_url": "https://www.facebook.com/reel/1825270299609552/",
+    "at": "2026-12-30T16:39:06Z",
+    "garrett_decision_at_pt": "2026-12-30 8:35 AM PT"
   }
 }

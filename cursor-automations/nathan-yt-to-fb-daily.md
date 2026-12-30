@@ -12,7 +12,7 @@ Follow [`daily-update-language.md`](daily-update-language.md). Tag: `[Nathan FB]
 
 - Commit subject examples: `[Nathan FB] Nothing new to post`, `[Nathan FB] Posted: <Short Video Title>`.
 - Email: one Pacific-day digest only (`[CMO Graph] Daily: ...`). Append one plain line for this lane when something posted or Garrett needs a new decision. Use the notified list so the same Drive block or stuck upload is not emailed again.
-- Stuck upload `PIPELINES SCARIEST DAY OF THE WINTER SO FAR` (reel `1866198305078921`, `video_status` error since 2026-12-25): reported once in the 2026-12-29 digest as needing a decision. Do not report it again unless Garrett decides, it goes live, or the reason changes. Do **not** post a second copy while that Graph id exists.
+- Stuck upload `PIPELINES SCARIEST DAY OF THE WINTER SO FAR` (reel `1866198305078921`, `video_status` error since 2026-12-25): Garrett approved a repost on 2026-12-30. Errored reel `1866198305078921` was deleted (not live). Live again as reel `1825270299609552`. Do **not** post a second copy while the live Graph id exists.
 - If nothing posted and state did not change, skip a state-only commit. Still append the Notion one-liner.
 
 ## Goal

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T14:19:01Z",
+  "updated_at": "2026-12-30T16:44:52Z",
   "rules": {
     "one_email_per_pacific_day": true,
     "subject_prefix": "[CMO Graph] Daily:",
@@ -12,32 +12,13 @@
   },
   "today_pacific": "2026-12-30",
   "today_lines": [
-    "Lucas FB: Posted \"You gotta go when you gotta go!\" to Facebook. https://www.facebook.com/reel/2434589194037733/"
+    "Lucas FB: Posted \"You gotta go when you gotta go!\" to Facebook. https://www.facebook.com/reel/2434589194037733/",
+    "Nathan FB: Reposted \"PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!\" to Facebook after removing the stuck Dec 25 upload. https://www.facebook.com/reel/1825270299609552/"
   ],
   "today_email_sent": false,
-  "today_posted_count": 1,
+  "today_posted_count": 2,
   "today_waiting_count": 0,
   "notified": [
-    {
-      "key": "nathan:1Ig5NlLoxYo:stuck-upload",
-      "lane": "Nathan FB",
-      "title": "PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!",
-      "reason": "stuck_facebook_upload_needs_decision",
-      "facebook_video_id": "1866198305078921",
-      "first_emailed_at": "2026-12-25",
-      "last_emailed_at": "2026-12-29",
-      "note": "Graph reel exists with video_status error since Dec 25. Do not upload a second copy. Reported once in the 2026-12-29 digest as needing a decision. Do not report again until Garrett decides, it becomes live, or the reason changes.",
-      "digest_reported_at": "2026-12-29"
-    },
-    {
-      "key": "nathan:1Ig5NlLoxYo:need-drive",
-      "lane": "Nathan FB",
-      "title": "PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!",
-      "reason": "need_video_in_google_drive",
-      "first_emailed_at": "2026-12-26",
-      "last_emailed_at": "2026-12-28",
-      "note": "Drive master deleted after the failed publish. Cloud download blocked. Do not re-email the same Drive block while this notified entry stands."
-    },
     {
       "key": "yeahyou:3lPJRL--vp0:need-drive",
       "lane": "Yeah You",
