@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T16:44:52Z",
+  "updated_at": "2026-12-30T18:01:30Z",
   "rules": {
     "one_email_per_pacific_day": true,
     "subject_prefix": "[CMO Graph] Daily:",
@@ -13,11 +13,12 @@
   "today_pacific": "2026-12-30",
   "today_lines": [
     "Lucas FB: Posted \"You gotta go when you gotta go!\" to Facebook. https://www.facebook.com/reel/2434589194037733/",
-    "Nathan FB: Reposted \"PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!\" to Facebook after removing the stuck Dec 25 upload. https://www.facebook.com/reel/1825270299609552/"
+    "Nathan FB: Reposted \"PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!\" to Facebook after removing the stuck Dec 25 upload. https://www.facebook.com/reel/1825270299609552/",
+    "Yeah You: New clip \"Why California's Record-Warm Ocean Is Fueling WORSE Storms\" is waiting on Drive. Please add the video file to RM-Monthly-Queue/YeahYou so it can go to Facebook and Spotify."
   ],
   "today_email_sent": false,
   "today_posted_count": 2,
-  "today_waiting_count": 0,
+  "today_waiting_count": 1,
   "notified": [
     {
       "key": "yeahyou:3lPJRL--vp0:need-drive",
@@ -62,7 +63,16 @@
       "reason": "need_video_in_google_drive",
       "first_emailed_at": "2026-12-29",
       "last_emailed_at": "2026-12-29",
-      "note": "Queued in the 2026-12-29 digest. Missing from Facebook and Spotify. Drive empty. cloud_download_blocked (HTTP 403)."
+      "note": "Still missing from Facebook. Spotify episode 3MmORN7747RVAh4YtZ9axY is live as of 2026-12-30. Do not re-email the Drive block. Facebook still needs the Drive file."
+    },
+    {
+      "key": "yeahyou:CdntLl5UA3s:need-drive",
+      "lane": "Yeah You",
+      "title": "Why California's Record-Warm Ocean Is Fueling WORSE Storms",
+      "reason": "need_video_in_google_drive",
+      "first_emailed_at": "2026-12-30",
+      "last_emailed_at": "2026-12-30",
+      "note": "Queued in the 2026-12-30 digest. Missing from Facebook and Spotify. Drive empty. cloud_download_blocked (bot check)."
     }
   ]
 }

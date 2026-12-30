@@ -79,6 +79,11 @@
   ],
   "missing_facebook": [
     {
+      "youtube_id": "CdntLl5UA3s",
+      "title": "Why California's Record-Warm Ocean Is Fueling WORSE Storms",
+      "seconds": 639
+    },
+    {
       "youtube_id": "hOZ9mP37CIc",
       "title": "Most TV Weather Reporters AREN'T Meteorologists | Bill Martin",
       "seconds": 505
@@ -96,9 +101,9 @@
   ],
   "missing_spotify": [
     {
-      "youtube_id": "hOZ9mP37CIc",
-      "title": "Most TV Weather Reporters AREN'T Meteorologists | Bill Martin",
-      "seconds": 505
+      "youtube_id": "CdntLl5UA3s",
+      "title": "Why California's Record-Warm Ocean Is Fueling WORSE Storms",
+      "seconds": 639
     },
     {
       "youtube_id": "3lPJRL--vp0",
@@ -112,6 +117,16 @@
     }
   ],
   "posted_spotify": [
+    {
+      "youtube_id": "hOZ9mP37CIc",
+      "title": "Most TV Weather Reporters AREN'T Meteorologists | Bill Martin",
+      "spotify_title": "Most TV Weather Reporters AREN'T Meteorologists (Bill Martin)",
+      "spotify_episode_id": "3MmORN7747RVAh4YtZ9axY",
+      "spotify_url": "https://open.spotify.com/episode/3MmORN7747RVAh4YtZ9axY",
+      "seconds": 504,
+      "published_at": "2026-12-30",
+      "note": "Found live on the Yeah You Spotify show on 2026-12-30. Duration 504s matches the clip. Do not post again. Still missing from Facebook."
+    },
     {
       "youtube_id": "znIPUQLgWr4",
       "title": "The #1 Rule for Raising Kids in a Phone-Obsessed World",
@@ -182,9 +197,9 @@
     }
   ],
   "next_backlog": {
-    "youtube_id": "hOZ9mP37CIc",
-    "title": "Most TV Weather Reporters AREN'T Meteorologists | Bill Martin",
-    "seconds": 505,
+    "youtube_id": "CdntLl5UA3s",
+    "title": "Why California's Record-Warm Ocean Is Fueling WORSE Storms",
+    "seconds": 639,
     "needs": [
       "facebook",
       "spotify"
@@ -195,20 +210,20 @@
     "folder_id": "1VA2rCvAHrFo-ZXV4TDcSn1MoePYoBok7",
     "parent_transfer": "1ouGmRu46s0VUMZLTSa5Ikp_zcNJSxS_w"
   },
-  "download_status": "2026-12-29: cloud_download_blocked. RM-Monthly-Queue/YeahYou is empty. One default yt-dlp attempt on hOZ9mP37CIc failed with HTTP 403. Stopped for this run. Posted nothing.",
+  "download_status": "2026-12-30: cloud_download_blocked. RM-Monthly-Queue/YeahYou is empty. One default yt-dlp attempt on CdntLl5UA3s hit the bot check. Stopped for this run. Posted nothing.",
   "last_daily_check": {
-    "at_utc": "2026-12-29T18:04:54Z",
+    "at_utc": "2026-12-30T18:01:30Z",
     "timer": "cmo-yeahyou-daily",
     "clips_on_videos_tab": 15,
-    "facebook": "New clip hOZ9mP37CIc and the two older missing clips are not on Page 790379454169159. All 206 Page videos and reels checked by title and duration. The 18s short 'Most TV weather anchors are not meteorologists' is a different video. Scheduled queue empty. Posted nothing.",
-    "spotify_result": "posted_nothing",
+    "facebook": "New clip CdntLl5UA3s and the three older missing clips are not on Page 790379454169159. 207 Page videos and reels checked. Scheduled queue empty. Posted nothing.",
+    "spotify_result": "hOZ9mP37CIc is now live as episode 3MmORN7747RVAh4YtZ9axY (504s). CdntLl5UA3s, 3lPJRL--vp0, and e438iB-v4PA are still missing. Did not publish.",
     "spotify_missing": [
-      "hOZ9mP37CIc",
+      "CdntLl5UA3s",
       "3lPJRL--vp0",
       "e438iB-v4PA"
     ],
-    "note": "Public Yeah You show still leads with the full meteorologist episode. None of the three missing clips is on the show. Did not publish on Skid Kids."
+    "note": "Newest Short Is This the New American Dream? was skipped. Main channel has no new long."
   },
-  "updated_at": "2026-12-29T18:04:54Z",
-  "digest_note": "hOZ9mP37CIc, 3lPJRL--vp0 and e438iB-v4PA are on the CMO notified list. Do not re-email the same Drive block until a master arrives or the reason changes."
+  "updated_at": "2026-12-30T18:01:30Z",
+  "digest_note": "CdntLl5UA3s is newly waiting on Drive as of 2026-12-30. hOZ9mP37CIc, 3lPJRL--vp0 and e438iB-v4PA stay on the notified list. Do not re-email those older Drive blocks."
 }
