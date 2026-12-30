@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T19:00:41Z",
+  "updated_at": "2026-12-30T14:19:01Z",
   "rules": {
     "one_email_per_pacific_day": true,
     "subject_prefix": "[CMO Graph] Daily:",
@@ -10,16 +10,13 @@
     "no_youtube_cookies": true,
     "cloud_ytdlp_once_then_stop": true
   },
-  "today_pacific": "2026-12-29",
+  "today_pacific": "2026-12-30",
   "today_lines": [
-    "Lucas FB: Posted \"The fastest way to get a wave!\" to Facebook. https://www.facebook.com/reel/3530286887150751/",
-    "Yeah You: New clip \"Most TV Weather Reporters AREN'T Meteorologists | Bill Martin\" is waiting on Drive. Please add the video file to RM-Monthly-Queue/YeahYou so it can go to Facebook and Spotify.",
-    "Blair Creek Break: Posted \"We Opened the Creek at Dawn and It Went Crazy\" to Facebook. https://www.facebook.com/reel/1896444955030974/",
-    "Nathan FB: Needs a decision on \"PIPELINES SCARIEST DAY OF THE WINTER SO FAR\". The Facebook upload has been stuck in an error since Dec 25, so I have not posted a second copy and older catch-up videos are on hold. Should I remove the failed upload and post it again (the video file would need to go back in RM-Monthly-Queue/Nathan), or skip it?"
+    "Lucas FB: Posted \"You gotta go when you gotta go!\" to Facebook. https://www.facebook.com/reel/2434589194037733/"
   ],
-  "today_email_sent": true,
-  "today_posted_count": 2,
-  "today_waiting_count": 1,
+  "today_email_sent": false,
+  "today_posted_count": 1,
+  "today_waiting_count": 0,
   "notified": [
     {
       "key": "nathan:1Ig5NlLoxYo:stuck-upload",
