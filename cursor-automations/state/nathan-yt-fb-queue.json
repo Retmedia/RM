@@ -191,22 +191,16 @@
     "title": "TEAHUPOO PADDLE SESSION WITH JOHN AND NATHAN FLORENCE September 16th, 2026",
     "note": "1Ig5NlLoxYo is live again as reel 1825270299609552. Older catch-up stays on hold until Garrett bumps backlog."
   },
-  "download_status": "2026-12-30 repost: Drive Nathan folder still empty. Reused bytes from the deleted failed Graph object CDN source (1280x720, 1254s).",
+  "download_status": "2026-12-30 daily: Drive Nathan folder empty. No new long to post. Catch-up held, so no yt-dlp attempt.",
   "last_run": {
-    "at": "2026-12-30T16:44:52Z",
-    "action": "garrett_approved_repost",
-    "posted": [
-      {
-        "youtube_id": "1Ig5NlLoxYo",
-        "facebook_video_id": "1825270299609552",
-        "facebook_url": "https://www.facebook.com/reel/1825270299609552/"
-      }
-    ],
-    "result": "posted",
+    "at": "2026-12-30T19:04:52Z",
+    "action": "daily_check",
+    "posted": [],
+    "result": "posted_nothing",
     "newest_long": "1Ig5NlLoxYo",
-    "notes": "Deleted errored reel 1866198305078921 (not live/playable). Republished same title/description as reel 1825270299609552. Live and ready. Older catch-up still on hold."
+    "notes": "No new YouTube long. Pipeline reel 1825270299609552 is live, ready, and published. Old errored id 1866198305078921 is gone. Scheduled queue empty. Older catch-up stays on hold. Drive Nathan folder empty. Did not download or post."
   },
-  "updated_at": "2026-12-30T16:44:52Z",
+  "updated_at": "2026-12-30T19:04:52Z",
   "posted": [
     {
       "youtube_id": "pOi--4-Rpz0",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T18:01:30Z",
+  "updated_at": "2026-12-30T19:04:52Z",
   "rules": {
     "one_email_per_pacific_day": true,
     "subject_prefix": "[CMO Graph] Daily:",
@@ -16,7 +16,7 @@
     "Nathan FB: Reposted \"PIPELINES SCARIEST DAY OF THE WINTER SO FAR, EVERYONE GOT SMOKED!\" to Facebook after removing the stuck Dec 25 upload. https://www.facebook.com/reel/1825270299609552/",
     "Yeah You: New clip \"Why California's Record-Warm Ocean Is Fueling WORSE Storms\" is waiting on Drive. Please add the video file to RM-Monthly-Queue/YeahYou so it can go to Facebook and Spotify."
   ],
-  "today_email_sent": false,
+  "today_email_sent": true,
   "today_posted_count": 2,
   "today_waiting_count": 1,
   "notified": [
