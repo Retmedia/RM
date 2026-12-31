@@ -99,6 +99,13 @@ Set Graph `title` and `description` both to the exact YouTube title. No hashtags
 - Waimea historic reel `1231289372895362` is live. `gH-xW50rhCE` remains on the Page as reel `1180710657729043`.
 - Drive `RM-Monthly-Queue/Nathan` is empty. Cloud download failed, so nothing was posted. Backlog was not attempted. Emailed Garrett at info@.
 
+## Run note (2026-12-31, 11:00 AM PT)
+
+- No new `/videos` long. Newest remains `1Ig5NlLoxYo`. Short `YVNDpkKTju8` was skipped.
+- Live reel `1825270299609552` is ready and published. Old errored id `1866198305078921` is gone. Scheduled queue empty. Did not post a second copy.
+- Older catch-up stays on hold. Drive `RM-Monthly-Queue/Nathan` is empty. Posted nothing.
+- Sent the single Pacific-day digest to info@.
+
 ## Non-goals
 
 - Do not invent Nathan TikTok → Facebook posts here.

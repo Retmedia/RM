@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T18:54:51Z",
+  "updated_at": "2026-12-31T19:01:46Z",
   "rules": {
     "one_email_per_pacific_day": true,
     "subject_prefix": "[CMO Graph] Daily:",
@@ -18,7 +18,9 @@
     "Yeah You: New clip \"Why Climate Change Gets People SO Angry\" is waiting on Drive for Spotify. Please add the video file to RM-Monthly-Queue/YeahYou. Facebook is already queued for Monday.",
     "Blair Creek Break: Posted \"I Rode a Scooter on a River Wave\" to Facebook. https://www.facebook.com/reel/1046576067864965/"
   ],
-  "today_email_sent": false,
+  "today_email_sent": true,
+  "today_email_sent_at": "2026-12-31T19:01:46Z",
+  "today_email_message_id": "1a2cd7accf1dd3fa",
   "today_posted_count": 2,
   "today_waiting_count": 2,
   "notified": [
