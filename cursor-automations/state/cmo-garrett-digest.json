@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T17:12:00Z",
+  "updated_at": "2026-12-31T18:05:00Z",
   "rules": {
     "one_email_per_pacific_day": true,
     "subject_prefix": "[CMO Graph] Daily:",
@@ -12,13 +12,14 @@
   },
   "today_pacific": "2026-12-31",
   "today_lines": [
-    "Lucas FB: Posted \"O maior mar que já vi na minha vida!\" to Facebook. https://www.facebook.com/reel/1706082824358306/",
+    "Lucas FB: Posted \"O maior mar que j\u00e1 vi na minha vida!\" to Facebook. https://www.facebook.com/reel/1706082824358306/",
     "Blair FB: New vlog \"160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California\" is waiting on Drive. Please add the video file to RM-Monthly-Queue/Blair so it can go to Facebook.",
-    "Blair Spotify: The same Mammoth vlog is missing from Skid Kids Spotify. Please add the video file to RM-Monthly-Queue/Blair."
+    "Blair Spotify: The same Mammoth vlog is missing from Skid Kids Spotify. Please add the video file to RM-Monthly-Queue/Blair.",
+    "Yeah You: New clip \"Why Climate Change Gets People SO Angry\" is waiting on Drive. Please add the video file to RM-Monthly-Queue/YeahYou so it can go to Facebook and Spotify."
   ],
   "today_email_sent": false,
   "today_posted_count": 1,
-  "today_waiting_count": 1,
+  "today_waiting_count": 2,
   "notified": [
     {
       "key": "yeahyou:3lPJRL--vp0:need-drive",
@@ -90,7 +91,16 @@
       "reason": "need_video_in_google_drive",
       "first_emailed_at": "2026-12-30",
       "last_emailed_at": "2026-12-30",
-      "note": "Queued in the 2026-12-30 digest. Missing from Facebook and Spotify. Drive empty. cloud_download_blocked (bot check)."
+      "note": "Queued in the 2026-12-30 digest. Now live on Spotify as episode 3lLsOf231PmsWn5ihkIEz0. Still missing from Facebook. Drive empty. Do not re-email the Drive block. Do not post to Spotify again."
+    },
+    {
+      "key": "yeahyou:dgpN-KUDdOA:need-drive",
+      "lane": "Yeah You",
+      "title": "Why Climate Change Gets People SO Angry",
+      "reason": "need_video_in_google_drive",
+      "first_emailed_at": "2026-12-31",
+      "last_emailed_at": "2026-12-31",
+      "note": "Queued in the 2026-12-31 digest. Missing from Facebook and Spotify. Drive empty. cloud_download_blocked (bot check)."
     }
   ]
 }

@@ -23,7 +23,7 @@
     "no_mac_screen": true
   },
   "audit_date": "2026-12-23",
-  "midforms_on_videos_tab": 15,
+  "midforms_on_videos_tab": 17,
   "posted_facebook": [
     {
       "youtube_id": "znIPUQLgWr4",
@@ -79,6 +79,11 @@
   ],
   "missing_facebook": [
     {
+      "youtube_id": "dgpN-KUDdOA",
+      "title": "Why Climate Change Gets People SO Angry",
+      "seconds": 512
+    },
+    {
       "youtube_id": "CdntLl5UA3s",
       "title": "Why California's Record-Warm Ocean Is Fueling WORSE Storms",
       "seconds": 639
@@ -91,7 +96,7 @@
     {
       "youtube_id": "3lPJRL--vp0",
       "title": "Why TV Weather Forecasting Is Dying (40-Year Chief Meteorologist)",
-      "seconds": 858
+      "seconds": 859
     },
     {
       "youtube_id": "e438iB-v4PA",
@@ -101,14 +106,14 @@
   ],
   "missing_spotify": [
     {
-      "youtube_id": "CdntLl5UA3s",
-      "title": "Why California's Record-Warm Ocean Is Fueling WORSE Storms",
-      "seconds": 639
+      "youtube_id": "dgpN-KUDdOA",
+      "title": "Why Climate Change Gets People SO Angry",
+      "seconds": 512
     },
     {
       "youtube_id": "3lPJRL--vp0",
       "title": "Why TV Weather Forecasting Is Dying (40-Year Chief Meteorologist)",
-      "seconds": 858
+      "seconds": 859
     },
     {
       "youtube_id": "e438iB-v4PA",
@@ -117,6 +122,16 @@
     }
   ],
   "posted_spotify": [
+    {
+      "youtube_id": "CdntLl5UA3s",
+      "title": "Why California's Record-Warm Ocean Is Fueling WORSE Storms",
+      "spotify_title": "Chief Meteorologist WARNS California About Record King Tides",
+      "spotify_episode_id": "3lLsOf231PmsWn5ihkIEz0",
+      "spotify_url": "https://open.spotify.com/episode/3lLsOf231PmsWn5ihkIEz0",
+      "seconds": 638,
+      "published_at": "2026-12-31T17:00:00Z",
+      "note": "Found live on the Yeah You Spotify show on 2026-12-31 under a rewritten title. Public duration 638s and the description match the clip. Do not post again. Still missing from Facebook."
+    },
     {
       "youtube_id": "hOZ9mP37CIc",
       "title": "Most TV Weather Reporters AREN'T Meteorologists | Bill Martin",
@@ -189,7 +204,7 @@
     {
       "youtube_id": "da2MStG-pnU",
       "title": "California's Beaches are GONE! Rising Sea Levels Get WORSE",
-      "spotify_title": "EL NIÑO + KELVIN WAVES: Nature is Warning Us!",
+      "spotify_title": "EL NI\u00d1O + KELVIN WAVES: Nature is Warning Us!",
       "spotify_episode_id": "3NO59dWxMw2JmMs7T1zR9z",
       "public_url": "https://open.spotify.com/episode/3NO59dWxMw2JmMs7T1zR9z",
       "seconds": 762,
@@ -197,9 +212,9 @@
     }
   ],
   "next_backlog": {
-    "youtube_id": "CdntLl5UA3s",
-    "title": "Why California's Record-Warm Ocean Is Fueling WORSE Storms",
-    "seconds": 639,
+    "youtube_id": "dgpN-KUDdOA",
+    "title": "Why Climate Change Gets People SO Angry",
+    "seconds": 512,
     "needs": [
       "facebook",
       "spotify"
@@ -210,20 +225,22 @@
     "folder_id": "1VA2rCvAHrFo-ZXV4TDcSn1MoePYoBok7",
     "parent_transfer": "1ouGmRu46s0VUMZLTSa5Ikp_zcNJSxS_w"
   },
-  "download_status": "2026-12-30: cloud_download_blocked. RM-Monthly-Queue/YeahYou is empty. One default yt-dlp attempt on CdntLl5UA3s hit the bot check. Stopped for this run. Posted nothing.",
+  "download_status": "2026-12-31: cloud_download_blocked. RM-Monthly-Queue/YeahYou is empty. One default yt-dlp attempt on dgpN-KUDdOA hit the bot check. Stopped for this run. Posted nothing.",
   "last_daily_check": {
-    "at_utc": "2026-12-30T18:01:30Z",
+    "at_utc": "2026-12-31T18:05:00Z",
     "timer": "cmo-yeahyou-daily",
-    "clips_on_videos_tab": 15,
-    "facebook": "New clip CdntLl5UA3s and the three older missing clips are not on Page 790379454169159. 207 Page videos and reels checked. Scheduled queue empty. Posted nothing.",
-    "spotify_result": "hOZ9mP37CIc is now live as episode 3MmORN7747RVAh4YtZ9axY (504s). CdntLl5UA3s, 3lPJRL--vp0, and e438iB-v4PA are still missing. Did not publish.",
+    "clips_on_videos_tab": 17,
+    "newest_midform": "dgpN-KUDdOA",
+    "newest_published_at": "2026-12-31T17:00:36Z",
+    "facebook": "New clip dgpN-KUDdOA and the four older missing clips are not on Page 790379454169159. 210 Page videos and reels checked. Scheduled queue empty. Posted nothing.",
+    "spotify_result": "CdntLl5UA3s is now live as episode 3lLsOf231PmsWn5ihkIEz0 under the rewritten title Chief Meteorologist WARNS California About Record King Tides (638s). dgpN-KUDdOA, 3lPJRL--vp0, and e438iB-v4PA are still missing. Did not publish.",
     "spotify_missing": [
-      "CdntLl5UA3s",
+      "dgpN-KUDdOA",
       "3lPJRL--vp0",
       "e438iB-v4PA"
     ],
-    "note": "Newest Short Is This the New American Dream? was skipped. Main channel has no new long."
+    "note": "Newest Short What Exactly Is a Kelvin Wave? was skipped. Main channel has no new long. Drive YeahYou folder empty. Staging folder has only older already-posted mp4s."
   },
-  "updated_at": "2026-12-30T18:01:30Z",
-  "digest_note": "CdntLl5UA3s is newly waiting on Drive as of 2026-12-30. hOZ9mP37CIc, 3lPJRL--vp0 and e438iB-v4PA stay on the notified list. Do not re-email those older Drive blocks."
+  "updated_at": "2026-12-31T18:05:00Z",
+  "digest_note": "dgpN-KUDdOA is newly waiting on Drive as of 2026-12-31. CdntLl5UA3s is now on Spotify and still missing from Facebook; the Drive block was already emailed on 2026-12-30. hOZ9mP37CIc, 3lPJRL--vp0 and e438iB-v4PA stay on the notified list. Do not re-email those older Drive blocks."
 }
