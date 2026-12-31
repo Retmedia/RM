@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T18:05:00Z",
+  "updated_at": "2026-12-31T18:06:32Z",
   "rules": {
     "one_email_per_pacific_day": true,
     "subject_prefix": "[CMO Graph] Daily:",
@@ -15,7 +15,7 @@
     "Lucas FB: Posted \"O maior mar que j\u00e1 vi na minha vida!\" to Facebook. https://www.facebook.com/reel/1706082824358306/",
     "Blair FB: New vlog \"160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California\" is waiting on Drive. Please add the video file to RM-Monthly-Queue/Blair so it can go to Facebook.",
     "Blair Spotify: The same Mammoth vlog is missing from Skid Kids Spotify. Please add the video file to RM-Monthly-Queue/Blair.",
-    "Yeah You: New clip \"Why Climate Change Gets People SO Angry\" is waiting on Drive. Please add the video file to RM-Monthly-Queue/YeahYou so it can go to Facebook and Spotify."
+    "Yeah You: New clip \"Why Climate Change Gets People SO Angry\" is waiting on Drive for Spotify. Please add the video file to RM-Monthly-Queue/YeahYou. Facebook is already queued for Monday."
   ],
   "today_email_sent": false,
   "today_posted_count": 1,
@@ -88,10 +88,10 @@
       "key": "yeahyou:CdntLl5UA3s:need-drive",
       "lane": "Yeah You",
       "title": "Why California's Record-Warm Ocean Is Fueling WORSE Storms",
-      "reason": "need_video_in_google_drive",
+      "reason": "facebook_queued_metricool_spotify_live",
       "first_emailed_at": "2026-12-30",
       "last_emailed_at": "2026-12-30",
-      "note": "Queued in the 2026-12-30 digest. Now live on Spotify as episode 3lLsOf231PmsWn5ihkIEz0. Still missing from Facebook. Drive empty. Do not re-email the Drive block. Do not post to Spotify again."
+      "note": "Facebook side handled 2026-12-31: queued on the Yeah You Page via Metricool for Mon Jan 4 9:00 AM PT as Chief Meteorologist WARNS California About Record King Tides. Do not Graph-post. Spotify episode 3lLsOf231PmsWn5ihkIEz0 is live. Do not post to Spotify again. Do not re-email."
     },
     {
       "key": "yeahyou:dgpN-KUDdOA:need-drive",
@@ -100,7 +100,7 @@
       "reason": "need_video_in_google_drive",
       "first_emailed_at": "2026-12-31",
       "last_emailed_at": "2026-12-31",
-      "note": "Queued in the 2026-12-31 digest. Missing from Facebook and Spotify. Drive empty. cloud_download_blocked (bot check)."
+      "note": "Queued in the 2026-12-31 digest for Spotify only. Facebook side handled: queued via Metricool for Mon Jan 4 1:00 PM PT as Why Climate Change Became So Political (40-Year Meteorologist). Do not Graph-post. Drive empty. cloud_download_blocked (bot check)."
     }
   ]
 }

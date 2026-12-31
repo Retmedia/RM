@@ -79,16 +79,6 @@
   ],
   "missing_facebook": [
     {
-      "youtube_id": "dgpN-KUDdOA",
-      "title": "Why Climate Change Gets People SO Angry",
-      "seconds": 512
-    },
-    {
-      "youtube_id": "CdntLl5UA3s",
-      "title": "Why California's Record-Warm Ocean Is Fueling WORSE Storms",
-      "seconds": 639
-    },
-    {
       "youtube_id": "hOZ9mP37CIc",
       "title": "Most TV Weather Reporters AREN'T Meteorologists | Bill Martin",
       "seconds": 505
@@ -216,9 +206,9 @@
     "title": "Why Climate Change Gets People SO Angry",
     "seconds": 512,
     "needs": [
-      "facebook",
       "spotify"
-    ]
+    ],
+    "facebook": "handled_metricool_queue"
   },
   "drive_staging": {
     "folder_name": "yeahyou-catchup-2026-12-23",
@@ -232,7 +222,7 @@
     "clips_on_videos_tab": 17,
     "newest_midform": "dgpN-KUDdOA",
     "newest_published_at": "2026-12-31T17:00:36Z",
-    "facebook": "New clip dgpN-KUDdOA and the four older missing clips are not on Page 790379454169159. 210 Page videos and reels checked. Scheduled queue empty. Posted nothing.",
+    "facebook": "dgpN-KUDdOA and CdntLl5UA3s are handled for Facebook: already queued on Page 790379454169159 via Metricool blog 6818375 (Jan 4, 1:00 PM PT and 9:00 AM PT). Graph live catalog and Graph scheduled_posts did not show those rewritten titles on 2026-12-31. Do not Graph-post either clip. Older missing Facebook clips hOZ9mP37CIc, 3lPJRL--vp0, and e438iB-v4PA were not part of this hold.",
     "spotify_result": "CdntLl5UA3s is now live as episode 3lLsOf231PmsWn5ihkIEz0 under the rewritten title Chief Meteorologist WARNS California About Record King Tides (638s). dgpN-KUDdOA, 3lPJRL--vp0, and e438iB-v4PA are still missing. Did not publish.",
     "spotify_missing": [
       "dgpN-KUDdOA",
@@ -241,6 +231,28 @@
     ],
     "note": "Newest Short What Exactly Is a Kelvin Wave? was skipped. Main channel has no new long. Drive YeahYou folder empty. Staging folder has only older already-posted mp4s."
   },
-  "updated_at": "2026-12-31T18:05:00Z",
-  "digest_note": "dgpN-KUDdOA is newly waiting on Drive as of 2026-12-31. CdntLl5UA3s is now on Spotify and still missing from Facebook; the Drive block was already emailed on 2026-12-30. hOZ9mP37CIc, 3lPJRL--vp0 and e438iB-v4PA stay on the notified list. Do not re-email those older Drive blocks."
+  "updated_at": "2026-12-31T18:06:32Z",
+  "digest_note": "dgpN-KUDdOA Facebook side is handled by the Metricool queue for Jan 4 1:00 PM PT. Spotify still needs Drive. CdntLl5UA3s Facebook side is handled by the Metricool queue for Jan 4 9:00 AM PT, and Spotify is already live. Do not Graph-post either clip. hOZ9mP37CIc, 3lPJRL--vp0 and e438iB-v4PA stay on the notified list.",
+  "facebook_handled": [
+    {
+      "youtube_id": "CdntLl5UA3s",
+      "title": "Why California's Record-Warm Ocean Is Fueling WORSE Storms",
+      "facebook_title": "Chief Meteorologist WARNS California About Record King Tides",
+      "seconds": 639,
+      "status": "queued_metricool",
+      "metricool_blog_id": "6818375",
+      "scheduled_for_pt": "2027-01-04 9:00 AM PT",
+      "note": "Already queued on the Yeah You Podcast Facebook Page via Metricool. Do not Graph-post this clip to Facebook, even if the Drive file arrives. Spotify episode 3lLsOf231PmsWn5ihkIEz0 is already live. Do not post to Spotify again."
+    },
+    {
+      "youtube_id": "dgpN-KUDdOA",
+      "title": "Why Climate Change Gets People SO Angry",
+      "facebook_title": "Why Climate Change Became So Political (40-Year Meteorologist)",
+      "seconds": 512,
+      "status": "queued_metricool",
+      "metricool_blog_id": "6818375",
+      "scheduled_for_pt": "2027-01-04 1:00 PM PT",
+      "note": "Already queued on the Yeah You Podcast Facebook Page via Metricool. Do not Graph-post this clip to Facebook, even if the Drive file arrives. Still missing from Spotify."
+    }
+  ]
 }
