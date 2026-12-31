@@ -65,20 +65,30 @@
       "facebook_url": "https://www.facebook.com/reel/1896444955030974/",
       "posted_at": "2026-12-29T18:10:18Z",
       "drive_parts_deleted": true
+    },
+    {
+      "index": 3,
+      "title": "I Rode a Scooter on a River Wave",
+      "facebook_video_id": "1046576067864965",
+      "facebook_post_id": "1755319859557812",
+      "facebook_url": "https://www.facebook.com/reel/1046576067864965/",
+      "posted_at": "2026-12-31T18:34:57Z",
+      "length_seconds": 1055.542,
+      "drive_parts_deleted": true
     }
   ],
-  "next_index": 3,
-  "next_title": "I Rode a Scooter on a River Wave",
+  "next_index": 4,
+  "next_title": "Riding a Raging Creek Straight Into Heavy Shorebreak",
   "setup": {
     "at_utc": "2026-12-26T20:10:00Z",
     "timer_subscription_id": "sub_25342ce7-dff3-4995-bfdb-67956cba7e33",
     "note": "Recipe, state, and live timer cmo-blair-creek-break-2d registered. To free the 5th timer slot, Skid Kids Spotify was folded into cmo-blair-yt-to-fb-daily. No publish on setup run. First post fires on next 10:00 AM PT slot matching */2 day-of-month."
   },
   "last_run": {
-    "at_utc": "2026-12-29T18:20:36Z",
+    "at_utc": "2026-12-31T18:54:51Z",
     "result": "posted",
-    "index": 2,
-    "title": "We Opened the Creek at Dawn and It Went Crazy"
+    "index": 3,
+    "title": "I Rode a Scooter on a River Wave"
   },
-  "updated_at": "2026-12-29T18:20:36Z"
+  "updated_at": "2026-12-31T18:54:51Z"
 }
