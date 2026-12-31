@@ -634,17 +634,18 @@
   ],
   "signed_in_as": "Ret Media info@retmediaagency.com",
   "direction": "newest to oldest, starting at Emopy6D_z2A",
-  "last_youtube_check": "oXW29iKz83k",
-  "last_youtube_check_note": "2026-12-26 9:00 AM PT daily: no newer public long than oXW29iKz83k. oXW29iKz83k and backlog a4uvOhw7oU4 are still not on Skid Kids Spotify. Drive Blair monthly folder is empty. Staging folder has a4uv thumb and description only, no MP4. Cloud yt-dlp hit the bot check. TikHub listed 1280x720 and 1920x1080 streams, but downloads from this VM returned HTTP 403 because the URLs are IP locked. Progressive itag 18 is 640x360 and was rejected. Posted nothing. Next backlog stays a4uvOhw7oU4. Pending new long stays oXW29iKz83k. Did not post to Blair Facebook. Emailed info@.",
+  "last_youtube_check": "ujvtrIUoMyo",
+  "last_youtube_check_note": "2026-12-31 9:00 AM PT daily: newest public long is 160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California, 9:45, published 2026-12-30 PT. Not on Skid Kids Spotify. oXW29iKz83k and backlog a4uvOhw7oU4 are still not on the show. Drive Blair monthly folder has no master. Staging folder still has a4uv thumb and description only, no MP4. Cloud yt-dlp hit the bot check once and stopped. Posted nothing. Next backlog stays a4uvOhw7oU4. Did not post to Blair Facebook. New Mammoth block queued for today's digest. Older Drive blocks stay on the notified list.",
   "pending_new_long": {
     "youtube_ids": [
+      "ujvtrIUoMyo",
       "oXW29iKz83k"
     ],
-    "title": "King Tides and LARGE Waves Slam Northern California",
-    "seconds": 1563,
-    "youtube_published_pt": "2026-12-25",
-    "spotify_title": "King Tides and LARGE Waves Slam Northern California (12.25.26)",
-    "note": "Missing from Spotify as of 2026-12-26 9:00 AM PT. Not posted because the cloud download failed. Post before the next backlog once a landscape file at least 1280x720 is available. Facebook already has this video as reel 4637246806590785; do not post it to Facebook from this job."
+    "title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California",
+    "seconds": 585,
+    "youtube_published_pt": "2026-12-30",
+    "spotify_title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California (12.30.26)",
+    "note": "Newest missing long as of 2026-12-31 9:00 AM PT. Post this before oXW29iKz83k and before the backlog once a landscape file at least 1280x720 is available. oXW29iKz83k is still missing from Spotify and already live on Facebook; do not post it to Facebook from this job."
   },
   "next_backlog": {
     "youtube_id": "a4uvOhw7oU4",
@@ -720,5 +721,5 @@
     "files": {},
     "note": "YdW82RbOyas Drive master, thumbnail, and manifest deleted 2026-12-25 after public episode page returned 200."
   },
-  "digest_note": "oXW29iKz83k and a4uvOhw7oU4 are already on the CMO notified list. Do not re-email the same Drive block until a master arrives or the reason changes."
+  "digest_note": "oXW29iKz83k and a4uvOhw7oU4 are already on the CMO notified list. Do not re-email those Drive blocks until a master arrives or the reason changes. ujvtrIUoMyo is a new missing long as of 2026-12-31 and may be mentioned once."
 }

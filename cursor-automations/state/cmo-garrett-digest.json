@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T15:02:00Z",
+  "updated_at": "2026-12-31T17:12:00Z",
   "rules": {
     "one_email_per_pacific_day": true,
     "subject_prefix": "[CMO Graph] Daily:",
@@ -12,11 +12,13 @@
   },
   "today_pacific": "2026-12-31",
   "today_lines": [
-    "Lucas FB: Posted \"O maior mar que já vi na minha vida!\" to Facebook. https://www.facebook.com/reel/1706082824358306/"
+    "Lucas FB: Posted \"O maior mar que já vi na minha vida!\" to Facebook. https://www.facebook.com/reel/1706082824358306/",
+    "Blair FB: New vlog \"160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California\" is waiting on Drive. Please add the video file to RM-Monthly-Queue/Blair so it can go to Facebook.",
+    "Blair Spotify: The same Mammoth vlog is missing from Skid Kids Spotify. Please add the video file to RM-Monthly-Queue/Blair."
   ],
   "today_email_sent": false,
   "today_posted_count": 1,
-  "today_waiting_count": 0,
+  "today_waiting_count": 1,
   "notified": [
     {
       "key": "yeahyou:3lPJRL--vp0:need-drive",
@@ -62,6 +64,24 @@
       "first_emailed_at": "2026-12-29",
       "last_emailed_at": "2026-12-29",
       "note": "Still missing from Facebook. Spotify episode 3MmORN7747RVAh4YtZ9axY is live as of 2026-12-30. Do not re-email the Drive block. Facebook still needs the Drive file."
+    },
+    {
+      "key": "blair-fb:ujvtrIUoMyo:need-drive",
+      "lane": "Blair FB",
+      "title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California",
+      "reason": "need_video_in_google_drive",
+      "first_emailed_at": "2026-12-31",
+      "last_emailed_at": "2026-12-31",
+      "note": "Queued in the 2026-12-31 digest. Missing from Blair Facebook. Drive Blair folder has no master. cloud_download_blocked (bot check)."
+    },
+    {
+      "key": "blair-spotify:ujvtrIUoMyo:need-drive",
+      "lane": "Blair Spotify",
+      "title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California",
+      "reason": "need_video_in_google_drive",
+      "first_emailed_at": "2026-12-31",
+      "last_emailed_at": "2026-12-31",
+      "note": "Queued in the 2026-12-31 digest. Missing from Skid Kids Spotify. Drive empty. cloud_download_blocked (bot check). Post before the older Spotify backlog once the file arrives."
     },
     {
       "key": "yeahyou:CdntLl5UA3s:need-drive",
