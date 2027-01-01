@@ -4,8 +4,23 @@ const { EventEmitter } = require('node:events');
 const { listChannelVideos, getChannelMetadata } = require('./youtube');
 const { pullTranscript, fetchVideoMetadata } = require('./transcripts');
 const storage = require('./storage');
-const { sleep, writeJSONAtomic, readJSONIfExists } = require('./utils');
+const { sleep, writeJSONAtomic, readJSONIfExists, detectPlatform } = require('./utils');
 const { wordCount } = require('./format');
+
+// Convert a UI-friendly dateRange token ('3m' / '6m' / '1y' / '2y' / 'all')
+// into the YYYYMMDD string that yt-dlp's --dateafter expects. 'all' means
+// no filter → return null and the caller omits the flag.
+function dateRangeToYmd(range) {
+  if (!range || range === 'all') return null;
+  const now = new Date();
+  const m = { '3m': -3, '6m': -6, '1y': -12, '2y': -24 }[range];
+  if (!m) return null;
+  const d = new Date(now.getFullYear(), now.getMonth() + m, now.getDate());
+  const y = d.getFullYear();
+  const mm = String(d.getMonth() + 1).padStart(2, '0');
+  const dd = String(d.getDate()).padStart(2, '0');
+  return `${y}${mm}${dd}`;
+}
 
 const ACTIVE_STATUSES = new Set([
   'starting', 'fetching-channel', 'listing-videos', 'archiving', 'cancelling',
@@ -95,7 +110,7 @@ function setStatus(state, status) {
   emit();
 }
 
-async function startArchiveJob({ channelUrl, includeShorts = false, language = 'en' }) {
+async function startArchiveJob({ channelUrl, includeShorts = false, language = 'en', dateRange = 'all' }) {
   const id = newJobId();
   const state = {
     id,
@@ -107,7 +122,7 @@ async function startArchiveJob({ channelUrl, includeShorts = false, language = '
     progress: { total: 0, done: 0, skipped: 0, failed: 0, current: null, currentTitle: null },
     error: null,
     channelKey: null,
-    options: { includeShorts: !!includeShorts, language },
+    options: { includeShorts: !!includeShorts, language, dateRange },
     controller: { abort: false, currentChild: null },
   };
   jobs.set(id, state);
@@ -195,7 +210,9 @@ async function startRetryUnavailableJob({ channelKey, language = 'en' }) {
 }
 
 async function run(state) {
-  const { includeShorts, language } = state.options;
+  const { includeShorts, language, dateRange } = state.options;
+  const platform = detectPlatform(state.channelUrl);
+  const dateAfter = dateRangeToYmd(dateRange);
 
   setStatus(state, 'fetching-channel');
   const meta = await getChannelMetadata(state.channelUrl);
@@ -210,17 +227,21 @@ async function run(state) {
     uploader: meta.uploader,
     description: meta.description,
     url: state.channelUrl,
+    platform: platform || 'youtube',
     fetched_at: new Date().toISOString(),
+    last_date_range: dateRange || 'all',
   });
 
   if (state.controller.abort) return finalize(state, 'cancelled');
 
   setStatus(state, 'listing-videos');
-  const all = await listChannelVideos(state.channelUrl);
+  const all = await listChannelVideos(state.channelUrl, { dateAfter });
   const filtered = all.filter((v) => {
     if (!v.id) return false;
     if (v.is_live || v.live_status === 'is_live' || v.live_status === 'is_upcoming') return false;
-    if (!includeShorts && isShort(v)) return false;
+    // Shorts heuristic only applies to YouTube — TikTok and Instagram are
+    // inherently short-form and the creator didn't ask for them to be excluded.
+    if (platform === 'youtube' && !includeShorts && isShort(v)) return false;
     return true;
   });
 

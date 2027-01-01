@@ -10,17 +10,26 @@ const YT_DLP = path.resolve(
   process.platform === 'win32' ? 'yt-dlp.exe' : 'yt-dlp'
 );
 
-async function listChannelVideos(channelUrl) {
+// Supported platforms. yt-dlp's own extractor picks the right one from the
+// URL — we don't have to do anything per-platform here beyond widening the
+// validator to let them through.
+
+// List every video on a channel / profile. `dateAfter` (YYYYMMDD) caps the
+// pull to videos uploaded on or after that date, which powers the
+// "last 3 months / 6 months / 1 year / 2 years" selectors.
+async function listChannelVideos(channelUrl, { dateAfter } = {}) {
   if (!isSafeChannelUrl(channelUrl)) {
-    throw new Error('Refusing to run yt-dlp on a non-YouTube URL');
+    throw new Error('Refusing to run yt-dlp on an unsupported URL');
   }
   const args = [
     '--flat-playlist',
     '--dump-json',
     '--no-warnings',
     '--ignore-errors',
-    channelUrl,
   ];
+  if (dateAfter) args.push('--dateafter', String(dateAfter));
+  args.push(channelUrl);
+
   const { stdout } = await execFileP(YT_DLP, args, {
     encoding: 'utf8',
     maxBuffer: 256 * 1024 * 1024,
@@ -41,7 +50,7 @@ async function listChannelVideos(channelUrl) {
 
 async function getChannelMetadata(channelUrl) {
   if (!isSafeChannelUrl(channelUrl)) {
-    throw new Error('Refusing to run yt-dlp on a non-YouTube URL');
+    throw new Error('Refusing to run yt-dlp on an unsupported URL');
   }
   const args = [
     '--playlist-items', '0',

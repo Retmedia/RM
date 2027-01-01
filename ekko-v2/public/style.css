@@ -553,6 +553,26 @@ textarea {
   font-family: inherit;
 }
 
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem;
+}
+
+/* Platform dots — small coloured markers in the sidebar so operators can
+   tell a YouTube channel from an Instagram or TikTok one at a glance. */
+.platform-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  margin-left: auto;
+  box-shadow: 0 0 6px currentColor;
+}
+.platform-dot.platform-instagram { color: #e1306c; background: #e1306c; }
+.platform-dot.platform-tiktok { color: #00f2ea; background: #00f2ea; }
+.platform-dot.platform-youtube { color: #ff0000; background: #ff0000; }
+
 .banner {
   display: flex;
   align-items: center;

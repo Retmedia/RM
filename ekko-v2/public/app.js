@@ -311,10 +311,15 @@ function renderChannelList() {
     return;
   }
   for (const c of state.channels) {
+    const platform = c.platform && c.platform !== 'youtube' ? c.platform : null;
     const item = h('div', {
       class: 'nav-item' + (state.currentChannel?.key === c.key && state.view === 'channel' ? ' active' : ''),
       onclick: () => navigate('channel', { key: c.key }),
-    }, h('span', {}, c.title || c.key));
+      title: platform ? platformLabel(platform) : 'YouTube',
+    },
+      h('span', {}, c.title || c.key),
+      platform ? h('span', { class: `platform-dot platform-${platform}` }) : null,
+    );
     list.appendChild(item);
   }
 }
@@ -359,11 +364,24 @@ function renderHome() {
   // Archive form card
   const form = h('form', { id: 'job-form', onsubmit: onStartJob },
     h('label', {}, 'Channel URL',
-      h('input', { type: 'url', name: 'channelUrl', placeholder: 'https://www.youtube.com/@channel', required: true, autofocus: true })),
+      h('input', { type: 'url', name: 'channelUrl',
+        placeholder: 'https://youtube.com/@channel · instagram.com/handle · tiktok.com/@handle',
+        required: true, autofocus: true })),
     h('label', {}, 'Customer name (optional — used in delivery email)',
       h('input', { type: 'text', name: 'customerName', placeholder: 'e.g. Jamie' })),
-    h('label', {}, 'Subtitle language',
-      h('input', { type: 'text', name: 'language', value: 'en' })),
+    h('div', { class: 'form-row' },
+      h('label', {}, 'Date range',
+        h('select', { name: 'dateRange' },
+          h('option', { value: 'all' }, 'All time'),
+          h('option', { value: '2y' }, 'Last 2 years'),
+          h('option', { value: '1y' }, 'Last year'),
+          h('option', { value: '6m' }, 'Last 6 months'),
+          h('option', { value: '3m' }, 'Last 3 months'),
+        )),
+      h('label', {}, 'Subtitle language',
+        h('input', { type: 'text', name: 'language', value: 'en' })),
+    ),
+    h('p', { class: 'helper' }, 'Instagram + TikTok support pulls captions only where the creator enabled auto-captions. Videos without caption tracks will show as Unavailable.'),
     h('div', {}, h('button', { type: 'submit', class: 'primary' }, 'Start archive')),
   );
   const archiveCard = h('div', { class: 'card' }, h('h2', {}, 'Archive a channel'), form);
@@ -554,6 +572,20 @@ function formatWordCountClient(n) {
   return `${m >= 10 ? Math.round(m) : rounded.toFixed(1)} million`;
 }
 
+function platformLabel(p) {
+  return { youtube: 'YouTube', instagram: 'Instagram', tiktok: 'TikTok' }[p] || p;
+}
+
+function dateRangeLabel(r) {
+  return {
+    '3m': 'Last 3 months',
+    '6m': 'Last 6 months',
+    '1y': 'Last year',
+    '2y': 'Last 2 years',
+    all: 'All time',
+  }[r] || r;
+}
+
 function jobStatusClass(s) {
   if (s === 'done') return 'ok';
   if (s === 'error') return 'err';
@@ -638,9 +670,11 @@ async function renderChannelView(key) {
   renderChannelList();
 
   const subtitleParts = [];
+  if (ch.platform && ch.platform !== 'youtube') subtitleParts.push(platformLabel(ch.platform));
   if (ch.customer_name) subtitleParts.push(`For: ${ch.customer_name}`);
   if (ch.last_pull_finished_at) subtitleParts.push(`Last pulled ${fmtDateTime(ch.last_pull_finished_at)}`);
   else if (ch.fetched_at) subtitleParts.push(`Registered ${fmtDateTime(ch.fetched_at)}`);
+  if (ch.last_date_range && ch.last_date_range !== 'all') subtitleParts.push(`Range: ${dateRangeLabel(ch.last_date_range)}`);
   if (ch.delivered) subtitleParts.push('✓ Delivered');
 
   // Header
@@ -1431,6 +1465,7 @@ async function onStartJob(e) {
   const body = {
     channelUrl: fd.get('channelUrl'),
     language: fd.get('language') || 'en',
+    dateRange: fd.get('dateRange') || 'all',
   };
   // Guard: refuse to spawn a second pull for a URL that's already running.
   const dupActive = state.jobs.find((j) => j.channelUrl === body.channelUrl && isJobActive(j));

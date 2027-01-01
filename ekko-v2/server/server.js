@@ -307,14 +307,16 @@ app.get('/api/channels/:key/delivery-email', async (req, res, next) => {
 
 app.post('/api/jobs', async (req, res, next) => {
   try {
-    const { channelUrl, includeShorts, language } = req.body || {};
+    const { channelUrl, includeShorts, language, dateRange } = req.body || {};
     if (!isSafeChannelUrl(channelUrl)) {
-      return res.status(400).json({ error: 'channelUrl must be a YouTube URL' });
+      return res.status(400).json({ error: 'channelUrl must be a YouTube, Instagram, or TikTok URL' });
     }
+    const allowedRanges = new Set(['3m', '6m', '1y', '2y', 'all']);
     const id = await startArchiveJob({
       channelUrl,
       includeShorts: !!includeShorts,
       language: typeof language === 'string' && language.trim() ? language.trim() : 'en',
+      dateRange: allowedRanges.has(dateRange) ? dateRange : 'all',
     });
     res.json({ jobId: id });
   } catch (e) { next(e); }
