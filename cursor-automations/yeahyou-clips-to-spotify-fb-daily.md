@@ -69,7 +69,7 @@ Use the exact YouTube title and the same YouTube thumbnail (`maxresdefault` / `h
 These Clips midforms are already queued on the Yeah You Podcast Facebook Page via Metricool blog `6818375`. The Graph lane must not post them to Facebook, even if the file later appears in Drive. Spotify is separate.
 
 - `CdntLl5UA3s` **Why California's Record-Warm Ocean Is Fueling WORSE Storms**: queued Mon Jan 4, 2027, 9:00 AM PT as **Chief Meteorologist WARNS California About Record King Tides**. Spotify is already live. Do not post this clip to Spotify again.
-- `dgpN-KUDdOA` **Why Climate Change Gets People SO Angry**: queued Mon Jan 4, 2027, 1:00 PM PT as **Why Climate Change Became So Political (40-Year Meteorologist)**. Still missing from Spotify.
+- `dgpN-KUDdOA` **Why Climate Change Gets People SO Angry**: queued Mon Jan 4, 2027, 1:00 PM PT as **Why Climate Change Became So Political (40-Year Meteorologist)**. Spotify is already live. Do not post this clip to Spotify again.
 
 ## Non-goals
 

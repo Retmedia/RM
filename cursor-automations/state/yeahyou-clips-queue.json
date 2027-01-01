@@ -149,7 +149,7 @@
       "spotify_url": "https://open.spotify.com/episode/3lLsOf231PmsWn5ihkIEz0",
       "seconds": 638,
       "published_at": "2026-12-31T17:00:00Z",
-      "note": "Found live on the Yeah You Spotify show on 2026-12-31 under a rewritten title. Public duration 638s and the description match the clip. Do not post again. Still missing from Facebook."
+      "note": "Found live on the Yeah You Spotify show on 2026-12-31 under a rewritten title. Public duration 638s and the description match the clip. Do not post again. Facebook side stays handled by the Metricool queue for Jan 4 9:00 AM PT. Do not Graph-post, even if the Drive file arrives."
     },
     {
       "youtube_id": "hOZ9mP37CIc",
@@ -256,7 +256,7 @@
     "spotify_missing": [],
     "note": "Newest Short GTA 6 is RUINING American Lives was skipped. Main channel has no new long. Drive YeahYou folder empty."
   },
-  "updated_at": "2027-01-01T18:10:00Z",
+  "updated_at": "2027-01-01T19:02:00Z",
   "digest_note": "New clip GG9U2TJS3_4 needs Drive for Facebook. Spotify is already scheduled for Jan 3. Do not Graph-post CdntLl5UA3s or dgpN-KUDdOA. Climate clip Spotify is now live. Older Facebook Drive blocks stay on the notified list.",
   "facebook_handled": [
     {
