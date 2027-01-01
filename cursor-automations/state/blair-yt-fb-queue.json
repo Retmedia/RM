@@ -31,25 +31,32 @@
       "never_retry_upload_without_live_recheck": true
     }
   },
-  "dedupe_sync_at": "2026-12-31T17:10:00Z",
+  "dedupe_sync_at": "2027-01-01T17:10:00Z",
   "last_daily_check": {
-    "at_utc": "2026-12-31T17:10:00Z",
+    "at_utc": "2027-01-01T17:10:00Z",
     "timer": "cmo-blair-yt-to-fb-daily",
-    "result": "posted_nothing_new_long_needs_drive",
+    "result": "posted_nothing_new_long_still_needs_drive",
     "drive_folder_empty": true,
     "last_7_day_longs": [
-      {"youtube_id": "ujvtrIUoMyo", "title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California", "seconds": 585, "youtube_published_utc": "2026-12-31T06:30:28Z", "status": "missing_needs_drive", "note": "Public long on @SkidKids /videos. Not on Blair Facebook by title or duration. Duration neighbor Skimboarding Out to Waves at The Wedge is a different older video. Drive Blair folder has no master. Cloud yt-dlp hit the bot check once and stopped. Do not post until a landscape master is in Drive."},
-      {"youtube_id": "oXW29iKz83k", "title": "King Tides and LARGE Waves Slam Northern California", "seconds": 1563, "status": "already_on_page", "facebook_video_id": "4637246806590785", "facebook_post_id": "128821937198419_1748533106903154", "facebook_length": 1562.977},
-      {"youtube_id": "YdW82RbOyas", "title": "Bluff Collapses Below Laguna Beach Homes", "seconds": 990, "facebook_video_id": "1941705440578509", "facebook_length": 989.286, "status": "already_on_page"}
+      {
+        "youtube_id": "ujvtrIUoMyo",
+        "title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California",
+        "seconds": 585,
+        "youtube_published_utc": "2026-12-31T06:30:28Z",
+        "status": "missing_needs_drive",
+        "note": "Still the newest public long on @SkidKids /videos. Not on Blair Facebook by title or duration in 300 Page videos. No scheduled posts. Drive Blair folder has no master. Already on the notified list from 2026-12-31. Did not retry the blocked cloud download. Do not post until a landscape master is in Drive."
+      }
     ],
     "scheduled_posts": 0,
-    "note": "Dec 31 9:00 AM PT timer. Drive folder Blair has no video master. Newest public long is the Mammoth atmospheric river vlog, missing from the Page. Locked Pacifica reel 4637246806590785 is still live. Scheduled posts empty. Posted nothing. Did not repost oXW29iKz83k. Cloud download blocked."
+    "note": "Jan 1 9:00 AM PT timer. No new public long since the Mammoth vlog. Newer uploads are Shorts and were skipped. Mammoth vlog still missing from the Page. Locked Pacifica reel 4637246806590785 is still live and was not reposted. Drive folder Blair has only the Creek-Break subfolder, no video master. Posted nothing. Digest line not repeated because this Drive block was already emailed on 2026-12-31."
   },
   "already_on_facebook": [
     {
       "youtube_id": "oXW29iKz83k",
       "title": "King Tides and LARGE Waves Slam Northern California",
-      "facebook_video_ids": ["4637246806590785"],
+      "facebook_video_ids": [
+        "4637246806590785"
+      ],
       "facebook_post_id": "128821937198419_1748533106903154",
       "seconds": 1563,
       "created_time_utc": "2026-12-25T18:06:05+0000",
@@ -61,7 +68,9 @@
     {
       "youtube_id": "YdW82RbOyas",
       "title": "Bluff Collapses Below Laguna Beach Homes",
-      "facebook_video_ids": ["1941705440578509"],
+      "facebook_video_ids": [
+        "1941705440578509"
+      ],
       "seconds": 989.286,
       "created_time_utc": "2026-12-24T15:26:34+0000",
       "permalink": "https://www.facebook.com/reel/1941705440578509/",
@@ -70,8 +79,12 @@
     {
       "youtube_id": "ISTtz9jkyII",
       "title": "Waves + King Tides cause Bluff Collapse in Laguna Beach",
-      "facebook_video_ids": ["1883520912796654"],
-      "reported_duplicate_facebook_video_ids": ["1579476023943614"],
+      "facebook_video_ids": [
+        "1883520912796654"
+      ],
+      "reported_duplicate_facebook_video_ids": [
+        "1579476023943614"
+      ],
       "seconds": 1059.429,
       "created_time_utc": "2026-12-23T18:17:42+0000",
       "permalink": "https://www.facebook.com/reel/1883520912796654/",
@@ -80,33 +93,44 @@
     {
       "youtube_id": "Emopy6D_z2A",
       "title": "California's Ocean is Steaming Hot in December!",
-      "facebook_video_ids": ["4636297320020682"],
+      "facebook_video_ids": [
+        "4636297320020682"
+      ],
       "seconds": 1111.585,
       "permalink": "https://www.facebook.com/reel/4636297320020682/"
     },
     {
       "youtube_id": "CTT96FQuFjI",
       "title": "A Shovel Made This Wave",
-      "facebook_video_ids": ["1015084394529311", "1473715681601649"],
+      "facebook_video_ids": [
+        "1015084394529311",
+        "1473715681601649"
+      ],
       "seconds": 1031.43,
       "note": "Historical double-post already on Page. Never add a third."
     },
     {
       "youtube_id": "0hedJQ8xcDA",
       "title": "High Tide VS Low Tide: Where Did The Sand Go in Laguna Beach?",
-      "facebook_video_ids": ["3249450431929733"],
+      "facebook_video_ids": [
+        "3249450431929733"
+      ],
       "seconds": 1940.653
     },
     {
       "youtube_id": "NbMy1JVTFOA",
       "title": "70mph Winds make Perfect Waves for Surfing in Laguna Beach",
-      "facebook_video_ids": ["1488260503236568"],
+      "facebook_video_ids": [
+        "1488260503236568"
+      ],
       "seconds": 1399.095
     },
     {
       "youtube_id": "LUxPZK-K1bA",
       "title": "California Experiences 70mph Winds and 9inches of Rain",
-      "facebook_video_ids": ["2184120268980501"],
+      "facebook_video_ids": [
+        "2184120268980501"
+      ],
       "seconds": 1368.211
     }
   ],
