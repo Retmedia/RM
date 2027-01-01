@@ -20,67 +20,55 @@
     "cloud_only": true,
     "no_mac_screen": true
   },
-  "run_date": "2026-12-31",
-  "run_note": "Daily timer 6:00 AM PT. Posted one clip. Older TikToks from 770591 through 771559, and 771289, were already on Facebook by footage. TikTok 7712629124648422708 O maior mar que já vi na minha vida! was missing from live reels, page videos, and the full scheduled queue. Do not post 7712629124648422708 again. No new YouTube long.",
+  "run_date": "2027-01-01",
+  "run_note": "Daily timer 6:00 AM PT. Posted one clip. TikTok 7715947110553701684 The best summer activity this year in Rio is already live. TikTok 7716293401976655112 was already live under a different caption. TikTok 7717079534998129921 We made it is already live. TikTok 7716903707828325633 Last one takes the win was missing from live videos and the scheduled queue. Do not post 7716903707828325633 again. Do not post 7712629124648422708 again. No new YouTube long.",
   "posted_this_run": {
-    "tiktok_id": "7712629124648422708",
-    "caption": "O maior mar que já vi na minha vida!",
-    "seconds": 51.943,
-    "facebook_video_id": "1706082824358306",
-    "facebook_url": "https://www.facebook.com/reel/1706082824358306/",
+    "tiktok_id": "7716903707828325633",
+    "caption": "Last one takes the win \ud83e\udd79",
+    "seconds": 62.347,
+    "facebook_video_id": "1860928898486131",
+    "facebook_url": "https://www.facebook.com/reel/1860928898486131/",
     "status": "ready and published"
   },
   "already_on_facebook_checked_this_run": [
     {
-      "tiktok_id": "7705916929231408390",
-      "facebook_video_id": "2394749184625898",
-      "seconds": 61.579,
-      "note": "Same cave clip already on Facebook. Do not post again."
+      "tiktok_id": "7715947110553701684",
+      "facebook_video_id": "1170094948964505",
+      "seconds": 62,
+      "note": "The best summer activity this year in Rio is already on Facebook. Do not post again."
     },
     {
-      "tiktok_id": "7711527593782021382",
-      "facebook_video_id": "1492361532751450",
-      "seconds": 60,
-      "note": "The board that change my life is already live as The decision that change my life. Same footage. Do not post again."
+      "tiktok_id": "7716293401976655112",
+      "facebook_video_id": "983899751187287",
+      "seconds": 61.19,
+      "note": "Explanation clip is already live as Vi esse video do vinicius magalh\u00e3es. Same footage. Do not post again."
     },
     {
-      "tiktok_id": "7712893081850236212",
-      "facebook_video_id": "1194951979527570",
-      "seconds": 88,
-      "note": "Invadindo a Swatch nines is already on Facebook. Same footage. Do not post again."
-    },
-    {
-      "tiktok_id": "7715128867240922374",
-      "facebook_video_id": "1179999877891444",
-      "seconds": 18,
-      "note": "If chicken Joe was a Skimboarder is already on Facebook. Same footage. Do not post again."
-    },
-    {
-      "tiktok_id": "7715593382806048052",
-      "facebook_video_id": "1663147872115010",
-      "seconds": 25,
-      "note": "It might be the best feeling in the world is already on Facebook. Same footage. Do not post again."
+      "tiktok_id": "7717079534998129921",
+      "facebook_video_id": "1707266524519920",
+      "seconds": 8.567,
+      "note": "We made it is already on Facebook. Do not post again."
     }
   ],
   "dedupe_this_run": {
-    "scheduled_posts_checked": 192,
+    "scheduled_posts_checked": 176,
     "page_videos_checked": 1500,
-    "note": "Caption O maior mar que já vi na minha vida! was absent from live videos and the scheduled queue before publish. Duration neighbors and thumbnail matches were footage-compared and were different sessions. After publish the caption is live once."
+    "note": "Caption Last one takes the win was absent from live videos and the scheduled queue before publish. Closest duration neighbors were footage-compared and were different sessions. After publish the caption is live once, length 62.347s, ready and published."
   },
   "next_candidate_needs_same_video_check": {
-    "tiktok_id": "7715947110553701684",
-    "caption": "The best “summer” activity this year in Rio 🙃",
-    "seconds": 62,
-    "note": "Next oldest clip after the ones already confirmed on Facebook. Confirm with a fresh same-video check against live reels, page videos, and the full scheduled queue before posting."
+    "tiktok_id": "7717475683060026625",
+    "caption": "Por palavras ser\u00e1 sempre um desafio descrever mas ser\u00e1 que essa explica\u00e7\u00e3o chega perto? \ud83e\udd14",
+    "seconds": 70,
+    "note": "Next oldest clip after Last one takes the win and We made it. Confirm with a fresh same-video check against live reels, page videos, and the full scheduled queue before posting."
   },
   "youtube_long_check": {
     "newest_long_id": "tj2id5I19g8",
-    "title": "Quebrei a clavícula no primeiro swell da temporada em Nazaré",
+    "title": "Quebrei a clav\u00edcula no primeiro swell da temporada em Nazar\u00e9",
     "seconds": 1359,
     "result": "no new long",
     "facebook_video_id": "2034347050566515",
     "facebook_url": "https://www.facebook.com/reel/2034347050566515/",
     "status": "ready and published",
-    "note": "Still the newest long on 2026-12-31. Do not post tj2id5I19g8 again."
+    "note": "Still the newest long on 2027-01-01. Drive folder RM-Monthly-Queue/Lucas is empty. Do not post tj2id5I19g8 again."
   }
 }

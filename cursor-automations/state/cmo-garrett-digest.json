@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T19:01:46Z",
+  "updated_at": "2027-01-01T14:22:00Z",
   "rules": {
     "one_email_per_pacific_day": true,
     "subject_prefix": "[CMO Graph] Daily:",
@@ -10,19 +10,15 @@
     "no_youtube_cookies": true,
     "cloud_ytdlp_once_then_stop": true
   },
-  "today_pacific": "2026-12-31",
+  "today_pacific": "2027-01-01",
   "today_lines": [
-    "Lucas FB: Posted \"O maior mar que j\u00e1 vi na minha vida!\" to Facebook. https://www.facebook.com/reel/1706082824358306/",
-    "Blair FB: New vlog \"160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California\" is waiting on Drive. Please add the video file to RM-Monthly-Queue/Blair so it can go to Facebook.",
-    "Blair Spotify: The same Mammoth vlog is missing from Skid Kids Spotify. Please add the video file to RM-Monthly-Queue/Blair.",
-    "Yeah You: New clip \"Why Climate Change Gets People SO Angry\" is waiting on Drive for Spotify. Please add the video file to RM-Monthly-Queue/YeahYou. Facebook is already queued for Monday.",
-    "Blair Creek Break: Posted \"I Rode a Scooter on a River Wave\" to Facebook. https://www.facebook.com/reel/1046576067864965/"
+    "Lucas FB: Posted \"Last one takes the win\" to Facebook. https://www.facebook.com/reel/1860928898486131/"
   ],
-  "today_email_sent": true,
-  "today_email_sent_at": "2026-12-31T19:01:46Z",
-  "today_email_message_id": "1a2cd7accf1dd3fa",
-  "today_posted_count": 2,
-  "today_waiting_count": 2,
+  "today_email_sent": false,
+  "today_email_sent_at": null,
+  "today_email_message_id": null,
+  "today_posted_count": 1,
+  "today_waiting_count": 0,
   "notified": [
     {
       "key": "yeahyou:3lPJRL--vp0:need-drive",
