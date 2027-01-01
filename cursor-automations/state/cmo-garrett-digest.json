@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T14:22:00Z",
+  "updated_at": "2027-01-01T18:10:00Z",
   "rules": {
     "one_email_per_pacific_day": true,
     "subject_prefix": "[CMO Graph] Daily:",
@@ -12,13 +12,14 @@
   },
   "today_pacific": "2027-01-01",
   "today_lines": [
-    "Lucas FB: Posted \"Last one takes the win\" to Facebook. https://www.facebook.com/reel/1860928898486131/"
+    "Lucas FB: Posted \"Last one takes the win\" to Facebook. https://www.facebook.com/reel/1860928898486131/",
+    "Yeah You: New clip \"Parents Are on Their Phones MORE Than Kids\" is waiting on Drive for Facebook. Please add the video file to RM-Monthly-Queue/YeahYou. Spotify is already scheduled for Jan 3."
   ],
   "today_email_sent": false,
   "today_email_sent_at": null,
   "today_email_message_id": null,
   "today_posted_count": 1,
-  "today_waiting_count": 0,
+  "today_waiting_count": 1,
   "notified": [
     {
       "key": "yeahyou:3lPJRL--vp0:need-drive",
@@ -27,7 +28,7 @@
       "reason": "need_video_in_google_drive",
       "first_emailed_at": "2026-12-27",
       "last_emailed_at": "2026-12-28",
-      "note": "Missing from Facebook and Spotify. Drive empty. Cloud download blocked."
+      "note": "Still missing from Facebook. Spotify episode 2ztn8BY1l3zw8NKnFWODZk is scheduled for Jan 2 under a rewritten title. Do not post to Spotify again. Do not re-email the Drive block. Facebook still needs the Drive file."
     },
     {
       "key": "yeahyou:e438iB-v4PA:need-drive",
@@ -36,7 +37,7 @@
       "reason": "need_video_in_google_drive",
       "first_emailed_at": "2026-12-27",
       "last_emailed_at": "2026-12-28",
-      "note": "Missing from Facebook and Spotify. Drive empty. Cloud download blocked."
+      "note": "Still missing from Facebook. Spotify episode 2THZmKKhlgIdK4QJAzOY92 is scheduled for Jan 15 under a rewritten title. Do not post to Spotify again. Do not re-email the Drive block. Facebook still needs the Drive file."
     },
     {
       "key": "blair-spotify:oXW29iKz83k:need-drive",
@@ -96,10 +97,19 @@
       "key": "yeahyou:dgpN-KUDdOA:need-drive",
       "lane": "Yeah You",
       "title": "Why Climate Change Gets People SO Angry",
-      "reason": "need_video_in_google_drive",
+      "reason": "facebook_queued_metricool_spotify_live",
       "first_emailed_at": "2026-12-31",
       "last_emailed_at": "2026-12-31",
-      "note": "Queued in the 2026-12-31 digest for Spotify only. Facebook side handled: queued via Metricool for Mon Jan 4 1:00 PM PT as Why Climate Change Became So Political (40-Year Meteorologist). Do not Graph-post. Drive empty. cloud_download_blocked (bot check)."
+      "note": "Facebook side handled: queued via Metricool for Mon Jan 4 1:00 PM PT as Why Climate Change Became So Political (40-Year Meteorologist). Do not Graph-post. Spotify episode 0hpK0RnB8DvjCmxZTMBeUq is live as of 2027-01-01. Do not post to Spotify again. Do not re-email."
+    },
+    {
+      "key": "yeahyou:GG9U2TJS3_4:need-drive",
+      "lane": "Yeah You",
+      "title": "Parents Are on Their Phones MORE Than Kids",
+      "reason": "need_video_in_google_drive",
+      "first_emailed_at": "2027-01-01",
+      "last_emailed_at": "2027-01-01",
+      "note": "Queued for the 2027-01-01 digest. Missing from Facebook. Spotify episode 3qnMajbtwFeh44n2ErE3gp is scheduled for Jan 3. Drive empty. cloud_download_blocked (bot check). Metricool queue was not readable this run, so do not Graph-post until that queue is checked."
     }
   ]
 }
