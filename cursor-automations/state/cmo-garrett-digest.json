@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T18:10:00Z",
+  "updated_at": "2027-01-01T18:22:00Z",
   "rules": {
     "one_email_per_pacific_day": true,
     "subject_prefix": "[CMO Graph] Daily:",
@@ -13,12 +13,13 @@
   "today_pacific": "2027-01-01",
   "today_lines": [
     "Lucas FB: Posted \"Last one takes the win\" to Facebook. https://www.facebook.com/reel/1860928898486131/",
-    "Yeah You: New clip \"Parents Are on Their Phones MORE Than Kids\" is waiting on Drive for Facebook. Please add the video file to RM-Monthly-Queue/YeahYou. Spotify is already scheduled for Jan 3."
+    "Yeah You: New clip \"Parents Are on Their Phones MORE Than Kids\" is waiting on Drive for Facebook. Please add the video file to RM-Monthly-Queue/YeahYou. Spotify is already scheduled for Jan 3.",
+    "Blair Creek Break: Posted \"Riding a Raging Creek Straight Into Heavy Shorebreak\" to Facebook. https://www.facebook.com/reel/1755146982665757/"
   ],
   "today_email_sent": false,
   "today_email_sent_at": null,
   "today_email_message_id": null,
-  "today_posted_count": 1,
+  "today_posted_count": 2,
   "today_waiting_count": 1,
   "notified": [
     {
