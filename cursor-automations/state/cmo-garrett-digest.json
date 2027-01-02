@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T19:02:00Z",
+  "updated_at": "2027-01-02T06:12:00Z",
   "rules": {
     "one_email_per_pacific_day": true,
     "subject_prefix": "[CMO Graph] Daily:",
@@ -71,10 +71,10 @@
       "key": "blair-fb:ujvtrIUoMyo:need-drive",
       "lane": "Blair FB",
       "title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California",
-      "reason": "need_video_in_google_drive",
+      "reason": "facebook_handled_metricool",
       "first_emailed_at": "2026-12-31",
       "last_emailed_at": "2026-12-31",
-      "note": "Queued in the 2026-12-31 digest. Missing from Blair Facebook. Drive Blair folder has no master. cloud_download_blocked (bot check)."
+      "note": "Facebook side handled 2027-01-01 evening: Garrett is posting this to Blair Facebook via Metricool tonight. Do not Graph-post. Dropped the waiting-on-Drive Facebook digest line. Spotify still needs Drive and stays on blair-spotify:ujvtrIUoMyo:need-drive. Do not re-email the Facebook side."
     },
     {
       "key": "blair-spotify:ujvtrIUoMyo:need-drive",

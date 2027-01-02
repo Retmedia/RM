@@ -27,29 +27,61 @@
       "check_state_by_normalized_title": true,
       "check_live_facebook_page_videos_and_reels": true,
       "check_scheduled_posts": true,
+      "check_metricool_scheduled_queue": true,
+      "metricool_blog_id": "6817751",
       "match_duration_tolerance_seconds": 5,
-      "never_retry_upload_without_live_recheck": true
+      "never_retry_upload_without_live_recheck": true,
+      "skip_if_facebook_handled": true
     }
   },
-  "dedupe_sync_at": "2027-01-01T17:10:00Z",
+  "dedupe_sync_at": "2027-01-02T06:12:00Z",
   "last_daily_check": {
-    "at_utc": "2027-01-01T17:10:00Z",
+    "at_utc": "2027-01-02T06:12:00Z",
     "timer": "cmo-blair-yt-to-fb-daily",
-    "result": "posted_nothing_new_long_still_needs_drive",
+    "result": "posted_nothing_two_metricool_holds",
     "drive_folder_empty": true,
     "last_7_day_longs": [
+      {
+        "youtube_id": "sZPMfLAXyXo",
+        "title": "Flash Flooding and Beach Erosion in Laguna Beach",
+        "seconds": 658,
+        "status": "facebook_handled_metricool",
+        "note": "Garrett is posting this to Blair Facebook via Metricool tonight. Marked handled for Facebook. Do not Graph-post, even if the Drive file arrives. Spotify stays separate."
+      },
       {
         "youtube_id": "ujvtrIUoMyo",
         "title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California",
         "seconds": 585,
         "youtube_published_utc": "2026-12-31T06:30:28Z",
-        "status": "missing_needs_drive",
-        "note": "Still the newest public long on @SkidKids /videos. Not on Blair Facebook by title or duration in 300 Page videos. No scheduled posts. Drive Blair folder has no master. Already on the notified list from 2026-12-31. Did not retry the blocked cloud download. Do not post until a landscape master is in Drive."
+        "status": "facebook_handled_metricool",
+        "note": "Garrett is posting this to Blair Facebook via Metricool tonight. Marked handled for Facebook. Do not Graph-post, even if the Drive file arrives. Spotify still needs Drive and stays on the notified list."
       }
     ],
     "scheduled_posts": 0,
-    "note": "Jan 1 9:00 AM PT timer. No new public long since the Mammoth vlog. Newer uploads are Shorts and were skipped. Mammoth vlog still missing from the Page. Locked Pacifica reel 4637246806590785 is still live and was not reposted. Drive folder Blair has only the Creek-Break subfolder, no video master. Posted nothing. Digest line not repeated because this Drive block was already emailed on 2026-12-31."
+    "note": "Jan 1 evening hold update. Flash Flooding and Mammoth are handled for Facebook via Garrett Metricool posts. Do not Graph-post either. Pacifica reel stays locked. Spotify for Mammoth is unchanged. Posted nothing."
   },
+  "facebook_handled": [
+    {
+      "youtube_id": "sZPMfLAXyXo",
+      "title": "Flash Flooding and Beach Erosion in Laguna Beach",
+      "seconds": 658,
+      "status": "queued_metricool_by_garrett",
+      "metricool_blog_id": "6817751",
+      "facebook_page_id": "128821937198419",
+      "handled_at": "2027-01-02T06:12:00Z",
+      "note": "Garrett is posting this to Blair Facebook via Metricool tonight. Do not Graph-post this vlog to Facebook, even if the Drive file arrives. Spotify stays separate."
+    },
+    {
+      "youtube_id": "ujvtrIUoMyo",
+      "title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California",
+      "seconds": 585,
+      "status": "queued_metricool_by_garrett",
+      "metricool_blog_id": "6817751",
+      "facebook_page_id": "128821937198419",
+      "handled_at": "2027-01-02T06:12:00Z",
+      "note": "Garrett is posting this to Blair Facebook via Metricool tonight. Do not Graph-post this vlog to Facebook, even if the Drive file arrives. Spotify still needs Drive and is unchanged."
+    }
+  ],
   "already_on_facebook": [
     {
       "youtube_id": "oXW29iKz83k",
