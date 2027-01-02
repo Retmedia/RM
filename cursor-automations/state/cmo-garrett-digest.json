@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T14:17:00Z",
+  "updated_at": "2027-01-02T14:18:24Z",
   "rules": {
     "one_email_per_pacific_day": true,
     "subject_prefix": "[CMO Graph] Daily:",
@@ -12,7 +12,7 @@
   },
   "today_pacific": "2027-01-02",
   "today_lines": [
-    "Lucas FB: Posted \"Por palavras será sempre um desafio descrever\" to Facebook. https://www.facebook.com/reel/1232339229439370/"
+    "Lucas FB: Posted \"Por palavras ser\u00e1 sempre um desafio descrever\" to Facebook. https://www.facebook.com/reel/1232339229439370/"
   ],
   "today_email_sent": false,
   "today_email_sent_at": null,
@@ -69,10 +69,10 @@
       "key": "blair-fb:ujvtrIUoMyo:need-drive",
       "lane": "Blair FB",
       "title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California",
-      "reason": "facebook_handled_metricool",
+      "reason": "facebook_live_metricool",
       "first_emailed_at": "2026-12-31",
       "last_emailed_at": "2026-12-31",
-      "note": "Facebook side handled 2027-01-01 evening: Garrett is posting this to Blair Facebook via Metricool tonight. Do not Graph-post. Dropped the waiting-on-Drive Facebook digest line. Spotify still needs Drive and stays on blair-spotify:ujvtrIUoMyo:need-drive. Do not re-email the Facebook side."
+      "note": "Facebook side live 2027-01-01 10:58 PM PT via Metricool as reel 1183357031144745. Do not Graph-post. No waiting-on-Drive Facebook digest line. Spotify still needs Drive and stays on blair-spotify:ujvtrIUoMyo:need-drive. Do not re-email the Facebook side."
     },
     {
       "key": "blair-spotify:ujvtrIUoMyo:need-drive",
