@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T16:59:07Z",
+  "updated_at": "2027-01-02T17:00:04Z",
   "rules": {
     "one_email_per_pacific_day": true,
     "subject_prefix": "[CMO Graph] Daily:",
@@ -13,12 +13,13 @@
   "today_pacific": "2027-01-02",
   "today_lines": [
     "Lucas FB: Posted \"Por palavras ser\u00e1 sempre um desafio descrever\" to Facebook. https://www.facebook.com/reel/1232339229439370/",
-    "Blair Spotify: Posted \"Flash Flooding and Beach Erosion in Laguna Beach\" to Spotify. https://open.spotify.com/episode/58Tj5TsV42wOmE1YLc1OJ1/"
+    "Blair Spotify: Posted \"Flash Flooding and Beach Erosion in Laguna Beach\" to Spotify. https://open.spotify.com/episode/58Tj5TsV42wOmE1YLc1OJ1/",
+    "Blair Spotify: Posted \"160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California\" to Spotify. https://open.spotify.com/episode/1jnhkX6D5WYcp0sIHE8CAy/"
   ],
   "today_email_sent": false,
   "today_email_sent_at": null,
   "today_email_message_id": null,
-  "today_posted_count": 2,
+  "today_posted_count": 3,
   "today_waiting_count": 0,
   "notified": [
     {
@@ -79,10 +80,10 @@
       "key": "blair-spotify:ujvtrIUoMyo:need-drive",
       "lane": "Blair Spotify",
       "title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California",
-      "reason": "need_video_in_google_drive",
+      "reason": "spotify_published",
       "first_emailed_at": "2026-12-31",
       "last_emailed_at": "2026-12-31",
-      "note": "Queued in the 2026-12-31 digest. Missing from Skid Kids Spotify. Drive empty. cloud_download_blocked (bot check). Post before the older Spotify backlog once the file arrives."
+      "note": "Published to Skid Kids Spotify 2027-01-02 as episode 1jnhkX6D5WYcp0sIHE8CAy. Do not re-email. Facebook already live via Metricool."
     },
     {
       "key": "yeahyou:CdntLl5UA3s:need-drive",
