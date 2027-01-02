@@ -3,15 +3,16 @@
 **Status:** Live recipe as of 2026-12-23. Cloud only. Do not open or control Garrett's Mac screen.  
 **Desk:** CMO only. Garrett opened this lane on 2026-12-23.  
 **Schedule:** Daily on timer `cmo-nathan-yt-to-fb-daily`.  
-**Failure:** Email Garrett at info@ using the glance format in [`daily-update-language.md`](daily-update-language.md).  
+**Failure:** Append a lane line to [`state/cmo-garrett-digest.json`](state/cmo-garrett-digest.json) and follow the one-digest / notified rules in [`daily-update-language.md`](daily-update-language.md). Do not send a separate Blocked email every day for the same missing video.  
 **Identity:** Work as info@retmediaagency.com. Facebook Graph via Composio.
 
 ## Reporting
 
 Follow [`daily-update-language.md`](daily-update-language.md). Tag: `[Nathan FB]`.
 
-- Commit subject examples: `[Nathan FB] Nothing new to post`, `[Nathan FB] Posted: <Short Video Title>`, `[Nathan FB] Blocked: need video in Google Drive`.
-- Email subject matches the commit subject. Body: 2 to 4 short plain-English lines (What / Why if blocked / Next step if needed). No jargon, no raw stack traces, no em dashes, no raw YouTube ids in the subject.
+- Commit subject examples: `[Nathan FB] Nothing new to post`, `[Nathan FB] Posted: <Short Video Title>`.
+- Email: one Pacific-day digest only (`[CMO Graph] Daily: ...`). Append one plain line for this lane when something posted or Garrett needs a new decision. Use the notified list so the same Drive block or stuck upload is not emailed again.
+- Stuck upload `PIPELINES SCARIEST DAY OF THE WINTER SO FAR` (reel `1866198305078921`, `video_status` error since 2026-12-25): Garrett approved a repost on 2026-12-30. Errored reel `1866198305078921` was deleted (not live). Live again as reel `1825270299609552`. Do **not** post a second copy while the live Graph id exists.
 - If nothing posted and state did not change, skip a state-only commit. Still append the Notion one-liner.
 
 ## Goal
@@ -39,7 +40,7 @@ Set Graph `title` and `description` both to the exact YouTube title. No hashtags
 3. List Facebook Page videos/reels on `325282754559050`. Match by title (and length when titles differ). Never post twice. Ignore existing TikTok placeholder titles already on the Page; do not create new ones.
 4. Daily check first: any new long-form missing from the Page posts on this run, newest first.
 5. Then post the next backlog item from `next_backlog`, newest first, one catch-up video per daily run unless Garrett bumps it.
-6. Download a landscape file at least 1280x720 with matching duration. Never sign into YouTube and never store cookies. If cloud yt-dlp is bot-blocked, use the cloud stream path and confirm the file actually downloads here before posting. Do not use a Facebook source copy. If that fails, stop, email Garrett, and do not fall back to the Mac.
+6. Drive-first from `RM-Monthly-Queue/Nathan`. Download a landscape file at least 1280x720 with matching duration. Never sign into YouTube and never store cookies. No paid proxy. If Drive has no master, try current yt-dlp with default clients **once**. If that hits the bot check or HTTP 403, stop for this run, record the block, and do not retry that same failing path in a way that triggers another email. Do not fall back to the Mac.
 7. Publish via Graph with the YouTube title and, when supported, the YouTube maxres thumbnail.
 8. Verify published. Append a Notion one-liner. Update the state queue.
 
@@ -97,6 +98,13 @@ Set Graph `title` and `description` both to the exact YouTube title. No hashtags
 - Reel `1866198305078921` is still `video_status` error and is not on the live Page. Do not upload a second copy while that Graph id exists.
 - Waimea historic reel `1231289372895362` is live. `gH-xW50rhCE` remains on the Page as reel `1180710657729043`.
 - Drive `RM-Monthly-Queue/Nathan` is empty. Cloud download failed, so nothing was posted. Backlog was not attempted. Emailed Garrett at info@.
+
+## Run note (2026-12-31, 11:00 AM PT)
+
+- No new `/videos` long. Newest remains `1Ig5NlLoxYo`. Short `YVNDpkKTju8` was skipped.
+- Live reel `1825270299609552` is ready and published. Old errored id `1866198305078921` is gone. Scheduled queue empty. Did not post a second copy.
+- Older catch-up stays on hold. Drive `RM-Monthly-Queue/Nathan` is empty. Posted nothing.
+- Sent the single Pacific-day digest to info@.
 
 ## Non-goals
 

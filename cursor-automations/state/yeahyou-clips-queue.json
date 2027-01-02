@@ -23,7 +23,7 @@
     "no_mac_screen": true
   },
   "audit_date": "2026-12-23",
-  "midforms_on_videos_tab": 13,
+  "midforms_on_videos_tab": 18,
   "posted_facebook": [
     {
       "youtube_id": "znIPUQLgWr4",
@@ -79,19 +79,88 @@
   ],
   "missing_facebook": [
     {
-      "youtube_id": "e438iB-v4PA",
-      "title": "Is This the BEST Wave in the World?",
-      "seconds": 446
-    }
-  ],
-  "missing_spotify": [
+      "youtube_id": "GG9U2TJS3_4",
+      "title": "Parents Are on Their Phones MORE Than Kids",
+      "seconds": 501
+    },
+    {
+      "youtube_id": "hOZ9mP37CIc",
+      "title": "Most TV Weather Reporters AREN'T Meteorologists | Bill Martin",
+      "seconds": 505
+    },
+    {
+      "youtube_id": "3lPJRL--vp0",
+      "title": "Why TV Weather Forecasting Is Dying (40-Year Chief Meteorologist)",
+      "seconds": 859
+    },
     {
       "youtube_id": "e438iB-v4PA",
       "title": "Is This the BEST Wave in the World?",
       "seconds": 446
     }
   ],
+  "missing_spotify": [],
   "posted_spotify": [
+    {
+      "youtube_id": "e438iB-v4PA",
+      "title": "Is This the BEST Wave in the World?",
+      "spotify_title": "The Best Skimboarding Wave in the World (Blair Conklin)",
+      "spotify_episode_id": "2THZmKKhlgIdK4QJAzOY92",
+      "seconds": 446,
+      "spotify_status": "Scheduled",
+      "scheduled_for": "2027-01-15 5:00 PM",
+      "note": "Scheduled on Yeah You Spotify. Length 07:25 is within 5s of the 446s clip, and the title is the same best-wave topic. Do not post to Spotify again. Still missing from Facebook."
+    },
+    {
+      "youtube_id": "3lPJRL--vp0",
+      "title": "Why TV Weather Forecasting Is Dying (40-Year Chief Meteorologist)",
+      "spotify_title": "He Left a $2M TV Weather Era for YouTube (California El Nino Warning)",
+      "spotify_episode_id": "2ztn8BY1l3zw8NKnFWODZk",
+      "seconds": 859,
+      "spotify_status": "Scheduled",
+      "scheduled_for": "2027-01-02 5:00 PM",
+      "note": "Scheduled on Yeah You Spotify. Length 14:18 and the description match the clip. Do not post to Spotify again. Still missing from Facebook."
+    },
+    {
+      "youtube_id": "GG9U2TJS3_4",
+      "title": "Parents Are on Their Phones MORE Than Kids",
+      "spotify_title": "How to Raise Kids Today (And Why 45+ Adults Are HOOKED on Phones)",
+      "spotify_episode_id": "3qnMajbtwFeh44n2ErE3gp",
+      "seconds": 501,
+      "spotify_status": "Scheduled",
+      "scheduled_for": "2027-01-03 5:00 PM",
+      "note": "Scheduled on Yeah You Spotify. Length 08:21 matches the 501s clip. Description matches the YouTube description. Do not post to Spotify again. Still missing from Facebook."
+    },
+    {
+      "youtube_id": "dgpN-KUDdOA",
+      "title": "Why Climate Change Gets People SO Angry",
+      "spotify_title": "Why Climate Change Became So Political (40-Year Meteorologist)",
+      "spotify_episode_id": "0hpK0RnB8DvjCmxZTMBeUq",
+      "spotify_url": "https://open.spotify.com/episode/0hpK0RnB8DvjCmxZTMBeUq",
+      "seconds": 512,
+      "published_at": "2027-01-01",
+      "note": "Found live on the Yeah You Spotify show on 2027-01-01 under the rewritten title. Public duration 512s and the description match the clip. Do not post again. Facebook side stays handled by the Metricool queue for Jan 4 1:00 PM PT."
+    },
+    {
+      "youtube_id": "CdntLl5UA3s",
+      "title": "Why California's Record-Warm Ocean Is Fueling WORSE Storms",
+      "spotify_title": "Chief Meteorologist WARNS California About Record King Tides",
+      "spotify_episode_id": "3lLsOf231PmsWn5ihkIEz0",
+      "spotify_url": "https://open.spotify.com/episode/3lLsOf231PmsWn5ihkIEz0",
+      "seconds": 638,
+      "published_at": "2026-12-31T17:00:00Z",
+      "note": "Found live on the Yeah You Spotify show on 2026-12-31 under a rewritten title. Public duration 638s and the description match the clip. Do not post again. Facebook side stays handled by the Metricool queue for Jan 4 9:00 AM PT. Do not Graph-post, even if the Drive file arrives."
+    },
+    {
+      "youtube_id": "hOZ9mP37CIc",
+      "title": "Most TV Weather Reporters AREN'T Meteorologists | Bill Martin",
+      "spotify_title": "Most TV Weather Reporters AREN'T Meteorologists (Bill Martin)",
+      "spotify_episode_id": "3MmORN7747RVAh4YtZ9axY",
+      "spotify_url": "https://open.spotify.com/episode/3MmORN7747RVAh4YtZ9axY",
+      "seconds": 504,
+      "published_at": "2026-12-30",
+      "note": "Found live on the Yeah You Spotify show on 2026-12-30. Duration 504s matches the clip. Do not post again. Still missing from Facebook."
+    },
     {
       "youtube_id": "znIPUQLgWr4",
       "title": "The #1 Rule for Raising Kids in a Phone-Obsessed World",
@@ -154,7 +223,7 @@
     {
       "youtube_id": "da2MStG-pnU",
       "title": "California's Beaches are GONE! Rising Sea Levels Get WORSE",
-      "spotify_title": "EL NI\u00d1O + KELVIN WAVES: Nature is Warning Us!",
+      "spotify_title": "EL NIÑO + KELVIN WAVES: Nature is Warning Us!",
       "spotify_episode_id": "3NO59dWxMw2JmMs7T1zR9z",
       "public_url": "https://open.spotify.com/episode/3NO59dWxMw2JmMs7T1zR9z",
       "seconds": 762,
@@ -162,26 +231,53 @@
     }
   ],
   "next_backlog": {
-    "youtube_id": "e438iB-v4PA",
-    "title": "Is This the BEST Wave in the World?",
-    "seconds": 446,
-    "needs": ["facebook", "spotify"]
+    "youtube_id": "GG9U2TJS3_4",
+    "title": "Parents Are on Their Phones MORE Than Kids",
+    "seconds": 501,
+    "needs": [
+      "facebook"
+    ],
+    "spotify": "scheduled_2027-01-03"
   },
   "drive_staging": {
     "folder_name": "yeahyou-catchup-2026-12-23",
     "folder_id": "1VA2rCvAHrFo-ZXV4TDcSn1MoePYoBok7",
     "parent_transfer": "1ouGmRu46s0VUMZLTSa5Ikp_zcNJSxS_w"
   },
-  "download_status": "2026-12-26: e438iB-v4PA is missing from Facebook and Spotify. RM-Monthly-Queue/YeahYou is empty. Catch-up Drive folder has only older masters. Cloud yt-dlp hit YouTube bot checks. Landscape streams listed, but downloads from this VM and the Composio sandbox returned HTTP 403. Progressive 640x360 was rejected. Posted nothing.",
+  "download_status": "2027-01-01: cloud_download_blocked. RM-Monthly-Queue/YeahYou is empty. One default yt-dlp attempt on GG9U2TJS3_4 hit the bot check and HTTP 403. Stopped for this run. Posted nothing.",
   "last_daily_check": {
-    "at_utc": "2026-12-26T18:10:00Z",
+    "at_utc": "2027-01-01T18:10:00Z",
     "timer": "cmo-yeahyou-daily",
-    "clips_on_videos_tab": 13,
-    "facebook": "12 older midforms already on Page 790379454169159. e438iB-v4PA Is This the BEST Wave in the World? is not on the Page and not in the scheduled queue. Posted nothing.",
-    "spotify_public_show_episodes": 18,
-    "spotify_missing": ["e438iB-v4PA"],
-    "spotify_result": "posted_nothing",
-    "note": "Public Yeah You show and Podcast Republic still list 18 episodes. Newest remains the meteorologist episode. The new clip title is not on the show. Older rewritten titles stay locked as already posted. Did not publish on Skid Kids. Drive monthly folder has no master. Next run should post this clip only after a landscape file at least 1280x720 with matching duration is in Drive or downloads here."
+    "clips_on_videos_tab": 18,
+    "newest_midform": "GG9U2TJS3_4",
+    "newest_published_at": "2027-01-01T17:00:06Z",
+    "facebook": "New clip Parents Are on Their Phones MORE Than Kids is not on the live Page. Graph scheduled posts empty. Metricool could not be read this run. Drive empty and cloud download blocked, so nothing was Graph-posted. dgpN-KUDdOA and CdntLl5UA3s stay handled for Facebook via Metricool. Older missing Facebook clips stay missing.",
+    "spotify_result": "Climate clip is now live as episode 0hpK0RnB8DvjCmxZTMBeUq. New phones clip, forecasting clip, and best-wave clip are scheduled on Spotify and were not posted again. Did not publish.",
+    "spotify_missing": [],
+    "note": "Newest Short GTA 6 is RUINING American Lives was skipped. Main channel has no new long. Drive YeahYou folder empty."
   },
-  "updated_at": "2026-12-26T18:10:00Z"
+  "updated_at": "2027-01-01T19:02:00Z",
+  "digest_note": "New clip GG9U2TJS3_4 needs Drive for Facebook. Spotify is already scheduled for Jan 3. Do not Graph-post CdntLl5UA3s or dgpN-KUDdOA. Climate clip Spotify is now live. Older Facebook Drive blocks stay on the notified list.",
+  "facebook_handled": [
+    {
+      "youtube_id": "CdntLl5UA3s",
+      "title": "Why California's Record-Warm Ocean Is Fueling WORSE Storms",
+      "facebook_title": "Chief Meteorologist WARNS California About Record King Tides",
+      "seconds": 639,
+      "status": "queued_metricool",
+      "metricool_blog_id": "6818375",
+      "scheduled_for_pt": "2027-01-04 9:00 AM PT",
+      "note": "Already queued on the Yeah You Podcast Facebook Page via Metricool. Do not Graph-post this clip to Facebook, even if the Drive file arrives. Spotify episode 3lLsOf231PmsWn5ihkIEz0 is already live. Do not post to Spotify again."
+    },
+    {
+      "youtube_id": "dgpN-KUDdOA",
+      "title": "Why Climate Change Gets People SO Angry",
+      "facebook_title": "Why Climate Change Became So Political (40-Year Meteorologist)",
+      "seconds": 512,
+      "status": "queued_metricool",
+      "metricool_blog_id": "6818375",
+      "scheduled_for_pt": "2027-01-04 1:00 PM PT",
+      "note": "Already queued on the Yeah You Podcast Facebook Page via Metricool. Do not Graph-post this clip to Facebook, even if the Drive file arrives. Spotify episode 0hpK0RnB8DvjCmxZTMBeUq is live as of 2027-01-01. Do not post to Spotify again."
+    }
+  ]
 }

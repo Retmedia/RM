@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "updated_at": "2027-01-02T17:01:00Z",
+  "rules": {
+    "one_email_per_pacific_day": true,
+    "subject_prefix": "[CMO Graph] Daily:",
+    "no_repeat_blocked_emails": true,
+    "drive_first": true,
+    "no_paid_proxy": true,
+    "no_youtube_cookies": true,
+    "cloud_ytdlp_once_then_stop": true
+  },
+  "today_pacific": "2027-01-02",
+  "today_lines": [
+    "Lucas FB: Posted \"Por palavras ser\u00e1 sempre um desafio descrever\" to Facebook. https://www.facebook.com/reel/1232339229439370/",
+    "Blair Spotify: Posted \"Flash Flooding and Beach Erosion in Laguna Beach\" to Spotify. https://open.spotify.com/episode/58Tj5TsV42wOmE1YLc1OJ1/",
+    "Blair Spotify: Posted \"160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California\" to Spotify. https://open.spotify.com/episode/1jnhkX6D5WYcp0sIHE8CAy/"
+  ],
+  "today_email_sent": false,
+  "today_email_sent_at": null,
+  "today_email_message_id": null,
+  "today_posted_count": 3,
+  "today_waiting_count": 0,
+  "notified": [
+    {
+      "key": "yeahyou:3lPJRL--vp0:need-drive",
+      "lane": "Yeah You",
+      "title": "Why TV Weather Forecasting Is Dying (40-Year Chief Meteorologist)",
+      "reason": "need_video_in_google_drive",
+      "first_emailed_at": "2026-12-27",
+      "last_emailed_at": "2026-12-28",
+      "note": "Still missing from Facebook. Spotify episode 2ztn8BY1l3zw8NKnFWODZk is scheduled for Jan 2 under a rewritten title. Do not post to Spotify again. Do not re-email the Drive block. Facebook still needs the Drive file."
+    },
+    {
+      "key": "yeahyou:e438iB-v4PA:need-drive",
+      "lane": "Yeah You",
+      "title": "Is This the BEST Wave in the World?",
+      "reason": "need_video_in_google_drive",
+      "first_emailed_at": "2026-12-27",
+      "last_emailed_at": "2026-12-28",
+      "note": "Still missing from Facebook. Spotify episode 2THZmKKhlgIdK4QJAzOY92 is scheduled for Jan 15 under a rewritten title. Do not post to Spotify again. Do not re-email the Drive block. Facebook still needs the Drive file."
+    },
+    {
+      "key": "blair-spotify:oXW29iKz83k:need-drive",
+      "lane": "Blair Spotify",
+      "title": "LARGE Waves and King Tides Slam Pacifica",
+      "reason": "need_video_in_google_drive",
+      "first_emailed_at": "2026-12-26",
+      "last_emailed_at": "2026-12-28",
+      "note": "Already live on Blair Facebook. Missing from Skid Kids Spotify. Drive empty. Cloud download blocked. Do not post to Facebook again."
+    },
+    {
+      "key": "blair-spotify:a4uvOhw7oU4:need-drive",
+      "lane": "Blair Spotify",
+      "title": "When King Tides Fill The Aliso Creek",
+      "reason": "need_video_in_google_drive",
+      "first_emailed_at": "2026-12-26",
+      "last_emailed_at": "2026-12-28",
+      "note": "Next Spotify backlog. Staging folder has thumb and description only. Cloud download blocked."
+    },
+    {
+      "key": "yeahyou:hOZ9mP37CIc:need-drive",
+      "lane": "Yeah You",
+      "title": "Most TV Weather Reporters AREN'T Meteorologists | Bill Martin",
+      "reason": "need_video_in_google_drive",
+      "first_emailed_at": "2026-12-29",
+      "last_emailed_at": "2026-12-29",
+      "note": "Still missing from Facebook. Spotify episode 3MmORN7747RVAh4YtZ9axY is live as of 2026-12-30. Do not re-email the Drive block. Facebook still needs the Drive file."
+    },
+    {
+      "key": "blair-fb:ujvtrIUoMyo:need-drive",
+      "lane": "Blair FB",
+      "title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California",
+      "reason": "facebook_live_metricool",
+      "first_emailed_at": "2026-12-31",
+      "last_emailed_at": "2026-12-31",
+      "note": "Facebook side live 2027-01-01 10:58 PM PT via Metricool as reel 1183357031144745. Do not Graph-post. No waiting-on-Drive Facebook digest line. Spotify still needs Drive and stays on blair-spotify:ujvtrIUoMyo:need-drive. Do not re-email the Facebook side."
+    },
+    {
+      "key": "blair-spotify:ujvtrIUoMyo:need-drive",
+      "lane": "Blair Spotify",
+      "title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California",
+      "reason": "spotify_published",
+      "first_emailed_at": "2026-12-31",
+      "last_emailed_at": "2026-12-31",
+      "note": "Published to Skid Kids Spotify 2027-01-02 as episode 1jnhkX6D5WYcp0sIHE8CAy. Do not re-email. Facebook already live via Metricool."
+    },
+    {
+      "key": "yeahyou:CdntLl5UA3s:need-drive",
+      "lane": "Yeah You",
+      "title": "Why California's Record-Warm Ocean Is Fueling WORSE Storms",
+      "reason": "facebook_queued_metricool_spotify_live",
+      "first_emailed_at": "2026-12-30",
+      "last_emailed_at": "2026-12-30",
+      "note": "Facebook side handled 2026-12-31: queued on the Yeah You Page via Metricool for Mon Jan 4 9:00 AM PT as Chief Meteorologist WARNS California About Record King Tides. Do not Graph-post. Spotify episode 3lLsOf231PmsWn5ihkIEz0 is live. Do not post to Spotify again. Do not re-email."
+    },
+    {
+      "key": "yeahyou:dgpN-KUDdOA:need-drive",
+      "lane": "Yeah You",
+      "title": "Why Climate Change Gets People SO Angry",
+      "reason": "facebook_queued_metricool_spotify_live",
+      "first_emailed_at": "2026-12-31",
+      "last_emailed_at": "2026-12-31",
+      "note": "Facebook side handled: queued via Metricool for Mon Jan 4 1:00 PM PT as Why Climate Change Became So Political (40-Year Meteorologist). Do not Graph-post. Spotify episode 0hpK0RnB8DvjCmxZTMBeUq is live as of 2027-01-01. Do not post to Spotify again. Do not re-email."
+    },
+    {
+      "key": "yeahyou:GG9U2TJS3_4:need-drive",
+      "lane": "Yeah You",
+      "title": "Parents Are on Their Phones MORE Than Kids",
+      "reason": "need_video_in_google_drive",
+      "first_emailed_at": "2027-01-01",
+      "last_emailed_at": "2027-01-01",
+      "note": "Queued for the 2027-01-01 digest. Missing from Facebook. Spotify episode 3qnMajbtwFeh44n2ErE3gp is scheduled for Jan 3. Drive empty. cloud_download_blocked (bot check). Metricool queue was not readable this run, so do not Graph-post until that queue is checked."
+    }
+  ]
+}

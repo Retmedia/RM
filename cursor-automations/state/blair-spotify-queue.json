@@ -25,6 +25,47 @@
   ],
   "posted": [
     {
+      "youtube_id": "ujvtrIUoMyo",
+      "title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California",
+      "spotify_title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California",
+      "spotify_episode_id": "1jnhkX6D5WYcp0sIHE8CAy",
+      "spotify_status": "Published",
+      "published_at": "2027-01-02",
+      "length": "09:45",
+      "format": "Video",
+      "youtube_published_pt": "2026-12-30",
+      "thumbnail_rule": "same YouTube thumbnail",
+      "public_url": "https://open.spotify.com/episode/1jnhkX6D5WYcp0sIHE8CAy",
+      "drive_part_ids": [
+        "1kWUIhLIaMQICNmWzgCB_od7jInEijHKJ",
+        "1FU6x8zFCTuSwf5Qw42Oft8bmiabtdUkv",
+        "1E5o3EOS52tR6MgkVuviC1Zn3vaCfRNum"
+      ],
+      "sha256_prefix": "d8c3e091b853e6a6",
+      "note": "Garrett named go 2027-01-02: published to Skid Kids Spotify with exact YouTube title and thumbnail. Facebook already handled via Metricool. Do not Graph-post."
+    },
+    {
+      "youtube_id": "sZPMfLAXyXo",
+      "title": "Flash Flooding and Beach Erosion in Laguna Beach",
+      "spotify_title": "Flash Flooding and Beach Erosion in Laguna Beach",
+      "spotify_episode_id": "58Tj5TsV42wOmE1YLc1OJ1",
+      "spotify_status": "Published",
+      "published_at": "2027-01-02",
+      "length": "10:57",
+      "format": "Video",
+      "youtube_published_pt": "2027-01-01",
+      "thumbnail_rule": "same YouTube thumbnail",
+      "public_url": "https://open.spotify.com/episode/58Tj5TsV42wOmE1YLc1OJ1",
+      "drive_part_ids": [
+        "1OcxOi0X3y7wfdZYVMDOP323ztRn8EAsJ",
+        "1a9DQaR-P9SuAjDDYT9jHglggQqDD_gN3",
+        "1d_m7kQjIX8t9iz1R9vsSbaO_WnjSQA8T",
+        "1m_jVmMfkRHSWivskvXC_8x8tFspcaR3A"
+      ],
+      "sha256_prefix": "29c3973a61281f9a",
+      "note": "Garrett named go 2027-01-02: published to Skid Kids Spotify with exact YouTube title and thumbnail. Facebook already handled via Metricool. Do not Graph-post."
+    },
+    {
       "youtube_id": "Emopy6D_z2A",
       "title": "California's Ocean is Steaming Hot in December!",
       "spotify_episode_id": "2z9oTuXyla4tHowyDmfhcM",
@@ -96,7 +137,9 @@
       "youtube_published_pt": "2026-12-23",
       "thumbnail_rule": "same YouTube/Drive sidecar thumbnail",
       "public_url": "https://open.spotify.com/episode/6t9Uvrzx60E0QRYvmf6HqH",
-      "facebook_video_ids": ["1883520912796654"],
+      "facebook_video_ids": [
+        "1883520912796654"
+      ],
       "drive_file_ids": {
         "mp4": "1I6RLjbvX0hs9kk9Rll9z7INCsYllEPM3",
         "thumb": "153kE3OFUwSqo6In86gWyjUl2gc4Y5-Iz"
@@ -115,7 +158,9 @@
       "youtube_published_pt": "2026-12-24",
       "thumbnail_rule": "same YouTube/Drive sidecar thumbnail",
       "public_url": "https://open.spotify.com/episode/3y7eIWIJgjnt93vEwlJkhR",
-      "facebook_video_ids": ["1941705440578509"],
+      "facebook_video_ids": [
+        "1941705440578509"
+      ],
       "drive_file_ids": {
         "mp4": "1UgOn14my5yXetPPh8sE8ICPIHO5-u_4u",
         "thumb": "1czuO3H0WT9ty4XGfMCoQLE0EsTXIyScS"
@@ -269,7 +314,7 @@
     },
     {
       "youtube_id": "4qKJ3kAy7q8",
-      "title": "Will These Sand Berms Hold?! King Tides and El Niño winter are coming",
+      "title": "Will These Sand Berms Hold?! King Tides and El Ni\u00f1o winter are coming",
       "thumbnail": "https://i.ytimg.com/vi/4qKJ3kAy7q8/maxresdefault.jpg",
       "publishedAt": "2026-11-16T14:42:24Z",
       "duration": "PT18M51S",
@@ -565,7 +610,7 @@
     },
     {
       "youtube_id": "Cd3XnvVbEZw",
-      "title": "Surf Report: Water Temp (3°C/37°F) Waves (Good to Epic) Crowd (1 Bear)",
+      "title": "Surf Report: Water Temp (3\u00b0C/37\u00b0F) Waves (Good to Epic) Crowd (1 Bear)",
       "thumbnail": "https://i.ytimg.com/vi/Cd3XnvVbEZw/maxresdefault.jpg",
       "publishedAt": "2026-05-28T23:40:48Z",
       "duration": "PT20M15S",
@@ -630,26 +675,23 @@
   ],
   "signed_in_as": "Ret Media info@retmediaagency.com",
   "direction": "newest to oldest, starting at Emopy6D_z2A",
-  "last_youtube_check": "oXW29iKz83k",
-  "last_youtube_check_note": "2026-12-26 9:00 AM PT daily: no newer public long than oXW29iKz83k. oXW29iKz83k and backlog a4uvOhw7oU4 are still not on Skid Kids Spotify. Drive Blair monthly folder is empty. Staging folder has a4uv thumb and description only, no MP4. Cloud yt-dlp hit the bot check. TikHub listed 1280x720 and 1920x1080 streams, but downloads from this VM returned HTTP 403 because the URLs are IP locked. Progressive itag 18 is 640x360 and was rejected. Posted nothing. Next backlog stays a4uvOhw7oU4. Pending new long stays oXW29iKz83k. Did not post to Blair Facebook. Emailed info@.",
+  "last_youtube_check": "sZPMfLAXyXo",
+  "last_youtube_check_note": "2027-01-02 9:00 AM PT daily: newest public longs Flash Flooding and Mammoth are already Published on Skid Kids Spotify (58Tj5TsV42wOmE1YLc1OJ1, 1jnhkX6D5WYcp0sIHE8CAy). next_backlog a4uvOhw7oU4 still needs a Drive master; already on the notified list so no new digest line. Drive Blair folder has no masters. Did not retry YouTube download. Posted nothing. Did not post to Blair Facebook.",
   "pending_new_long": {
-    "youtube_ids": ["oXW29iKz83k"],
-    "title": "King Tides and LARGE Waves Slam Northern California",
-    "seconds": 1563,
-    "youtube_published_pt": "2026-12-25",
-    "spotify_title": "King Tides and LARGE Waves Slam Northern California (12.25.26)",
-    "note": "Missing from Spotify as of 2026-12-26 9:00 AM PT. Not posted because the cloud download failed. Post before the next backlog once a landscape file at least 1280x720 is available. Facebook already has this video as reel 4637246806590785; do not post it to Facebook from this job."
+    "youtube_ids": [
+      "ujvtrIUoMyo",
+      "oXW29iKz83k"
+    ],
+    "title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California",
+    "seconds": 585,
+    "youtube_published_pt": "2026-12-30",
+    "spotify_title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California (12.30.26)",
+    "note": "Newest missing long as of 2026-12-31 9:00 AM PT. Post this before oXW29iKz83k and before the backlog once a landscape file at least 1280x720 is available. oXW29iKz83k is still missing from Spotify and already live on Facebook; do not post it to Facebook from this job."
   },
   "next_backlog": {
     "youtube_id": "a4uvOhw7oU4",
-    "title": "When King Tides Fill The Aliso Creek ",
-    "thumbnail": "https://i.ytimg.com/vi/a4uvOhw7oU4/maxresdefault.jpg",
-    "title_rule": "youtube title is the source; Spotify title follows the dated title rule",
-    "youtube_published_pt": "2026-11-29",
-    "spotify_title": "When King Tides Fill The Aliso Creek (11.29.26)",
-    "drive_file_id": null,
-    "drive_thumb_id": "1TlhHG3zgi4liKsQvF4hXF7yvx7ocbcxO",
-    "drive_description_id": "15bBWFgqpWAeBXX8bwF9WaX13t6ZYO5Vo"
+    "title": "When King Tides Fill The Aliso Creek",
+    "status": "need_video_in_google_drive"
   },
   "drive_staging": {
     "folder_name": "skid-kids-spotify-2026-12-23",
@@ -713,5 +755,106 @@
     "wait_for_public_page": [],
     "files": {},
     "note": "YdW82RbOyas Drive master, thumbnail, and manifest deleted 2026-12-25 after public episode page returned 200."
-  }
+  },
+  "digest_note": "oXW29iKz83k and a4uvOhw7oU4 are already on the CMO notified list. Do not re-email those Drive blocks until a master arrives or the reason changes. ujvtrIUoMyo is a new missing long as of 2026-12-31 and may be mentioned once.",
+  "missing_now": {
+    "youtube_id": "oXW29iKz83k",
+    "title": "LARGE Waves and King Tides Slam Pacifica",
+    "youtube_published_pt": "2026-12-25",
+    "status": "need_video_in_google_drive",
+    "note": "No master in Blair Drive folder or local store. Do not YouTube-download. Stage the file for Spotify."
+  },
+  "needs_file_60d": [
+    {
+      "youtube_id": "LElV4cLBSlc",
+      "title": "California Train Tracks in Deep Water",
+      "youtube_published_pt": "2026-11-03"
+    },
+    {
+      "youtube_id": "ERtEvu1g4Cs",
+      "title": "Spring Tides and Kelvin Wave in November: What to Expect",
+      "youtube_published_pt": "2026-11-04"
+    },
+    {
+      "youtube_id": "tOfJzMIKnNE",
+      "title": "New Beach being built at Crystal Cove",
+      "youtube_published_pt": "2026-11-09"
+    },
+    {
+      "youtube_id": "e2rNOLTI560",
+      "title": "Large Waves Slam The Montage property in Laguna Beach",
+      "youtube_published_pt": "2026-11-13"
+    },
+    {
+      "youtube_id": "lMv_zaKJIPg",
+      "title": "Large Waves Broke Down a Sand Berm and Sea Cliff",
+      "youtube_published_pt": "2026-11-14"
+    },
+    {
+      "youtube_id": "4qKJ3kAy7q8",
+      "title": "Will These Sand Berms Hold?! King Tides and El Ni\u00f1o winter are coming",
+      "youtube_published_pt": "2026-11-16"
+    },
+    {
+      "youtube_id": "W5tdxgI1k2A",
+      "title": "California Prepares for King Tides and Record Breaking Sea Levels",
+      "youtube_published_pt": "2026-11-17"
+    },
+    {
+      "youtube_id": "FXhGEnM6_N4",
+      "title": "Skimboarding Perfect Jello Waves (RAW POV)",
+      "youtube_published_pt": "2026-11-17"
+    },
+    {
+      "youtube_id": "9h2Zz3DyLVk",
+      "title": "Killer Whales Hunting in Laguna Beach Today!",
+      "youtube_published_pt": "2026-11-22"
+    },
+    {
+      "youtube_id": "_MoW7YGcNeQ",
+      "title": "King Tides are Flooding PCH. Will it be Worse Tomorrow?",
+      "youtube_published_pt": "2026-11-24"
+    },
+    {
+      "youtube_id": "iIUjwPVb7rs",
+      "title": "King Tides + Kelvin Wave ARE BACK in California",
+      "youtube_published_pt": "2026-11-25"
+    },
+    {
+      "youtube_id": "VXpfHNcDB04",
+      "title": "King Tides take out Laguna Beach Lifeguard Tower",
+      "youtube_published_pt": "2026-11-27"
+    },
+    {
+      "youtube_id": "sMRg2epj3Ys",
+      "title": "Waves VS Train: Peak High Tide at The San Clemente Train Tracks",
+      "youtube_published_pt": "2026-11-28"
+    },
+    {
+      "youtube_id": "VgviqC_DvPQ",
+      "title": "Waves VS Homes in Laguna Beach",
+      "youtube_published_pt": "2026-11-29"
+    },
+    {
+      "youtube_id": "a4uvOhw7oU4",
+      "title": "When King Tides Fill The Aliso Creek",
+      "youtube_published_pt": "2026-11-29",
+      "note": "Staging folder has thumb+description only, no MP4"
+    },
+    {
+      "youtube_id": "oXW29iKz83k",
+      "title": "LARGE Waves and King Tides Slam Pacifica",
+      "youtube_published_pt": "2026-12-25"
+    }
+  ],
+  "drive_parts_deleted_at": "2027-01-02T17:00:04Z",
+  "drive_parts_deleted": [
+    "1OcxOi0X3y7wfdZYVMDOP323ztRn8EAsJ",
+    "1a9DQaR-P9SuAjDDYT9jHglggQqDD_gN3",
+    "1d_m7kQjIX8t9iz1R9vsSbaO_WnjSQA8T",
+    "1m_jVmMfkRHSWivskvXC_8x8tFspcaR3A",
+    "1kWUIhLIaMQICNmWzgCB_od7jInEijHKJ",
+    "1FU6x8zFCTuSwf5Qw42Oft8bmiabtdUkv",
+    "1E5o3EOS52tR6MgkVuviC1Zn3vaCfRNum"
+  ]
 }

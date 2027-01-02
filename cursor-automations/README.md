@@ -32,12 +32,13 @@ Recipes in this folder are specs. Live means a `subscribe_timer` on this cloud a
 
 ## Rules
 
-- Failures email Garrett (info@).
 - Work as info@retmediaagency.com. Facebook Graph via Composio.
 - No passwords, tokens, or session files in this repo.
 - HQ timezone: America/Los_Angeles.
 - No em dashes, hashtags, or view counts in Facebook captions.
-- **Daily update language (required):** every GitHub commit and every email to info@ from a daily timer follows [`daily-update-language.md`](daily-update-language.md). Short plain-English one-liner with a client tag (`[Blair FB]`, `[Blair Spotify]`, `[Blair Creek Break]`, `[Lucas FB]`, `[Yeah You]`, `[Nathan FB]`). No "Record ... daily:", no raw YouTube ids in the headline, no em dashes. Email body is 2 to 4 short lines (What / Why if blocked / Next step if needed). If nothing posted and state did not change, skip a state-only commit; still log Notion.
+- Drive-first from `RM-Monthly-Queue/<Client>`. No paid download proxy. No YouTube cookies. One yt-dlp attempt per video per run, then stop if blocked.
+- **Daily update language (required):** follow [`daily-update-language.md`](daily-update-language.md). Short plain-English commit subjects with a client tag. **One digest email per Pacific day max** (`[CMO Graph] Daily: ...`), using [`state/cmo-garrett-digest.json`](state/cmo-garrett-digest.json). No repeat Blocked emails for the same missing video. If nothing posted and nothing changed, send no email. Still log Notion. Prefer one open PR for daily state updates.
+- Renew live timers at least 24 hours before expiry.
 - **Titles are mandatory on every Facebook Reel/video.** Always set Graph `title` **and** `description` to the cleaned source caption (same string). Never publish with an empty title, and never leave Meta’s auto title `TikTok video #<id>` in place. If the source caption is empty after strip, **skip the post** — do not invent a title and do not ship the ID placeholder.
 - **Spotify episodes keep the same YouTube thumbnail.** New Spotify titles start from the YouTube title, remove today, right now, and this morning, rework the leftover words, and end with the Pacific date the video was posted on YouTube, as `(M.D.YY)`. Do not change the YouTube title.
 - **Skid Kids Spotify posts only public YouTube long-form.** Do not post Shorts or private clips. Do not upload or change anything on Blair's YouTube channel.

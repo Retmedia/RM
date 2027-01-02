@@ -1,0 +1,68 @@
+{
+  "source": {
+    "handle": "@lucasfinkrj",
+    "reject_handle": "@lucasfink",
+    "youtube_channel_id": "UCtEW8Gt7SXPg9mEHm5G-Pzw",
+    "reject_youtube_channel_id": "UCXQ_nUdfsQ7l66cOf_R6xcg"
+  },
+  "destination": {
+    "facebook_page_id": "946028488753049",
+    "facebook_page_name": "Lucas Fink"
+  },
+  "rules": {
+    "order": "oldest_first_among_not_yet_posted",
+    "default_posts_per_morning": 1,
+    "encode": "1080x1080 H.264 yuv420p AAC, scale-to-fill center-crop",
+    "facebook_caption": "exact TikTok caption with hashtags and view counts stripped, on both title and description",
+    "no_hashtags": true,
+    "no_view_counts": true,
+    "no_em_dashes": true,
+    "cloud_only": true,
+    "no_mac_screen": true
+  },
+  "run_date": "2027-01-02",
+  "run_note": "Daily timer 6:00 AM PT. Posted one clip. TikTok 7717475683060026625 Por palavras was missing from live videos, reels, Page posts, and the scheduled queue. Closest duration and explanation clips were different footage. Do not post 7717475683060026625 again. Do not post 7716903707828325633 again. Do not post 7712629124648422708 again. No new YouTube long.",
+  "posted_this_run": {
+    "tiktok_id": "7717475683060026625",
+    "caption": "Por palavras será sempre um desafio descrever mas será que essa explicação chega perto? 🤔",
+    "seconds": 70.612,
+    "facebook_video_id": "1232339229439370",
+    "facebook_url": "https://www.facebook.com/reel/1232339229439370/",
+    "status": "ready and published"
+  },
+  "already_on_facebook_checked_this_run": [
+    {
+      "tiktok_id": "7716903707828325633",
+      "facebook_video_id": "1860928898486131",
+      "seconds": 62.347,
+      "note": "Last one takes the win is already on Facebook. Do not post again."
+    },
+    {
+      "tiktok_id": "7717079534998129921",
+      "facebook_video_id": "1707266524519920",
+      "seconds": 8.567,
+      "note": "We made it is already on Facebook. Do not post again."
+    }
+  ],
+  "dedupe_this_run": {
+    "scheduled_posts_checked": 160,
+    "page_videos_checked": 1225,
+    "note": "Caption Por palavras was absent from live videos, reels, Page posts since Dec 9, and the full scheduled queue before publish. Duration neighbors 68.2s Get ready para ondas gigantes, 72.2s success habits, and 73.4s school clip were different footage. The Dec 5 explanation clip Como e surfar as maiores ondas is 48.4s and a different cut. After publish the caption is live once, length 70.612s, ready and published."
+  },
+  "next_candidate_needs_same_video_check": {
+    "tiktok_id": "7717821042995006772",
+    "caption": "The most freedom to surf big waves",
+    "seconds": 20,
+    "note": "Next oldest clip after Por palavras. Confirm with a fresh same-video check against live reels, page videos, and the full scheduled queue before posting."
+  },
+  "youtube_long_check": {
+    "newest_long_id": "tj2id5I19g8",
+    "title": "Quebrei a clavícula no primeiro swell da temporada em Nazaré",
+    "seconds": 1359,
+    "result": "no new long",
+    "facebook_video_id": "2034347050566515",
+    "facebook_url": "https://www.facebook.com/reel/2034347050566515/",
+    "status": "ready and published",
+    "note": "Still the newest long on 2027-01-02. Drive folder RM-Monthly-Queue/Lucas is empty. Do not post tj2id5I19g8 again."
+  }
+}
