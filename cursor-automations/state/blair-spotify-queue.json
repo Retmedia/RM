@@ -25,6 +25,27 @@
   ],
   "posted": [
     {
+      "youtube_id": "sZPMfLAXyXo",
+      "title": "Flash Flooding and Beach Erosion in Laguna Beach",
+      "spotify_title": "Flash Flooding and Beach Erosion in Laguna Beach",
+      "spotify_episode_id": "58Tj5TsV42wOmE1YLc1OJ1",
+      "spotify_status": "Published",
+      "published_at": "2027-01-02",
+      "length": "10:57",
+      "format": "Video",
+      "youtube_published_pt": "2027-01-01",
+      "thumbnail_rule": "same YouTube thumbnail",
+      "public_url": "https://open.spotify.com/episode/58Tj5TsV42wOmE1YLc1OJ1",
+      "drive_part_ids": [
+        "1OcxOi0X3y7wfdZYVMDOP323ztRn8EAsJ",
+        "1a9DQaR-P9SuAjDDYT9jHglggQqDD_gN3",
+        "1d_m7kQjIX8t9iz1R9vsSbaO_WnjSQA8T",
+        "1m_jVmMfkRHSWivskvXC_8x8tFspcaR3A"
+      ],
+      "sha256_prefix": "29c3973a61281f9a",
+      "note": "Garrett named go 2027-01-02: published to Skid Kids Spotify with exact YouTube title and thumbnail. Facebook already handled via Metricool. Do not Graph-post."
+    },
+    {
       "youtube_id": "Emopy6D_z2A",
       "title": "California's Ocean is Steaming Hot in December!",
       "spotify_episode_id": "2z9oTuXyla4tHowyDmfhcM",
@@ -273,7 +294,7 @@
     },
     {
       "youtube_id": "4qKJ3kAy7q8",
-      "title": "Will These Sand Berms Hold?! King Tides and El Niño winter are coming",
+      "title": "Will These Sand Berms Hold?! King Tides and El Ni\u00f1o winter are coming",
       "thumbnail": "https://i.ytimg.com/vi/4qKJ3kAy7q8/maxresdefault.jpg",
       "publishedAt": "2026-11-16T14:42:24Z",
       "duration": "PT18M51S",
@@ -569,7 +590,7 @@
     },
     {
       "youtube_id": "Cd3XnvVbEZw",
-      "title": "Surf Report: Water Temp (3°C/37°F) Waves (Good to Epic) Crowd (1 Bear)",
+      "title": "Surf Report: Water Temp (3\u00b0C/37\u00b0F) Waves (Good to Epic) Crowd (1 Bear)",
       "thumbnail": "https://i.ytimg.com/vi/Cd3XnvVbEZw/maxresdefault.jpg",
       "publishedAt": "2026-05-28T23:40:48Z",
       "duration": "PT20M15S",
@@ -634,8 +655,8 @@
   ],
   "signed_in_as": "Ret Media info@retmediaagency.com",
   "direction": "newest to oldest, starting at Emopy6D_z2A",
-  "last_youtube_check": "ujvtrIUoMyo",
-  "last_youtube_check_note": "2027-01-01 9:00 AM PT daily: newest public long is still 160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California, 9:45, published 2026-12-30 PT. Not on Skid Kids Spotify. Creators show has 8 published video episodes, no drafts. oXW29iKz83k and backlog a4uvOhw7oU4 are still not on the show. Drive Blair monthly folder has no master. Staging folder still has a4uv thumb and description only, no MP4. Did not retry the blocked cloud download. Posted nothing. Next backlog stays a4uvOhw7oU4. Did not post to Blair Facebook. Older Drive blocks stay on the notified list. No new digest line.",
+  "last_youtube_check": "sZPMfLAXyXo",
+  "last_youtube_check_note": "2027-01-02 Garrett catch-up: published Flash Flooding to Spotify as 58Tj5TsV42wOmE1YLc1OJ1. Mammoth next. Pacifica and older missing longs need Drive masters. Did not post to Facebook.",
   "pending_new_long": {
     "youtube_ids": [
       "ujvtrIUoMyo",
@@ -721,5 +742,13 @@
     "files": {},
     "note": "YdW82RbOyas Drive master, thumbnail, and manifest deleted 2026-12-25 after public episode page returned 200."
   },
-  "digest_note": "oXW29iKz83k and a4uvOhw7oU4 are already on the CMO notified list. Do not re-email those Drive blocks until a master arrives or the reason changes. ujvtrIUoMyo is a new missing long as of 2026-12-31 and may be mentioned once."
+  "digest_note": "oXW29iKz83k and a4uvOhw7oU4 are already on the CMO notified list. Do not re-email those Drive blocks until a master arrives or the reason changes. ujvtrIUoMyo is a new missing long as of 2026-12-31 and may be mentioned once.",
+  "missing_now": {
+    "youtube_id": "ujvtrIUoMyo",
+    "title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California",
+    "youtube_published_pt": "2026-12-30",
+    "spotify_title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California",
+    "status": "publishing_next",
+    "note": "Master joined from Drive parts; publish next after Flash Flooding."
+  }
 }

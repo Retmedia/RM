@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T14:18:24Z",
+  "updated_at": "2027-01-02T16:59:07Z",
   "rules": {
     "one_email_per_pacific_day": true,
     "subject_prefix": "[CMO Graph] Daily:",
@@ -12,12 +12,13 @@
   },
   "today_pacific": "2027-01-02",
   "today_lines": [
-    "Lucas FB: Posted \"Por palavras ser\u00e1 sempre um desafio descrever\" to Facebook. https://www.facebook.com/reel/1232339229439370/"
+    "Lucas FB: Posted \"Por palavras ser\u00e1 sempre um desafio descrever\" to Facebook. https://www.facebook.com/reel/1232339229439370/",
+    "Blair Spotify: Posted \"Flash Flooding and Beach Erosion in Laguna Beach\" to Spotify. https://open.spotify.com/episode/58Tj5TsV42wOmE1YLc1OJ1/"
   ],
   "today_email_sent": false,
   "today_email_sent_at": null,
   "today_email_message_id": null,
-  "today_posted_count": 1,
+  "today_posted_count": 2,
   "today_waiting_count": 0,
   "notified": [
     {
