@@ -34,12 +34,13 @@
       "skip_if_facebook_handled": true
     }
   },
-  "dedupe_sync_at": "2027-01-02T14:18:24Z",
+  "dedupe_sync_at": "2027-01-02T17:01:00Z",
   "last_daily_check": {
-    "at_utc": "2027-01-02T14:18:24Z",
-    "timer": "manual_confirm_metricool_live",
+    "at_utc": "2027-01-02T17:01:00Z",
+    "timer": "cmo-blair-yt-to-fb-daily",
     "result": "posted_nothing_two_metricool_lives",
     "drive_folder_empty": true,
+    "metricool_readable": false,
     "last_7_day_longs": [
       {
         "youtube_id": "sZPMfLAXyXo",
@@ -48,23 +49,20 @@
         "status": "live_on_facebook_metricool",
         "facebook_video_id": "1748586833486143",
         "permalink": "https://www.facebook.com/reel/1748586833486143/",
-        "published_at_pt": "2027-01-01 10:28 PM PT",
-        "note": "Live on Blair Facebook via Metricool. Do not Graph-post, even if the Drive file arrives. Spotify stays separate."
+        "note": "Already live via Metricool. In facebook_handled and already_on_facebook. Do not Graph-post."
       },
       {
         "youtube_id": "ujvtrIUoMyo",
         "title": "160mph Winds at Mammoth Mountain: First Day of Atmospheric River hitting California",
         "seconds": 585,
-        "youtube_published_utc": "2026-12-31T06:30:28Z",
         "status": "live_on_facebook_metricool",
         "facebook_video_id": "1183357031144745",
         "permalink": "https://www.facebook.com/reel/1183357031144745/",
-        "published_at_pt": "2027-01-01 10:58 PM PT",
-        "note": "Live on Blair Facebook via Metricool. Do not Graph-post, even if the Drive file arrives. Spotify still needs Drive and stays on the notified list."
+        "note": "Already live via Metricool. In facebook_handled and already_on_facebook. Do not Graph-post."
       }
     ],
     "scheduled_posts": 0,
-    "note": "Jan 2 confirm: Flash Flooding and Mammoth are live on Blair Facebook via Metricool. Marked handled and already_on_facebook. Do not Graph-post either. Pacifica reel stays locked. Spotify for Mammoth is unchanged. Posted nothing."
+    "note": "Jan 2 9:00 AM PT: only Flash Flooding and Mammoth in the last 7 public longs. Both already live on Blair Facebook via Metricool. Drive Blair folder has no masters (Creek-Break subfolder only). Metricool not readable this run; handled items stay off Graph. Posted nothing."
   },
   "facebook_handled": [
     {
